@@ -1,4 +1,5 @@
 #### Entities
+* **Alerts**
 * **Dynamic Script**
 * **Group**
 * **Hand**
