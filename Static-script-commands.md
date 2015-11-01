@@ -12,6 +12,9 @@
 | HAND_CENTER_SCREEN | 2408 | 
 | ... snip ...
 | SET_HOUSE_PLAN | 2408 | Places a house plan | 1 - House type id <br> 2 - X <br> 3 - Y |
+| SET_HOUSE_DAMAGE | 2408 | Sets house damage
+| WARE_IN_ADD_TO_LAST | 2408 | Adds wares to house input
+| WARE_OUT_ADD_TO_LAST | 2408 | Adds wares to house output
 | ... snip ...
 | SET_UNIT_WARES | 2845 | Gives wares to last added unit. <br> *Only wagons are supported yet.* | 1 - Ware type id <br> 2 - Count |
 | ... snip ...
