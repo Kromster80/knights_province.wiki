@@ -1,4 +1,7 @@
-## Unit types
+## Static commands
+
+This is largely incomplete list of available commands.
+
 | Command | Ver. | Description | Arguments |
 |-----------------|---|-----------------|------------|
 | VERSION | 2408 | Specifies script version. Used to guard against old/unsupported scripts. | - |
