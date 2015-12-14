@@ -1,9 +1,12 @@
-# Actions
+####Actions
 
 This is largely incomplete list of available methods.
 
-| Command | Ver. | Description | Arguments |
-|-----------------|---|-----------------|------------|
-| PlayerObjectiveAdd | 2408 | Add objective. | 1 - Player index <br> 2 - Objective type <br> 3 - Priority <br> 4 - Status <br> 5 - Text |
-| UnitOwnerChange | 2944 | Change units owner. | 1 - Unit ID <br> 2 - Player index |
+| Ver<br>sion | Action | Description | Parameters and types | Returns |
+| ------- | ---- | ----------- | -------------------- | ------- |
+| 3026 | PlayerObjectiveAdd | Add objective for the player | aPlayer: Byte; <br> aObjectiveType: Integer; <br> TKMObjectiveType: Integer; <br> aPriority: Integer; <br> aStatus: String; <br> TKMObjectiveStatus: String; <br> aCaption: String; | Integer |
+| 3026 | PlayerObjectiveUpdateStatus | | aPlayer: Byte; <br> aObjectiveId: Integer; <br> aStatus: ; <br> TKMObjectiveStatus: ; | |
+|  | PlayerObjectiveUpdateText | | aPlayer: Byte; <br> aObjectiveId: Integer; <br> aText: String; | |
+|  | PlayWAV | | aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single; | |
+| 2944 | UnitOwnerChange | Change units owner | aUnitID: Integer; <br> aPlayer: Byte; | Boolean |
 
