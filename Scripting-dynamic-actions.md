@@ -18,5 +18,6 @@
 | - | PlayWAV<br><sub></sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
 | - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer //number of wares taken</sub> |
 | - | UnitDirectionSet<br><sub></sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean //success or fail</sub> |
-| - | UnitOrderWalk<br><sub></sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean //success or fail</sub> |
-| 2944 | UnitOwnerChange<br><sub> Change units owner</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Boolean //success or fail</sub> |
+| - | UnitKill<br><sub> Kill a unit</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; <br> Without sound and death animation</sub> | <sub></sub> |
+| - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean //success or fail</sub> |
+| 2944 | UnitOwnerChange<br><sub> Change owner of the unit.</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Boolean //success or fail</sub> |
