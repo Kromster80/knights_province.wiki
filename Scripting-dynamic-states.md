@@ -1,4 +1,4 @@
 ####States
 
-| Ver<br>sion | State | Description | Parameters<br>and types | Returns |
-| ------- | ---- | ----------- | -------------------- | ------- |
+| Ver<br>sion | State Description | Parameters<br>and types | Returns |
+| ------- | --------------- | -------------------- | ------- |
