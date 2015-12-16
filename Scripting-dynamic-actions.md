@@ -2,7 +2,7 @@
 
 | Ver<br>sion | Action | Description | Parameters<br>and types | Returns |
 | ------- | ---- | ----------- | -------------------- | ------- |
-| - | GiveGroup |  | <sub>aPlayer:<nbsp>Integer; <br> aUnitType:<nbsp>TKMUnitType; <br> X,Y:<nbsp>Word; <br> aDir:<nbsp>Word; <br> aCount:<nbsp>Word; <br> aColumns:<nbsp>Word;</sub> | <sub>Integer //UID of the group</sub> |
+| - | GiveGroup |  | <sub>aPlayer:<nbsp>Integer; <br> aUnitType:<&nbsp>TKMUnitType; <br> X,Y:<nbsp>Word; <br> aDir:<nbsp>Word; <br> aCount:<nbsp>Word; <br> aColumns:<nbsp>Word;</sub> | <sub>Integer //UID of the group</sub> |
 | - | GiveHouse |  | <sub>aPlayer:<nbsp>Integer; <br> aHouseType:<nbsp>TKMHouseType; <br> X,Y:<nbsp>Word;</sub> | <sub>Integer //UID of the house</sub> |
 | - | GiveUnit |  | <sub>aPlayer:<nbsp>Integer; <br> aUnitType:<nbsp>TKMUnitType; <br> X,Y:<nbsp>Word; <br> aDir:<nbsp>Word;</sub> | <sub>Integer //UID of the unit</sub> |
 | - | GroupOrderSplit |  | <sub>aGroupID:<nbsp>Integer;</sub> | <sub>Integer //UID of the separated group</sub> |
