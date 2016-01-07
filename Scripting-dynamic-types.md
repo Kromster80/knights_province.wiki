@@ -44,8 +44,8 @@ TKMWareType
 
 TKMObjectiveType
 
-otMain, otAdditional
+    otMain, otAdditional
 
 TKMObjectiveStatus
 
-osHidden, osActive, osFailed, osCompleted
+    osHidden, osActive, osFailed, osCompleted
