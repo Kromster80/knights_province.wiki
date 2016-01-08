@@ -2,3 +2,66 @@
 
 | Ver<br>sion | State Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
+| - | FogRevealed<br><sub></sub> | <sub>aPlayer: Byte; <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | GameTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
+| - | GroupAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
+| - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
+| - | GroupDead<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
+| - | GroupMember<br><sub></sub> | <sub>aGroupID: Integer; <br> aMemberIndex: Integer;</sub> | <sub>Integer</sub> |
+| - | GroupMemberCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
+| - | GroupOwner<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
+| - | HouseAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
+| - | HouseDamage<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
+| - | HouseDeliveryBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
+| - | HouseDestroyed<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| - | HouseHasOccupant<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| - | HouseIsComplete<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| - | HouseOwner<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
+| - | HousePositionX<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
+| - | HousePositionY<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
+| - | HouseRepair<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| - | HouseSchoolQueue<br><sub> Get the unit type in Schools queue</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub>TKMUnitType</sub> |
+| - | HouseType<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>TKMHouseType</sub> |
+| - | HouseWareBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
+| - | HouseWareInside<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | HouseWeaponsOrdered<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| - | IsFieldAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
+| - | IsOrchardAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
+| - | IsRoadAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
+| - | PeaceTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
+| - | PlayerAllianceCheck<br><sub></sub> | <sub>aPlayer1: Byte; <br> aPlayer2: Byte;</sub> | <sub>Boolean</sub> |
+| - | PlayerColorText<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
+| - | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
+| - | PlayerEnabled<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
+| - | PlayerGetAllGroups<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
+| - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
+| - | PlayerGetAllUnits<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
+| - | PlayerHouseCanBuild<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Boolean</sub> |
+| - | PlayerName<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
+| - | PlayerVictorious<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
+| - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType;</sub> | <sub>Byte</sub> |
+| - | StatArmyCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
+| - | StatCitizenCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
+| - | StatHouseTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Integer</sub> |
+| - | StatPlayerCount<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
+| - | StatResourceProducedCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | StatUnitCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
+| - | StatUnitKilledCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| - | StatUnitLostCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| - | StatUnitTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
+| - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
+| - | UnitCarryCount<br><sub></sub> | <sub>aUnitID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | UnitCarryType<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMWareType</sub> |
+| - | UnitDead<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Boolean</sub> |
+| - | UnitDirection<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitHunger<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitLowHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
+| - | UnitMaxHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
+| - | UnitOwner<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitPositionX<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitPositionY<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitsGroup<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitType<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMUnitType</sub> |

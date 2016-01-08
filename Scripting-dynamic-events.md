@@ -2,3 +2,15 @@
 
 | Ver<br>sion | Event Description | Parameters<br>and types |
 | ------- | --------------- | -------------------- |
+| - | OnHouseBuilt<br><sub></sub> | <sub>aHouse: Integer;</sub> |
+| - | OnHouseDamaged<br><sub></sub> | <sub>aHouse: Integer; <br> aAttacker: Integer;</sub> |
+| - | OnHouseDestroyed<br><sub></sub> | <sub>aHouse: Integer; <br> aDestroyerIndex: Integer;</sub> |
+| - | OnHousePlanPlaced<br><sub></sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aType: TKMHouseType;</sub> |
+| - | OnMissionStart<br><sub> Happens right before OnTick(1);</sub> | <sub></sub> |
+| - | OnPlayerDefeated<br><sub></sub> | <sub>aPlayer: Integer;</sub> |
+| - | OnPlayerVictory<br><sub></sub> | <sub>aPlayer: Integer;</sub> |
+| - | OnTick<br><sub> Happens right after OnMissionStart; First tick is '1'</sub> | <sub>aTick: Integer;</sub> |
+| - | OnUnitDied<br><sub></sub> | <sub>aUnit: Integer; <br> aKillerOwner: Integer;</sub> |
+| - | OnUnitTrained<br><sub></sub> | <sub>aUnit: Integer;</sub> |
+| - | OnUnitWounded<br><sub></sub> | <sub>aUnit: Integer; <br> aAttacker: Integer;</sub> |
+| - | OnWarriorEquipped<br><sub></sub> | <sub>aUnit: Integer; <br> aGroup: Integer;</sub> |
