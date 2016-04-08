@@ -34,9 +34,9 @@
 | - | PlayerColorText<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
 | - | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
 | - | PlayerEnabled<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
-| - | PlayerGetAllGroups<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
-| - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
-| - | PlayerGetAllUnits<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray</sub> |
+| - | PlayerGetAllGroups<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
+| - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
+| - | PlayerGetAllUnits<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
 | - | PlayerHouseCanBuild<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | - | PlayerName<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
 | - | PlayerVictorious<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
@@ -53,11 +53,11 @@
 | - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
 | - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
-| - | UnitCarryCount<br><sub></sub> | <sub>aUnitID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
-| - | UnitCarryType<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMWareType</sub> |
+| - | UnitCarryCount<br><sub> See how many wares type that unit is carrying</sub> | <sub>aUnitID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | UnitCarryType<br><sub> See ware type that unit is carrying</sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMWareType</sub> |
 | - | UnitDead<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Boolean</sub> |
 | - | UnitDirection<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitHunger<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitHunger<br><sub> See unit hunger condition in ticks remaining till death. Result within 0 and 27000 (45 * 60 * 10)</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitLowHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
 | - | UnitMaxHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
 | - | UnitOwner<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
