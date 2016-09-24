@@ -30,7 +30,6 @@
 | - | HouseAllow<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | - | HouseBarracksEquip<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of equipped units</sub> |
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
-| - | HouseOccupantReminderDisable<br><sub></sub> | <sub>aHouseID: Integer; <br> aDisable: Boolean;</sub> | <sub></sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
 | - | HouseSchoolQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | - | HouseSchoolQueueRemove<br><sub></sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
@@ -47,13 +46,13 @@
 | - | PlanAddOrchard<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
 | - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| - | PlayerAllianceChange<br><sub> Change alliance between players. Note if aCompliment is used, that order of players is important.</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aCompliment: Boolean; // Change in both directions <br> aAllied: Boolean; // Ally or enemy</sub> | <sub></sub> |
+| 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
-| 3435 | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
+| - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; <br> aPriority: Integer; <br> aStatus: TKMObjectiveStatus; <br> aCaption: String;</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
 | - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported.</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
-| - | PlayerShareFog<br><sub> Start or stop sharing FOW between players True means that aPlayer1 allows aPlayer2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
+| - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte;</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
 | - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |

@@ -4,7 +4,7 @@
 | ------- | --------------- | -------------------- | ------- |
 | - | FogRevealed<br><sub></sub> | <sub>aPlayer: Byte; <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
 | - | GameTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
-| - | GroupAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
+| - | GroupAt<br><sub> Return UID of a group at requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | GroupDead<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
 | - | GroupMember<br><sub></sub> | <sub>aGroupID: Integer; <br> aMemberIndex: Integer;</sub> | <sub>Integer</sub> |
@@ -45,11 +45,11 @@
 | - | StatCitizenCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
 | - | StatHouseTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Integer</sub> |
 | - | StatPlayerCount<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
-| - | StatResourceProducedCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | StatUnitCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
 | - | StatUnitKilledCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
 | - | StatUnitLostCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
 | - | StatUnitTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| 4290 | StatWaresProducedCount<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
 | - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
@@ -58,10 +58,10 @@
 | - | UnitDead<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Boolean</sub> |
 | - | UnitDirection<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitHunger<br><sub> See unit hunger condition in ticks remaining till death. Result within 0 and 27000 (45 * 60 * 10)</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitLowHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
-| - | UnitMaxHunger<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
+| - | UnitLowHunger<br><sub> Return fullness level of a unit when it becomes hungry, in game ticks</sub> | <sub></sub> | <sub>Integer</sub> |
+| - | UnitMaxHunger<br><sub> Return maximum fullness level of a unit, in game ticks.</sub> | <sub></sub> | <sub>Integer</sub> |
 | - | UnitOwner<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionX<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionY<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitsGroup<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitsGroup<br><sub> Return UID of a group to which requested Unit belongs</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitType<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMUnitType</sub> |
