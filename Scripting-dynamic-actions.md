@@ -11,7 +11,7 @@
 | - | FogRevealCircle<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogRevealRect<br><sub></sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
 | - | GiveGroup<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
-| - | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word;</sub> | <sub>Integer // UID of the house</sub> |
+| - | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
 | - | GiveUnit<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
 | - | GiveWares<br><sub> Wares are added to first Store</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GiveWeapons<br><sub> Weapons are added to first Barracks</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
@@ -42,7 +42,7 @@
 | - | OverlayTextSet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
 | - | OverlayTextSetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlanAddField<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| - | PlanAddHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
+| - | PlanAddHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddOrchard<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
 | - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |

@@ -49,3 +49,7 @@ TKMObjectiveType
 TKMObjectiveStatus
 
     osHidden, osActive, osFailed, osCompleted
+
+TKMHouseFace
+
+    toSouth, toWest
