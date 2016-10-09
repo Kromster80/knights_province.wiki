@@ -1,36 +1,69 @@
 Wares available in the game:
 
 Trunk
+
 Stone
+
 Wood
+
 Iron Ore
+
 Gold Ore
+
 Coal
+
 Steel
+
 Gold
+
 Ale
+
 Grain
+
 Bread
+
 Flour
+
 Leather
+
 Sausages
+
 Pig
+
 Skin
+
 Shield
+
 Metal Shield
+
 Armor
+
 Metal Armor
+
 Axe
+
 Sword
+
 Pike
+
 Hallebard
+
 Bow
+
 Arbalet
+
 Horse
+
 Fish
+
 Mace
+
 Cider
+
 LongBow
+
 Wool
+
 Cloth
+
 Gambeson
