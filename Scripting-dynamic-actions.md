@@ -4,12 +4,12 @@
 | ------- | --------------- | -------------------- | ------- |
 | - | AIEquipRate<br><sub></sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
 | - | AIRecruitLimit<br><sub></sub> | <sub>aPlayer: Integer; <br> aLimit: Byte;</sub> | <sub></sub> |
-| - | FogCoverAll<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
-| - | FogCoverCircle<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
-| - | FogCoverRect<br><sub></sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
-| - | FogRevealAll<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
-| - | FogRevealCircle<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
-| - | FogRevealRect<br><sub></sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
+| - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| - | FogCoverCircle<br><sub> Cover circle with fog</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
+| - | FogCoverRect<br><sub> Cover rectangle with fog</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
+| - | FogRevealAll<br><sub> Reveal whole map</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| - | FogRevealCircle<br><sub> Reveal circle</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
+| - | FogRevealRect<br><sub> Reveal rectangle</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
 | - | GiveGroup<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
 | - | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
 | - | GiveUnit<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
@@ -28,11 +28,10 @@
 | - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word;</sub> | <sub></sub> |
 | - | HouseAddWaresTo<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | HouseAllow<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
-| - | HouseBarracksEquip<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of equipped units</sub> |
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
-| - | HouseSchoolQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
-| - | HouseSchoolQueueRemove<br><sub></sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
+| 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
+| 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
 | - | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlocked: Boolean;</sub> | <sub></sub> |
 | - | HouseWeaponsOrderSet<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aAmount: Integer;</sub> | <sub></sub> |
@@ -62,6 +61,8 @@
 | - | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | ShowMsgGoto<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
 | - | ShowMsgGotoFormatted<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> X: Word; <br> Y: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
+| 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
 | - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken</sub> |
 | - | UnitDirectionSet<br><sub></sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
 | - | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerLevel: Integer; // Hunger level in ticks of unit life. Must be within 0 and 27000 (45 * 60 * 10)</sub> | <sub></sub> |

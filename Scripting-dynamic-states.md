@@ -20,7 +20,7 @@
 | - | HousePositionX<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
 | - | HousePositionY<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
 | - | HouseRepair<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
-| - | HouseSchoolQueue<br><sub> Get the unit type in Schools queue</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub>TKMUnitType</sub> |
+| 4820 | HouseTrainQueuePeek<br><sub> Get the unit type in the houses queue (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub>TKMUnitType</sub> |
 | - | HouseType<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>TKMHouseType</sub> |
 | - | HouseWareBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
 | - | HouseWareInside<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
