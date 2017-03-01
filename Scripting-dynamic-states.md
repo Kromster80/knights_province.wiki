@@ -6,10 +6,10 @@
 | - | GameTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | GroupAt<br><sub> Return UID of a group at requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
-| - | GroupDead<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
+| - | GroupDead<br><sub> See if the group is dead (all members are dead)</sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
 | - | GroupMember<br><sub></sub> | <sub>aGroupID: Integer; <br> aMemberIndex: Integer;</sub> | <sub>Integer</sub> |
-| - | GroupMemberCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
-| - | GroupOwner<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
+| - | GroupMemberCount<br><sub> Returns how many member there are in this group</sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
+| - | GroupOwner<br><sub> Returns to which Hand this group belongs</sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | HouseAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | HouseDamage<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
 | - | HouseDeliveryBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
@@ -26,9 +26,9 @@
 | - | HouseWareInside<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWeaponsOrdered<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
-| - | IsFieldAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
-| - | IsOrchardAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
-| - | IsRoadAt<br><sub></sub> | <sub>aPlayer: Shortint; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
+| - | IsFieldAt<br><sub> Check if there is a field owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom field must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | IsOrchardAt<br><sub> Check if there is a orchard owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom orchard must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | IsRoadAt<br><sub> Check if there is a road owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom road must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
 | - | PeaceTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | PlayerAllianceCheck<br><sub></sub> | <sub>aPlayer1: Byte; <br> aPlayer2: Byte;</sub> | <sub>Boolean</sub> |
 | - | PlayerColorText<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
@@ -52,16 +52,16 @@
 | 4290 | StatWaresProducedCount<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
 | - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitAt<br><sub></sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
-| - | UnitCarryCount<br><sub> See how many wares type that unit is carrying</sub> | <sub>aUnitID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | UnitAt<br><sub> Return UID of the unit on requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
+| - | UnitCarryCount<br><sub> See how many wares that unit is carrying</sub> | <sub>aUnitID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | UnitCarryType<br><sub> See ware type that unit is carrying</sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMWareType</sub> |
 | - | UnitDead<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Boolean</sub> |
 | - | UnitDirection<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| 4829 | UnitGroup<br><sub> Return UID of a group to which requested Unit belongs</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitHunger<br><sub> See unit hunger condition in ticks remaining till death. Result within 0 and 27000 (45 * 60 * 10)</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitLowHunger<br><sub> Return fullness level of a unit when it becomes hungry, in game ticks</sub> | <sub></sub> | <sub>Integer</sub> |
-| - | UnitMaxHunger<br><sub> Return maximum fullness level of a unit, in game ticks.</sub> | <sub></sub> | <sub>Integer</sub> |
+| 4829 | UnitHungerLow<br><sub> Return fullness level of a unit when it becomes hungry, in game ticks</sub> | <sub></sub> | <sub>Integer</sub> |
+| 4829 | UnitHungerMax<br><sub> Return maximum fullness level of a unit, in game ticks.</sub> | <sub></sub> | <sub>Integer</sub> |
 | - | UnitOwner<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionX<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionY<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitsGroup<br><sub> Return UID of a group to which requested Unit belongs</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitType<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>TKMUnitType</sub> |

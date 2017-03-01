@@ -2,8 +2,7 @@
 
 | Ver<br>sion | Action Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
-| - | AIEquipRate<br><sub></sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
-| - | AIRecruitLimit<br><sub></sub> | <sub>aPlayer: Integer; <br> aLimit: Byte;</sub> | <sub></sub> |
+| 4922 | AISoldiersEquipRate<br><sub> Change the rate at which AI should equip new soldiers (in game ticks)</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<br><sub> Cover circle with fog</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogCoverRect<br><sub> Cover rectangle with fog</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
