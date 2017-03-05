@@ -3,6 +3,8 @@
 | Ver<br>sion | Action Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
 | 4922 | AISoldiersEquipRate<br><sub> Change the rate at which AI should equip new soldiers (in game ticks)</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
+| -4922 | AISoldiersEquipRate<br><sub> Deprecated</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
+| -4922 | AISoldiersEquipRate<br><sub> Replaced with AISoldiersEquipRate</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<br><sub> Cover circle with fog</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogCoverRect<br><sub> Cover rectangle with fog</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
@@ -10,7 +12,7 @@
 | - | FogRevealCircle<br><sub> Reveal circle</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogRevealRect<br><sub> Reveal rectangle</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
 | - | GiveGroup<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
-| - | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
+| 4433 | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
 | - | GiveUnit<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
 | - | GiveWares<br><sub> Wares are added to first Store</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GiveWeapons<br><sub> Weapons are added to first Barracks</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
@@ -30,36 +32,47 @@
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
 | - | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlocked: Boolean;</sub> | <sub></sub> |
 | - | HouseWeaponsOrderSet<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aAmount: Integer;</sub> | <sub></sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer; <br> aChopOnly: Boolean;</sub> | <sub></sub> |
-| - | OverlayTextAppend<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| - | OverlayTextAppendFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
-| - | OverlayTextSet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| - | OverlayTextSetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| -4943 | OverlayTextAppend<br><sub> Replaced with PlayerOverlayAppend</sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| -4943 | OverlayTextAppendFormatted<br><sub> Replaced with PlayerOverlayAppendFormatted</sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| -4943 | OverlayTextSet<br><sub> Replaced with PlayerOverlaySet</sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| -4943 | OverlayTextSetFormatted<br><sub> Replaced with PlayerOverlaySetFormatted</sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlanAddField<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| - | PlanAddHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Boolean // success or fail</sub> |
+| 4433 | PlanAddHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddOrchard<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
 | - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
+| 4943 | PlayerMessage<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
+| 4943 | PlayerMessageFormatted<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4943 | PlayerMessageGoto<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
+| 4943 | PlayerMessageGotoFormatted<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; <br> aPriority: Integer; <br> aStatus: TKMObjectiveStatus; <br> aCaption: String;</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
 | - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported.</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
+| 4943 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| 4943 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4943 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| 4943 | PlayerOverlaySetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte;</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
 | - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
 | - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
 | - | SetTradeAllowed<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
-| - | ShowMsg<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
-| - | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
-| - | ShowMsgGoto<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
-| - | ShowMsgGotoFormatted<br><sub> Input text is ANSI with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| -4943 | ShowMsg<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessage</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
+| -4943 | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageFormatted</sub> | <sub></sub> | <sub></sub> |
+| -4943 | ShowMsgGoto<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageGoto</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
+| -4943 | ShowMsgGotoFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageGotoFormatted</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> X: Word; <br> Y: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
 | - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken</sub> |
