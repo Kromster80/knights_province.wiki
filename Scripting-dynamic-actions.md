@@ -59,10 +59,10 @@
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; <br> aPriority: Integer; <br> aStatus: TKMObjectiveStatus; <br> aCaption: String;</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
 | - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported.</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
-| 4943 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| 4943 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
-| 4943 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| 4943 | PlayerOverlaySetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4947 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| 4947 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4947 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
+| 4947 | PlayerOverlaySetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte;</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
