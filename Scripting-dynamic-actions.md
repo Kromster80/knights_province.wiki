@@ -32,9 +32,9 @@
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
 | -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
-| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
-| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
 | 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
 | - | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlocked: Boolean;</sub> | <sub></sub> |
@@ -77,6 +77,8 @@
 | -4943 | ShowMsgGotoFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageGotoFormatted</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> X: Word; <br> Y: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
+| 5094 | TerrainTriggerAdd<br><sub> Adds rectangle trigger area on to terrain</sub> | <sub>aLeft: Word; <br> aTop: Word; <br> aRight: Word; <br> aBottom: Word;</sub> | <sub>Integer // Id of trigger in case of success. Otherwise -1.</sub> |
+| 5094 | TerrainTriggerDelete<br><sub> Remove trigger area from terrain</sub> | <sub>aId: Integer;</sub> | <sub> // Id of trigger in case of success. Otherwise -1.</sub> |
 | - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken</sub> |
 | - | UnitDirectionSet<br><sub></sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
 | - | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerLevel: Integer; // Hunger level in ticks of unit life. Must be within 0 and 27000 (45 * 60 * 10)</sub> | <sub></sub> |
