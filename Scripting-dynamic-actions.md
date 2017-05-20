@@ -70,7 +70,7 @@
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
 | - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
 | - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
-| - | SetTradeAllowed<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
+| - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Market</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | -4943 | ShowMsg<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessage</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | -4943 | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageFormatted</sub> | <sub></sub> | <sub></sub> |
 | -4943 | ShowMsgGoto<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageGoto</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
@@ -82,6 +82,6 @@
 | - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken</sub> |
 | - | UnitDirectionSet<br><sub></sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
 | - | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerLevel: Integer; // Hunger level in ticks of unit life. Must be within 0 and 27000 (45 * 60 * 10)</sub> | <sub></sub> |
-| - | UnitKill<br><sub> Kill a unit</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Without sound and death animation</sub> | <sub></sub> |
+| - | UnitKill<br><sub> Kills a unit Actual death could still take up to a couple of ticks, until all internal interactions are resolved Units in training can not die until they are trained.</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Makes unit die without exiting house, death animation and sound</sub> | <sub></sub> |
 | - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| 2944 | UnitOwnerChange<br><sub> Change owner of the unit.</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Boolean // success or fail</sub> |
+| 5128 | UnitOwnerChange<br><sub> Change owner of the unit. Technically it is kills old unit and creates a new one with the same basic props (type, position, direction, hp, condition, carry). All the advanced props and states do not get copied over.</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
