@@ -2,9 +2,6 @@
 
 | Ver<br>sion | Action Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
-| 4922 | AISoldiersEquipRate<br><sub> Change the rate at which AI should equip new soldiers (in game ticks)</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
-| -4922 | AISoldiersEquipRate<br><sub> Deprecated</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
-| -4922 | AISoldiersEquipRate<br><sub> Replaced with AISoldiersEquipRate</sub> | <sub>aPlayer: Integer; <br> aRate: Word;</sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<br><sub> Cover circle with fog</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogCoverRect<br><sub> Cover rectangle with fog</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
@@ -25,19 +22,19 @@
 | - | GroupOrderStorm<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub></sub> |
 | - | GroupOrderWalk<br><sub></sub> | <sub>aGroupID: Integer; <br> X: Word; <br> Y: Word; <br> aDirection: Word;</sub> | <sub></sub> |
 | - | GroupSetFormation<br><sub></sub> | <sub>aGroupID: Integer; <br> aNumColumns: Byte;</sub> | <sub></sub> |
-| - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word;</sub> | <sub></sub> |
-| - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word;</sub> | <sub></sub> |
+| - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word; // number of hitpoints to take</sub> | <sub></sub> |
+| - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word; // number of hitpoints to give</sub> | <sub></sub> |
 | - | HouseAddWaresTo<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
-| - | HouseAllow<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
-| - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
+| - | HouseAllow<br><sub> Allow or block the house from being built</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
+| - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean; // Wherever to play the sound and leave rubble on terrain or not</sub> | <sub></sub> |
 | 5194 | HouseOwnerChange<br><sub> Change owner of the House. Technically it is kills old House and creates a new one with the same basic props (type, position, direction, hp, ..). All the advanced props and states do not get copied over. Wares do not get copied over yet.</sub> | <sub>aHouseID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new House</sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
-| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer</sub> |
+| -4820 | HouseTrainQueueAdd<br><sub></sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
-| - | HouseUnlock<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
+| - | HouseUnlock<br><sub> Allow the house to be built irregardless of preceeding houses availability</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
 | - | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlocked: Boolean;</sub> | <sub></sub> |
 | - | HouseWeaponsOrderSet<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aAmount: Integer;</sub> | <sub></sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer; <br> aChopOnly: Boolean;</sub> | <sub></sub> |
@@ -50,9 +47,16 @@
 | - | PlanAddOrchard<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
 | - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
+| -5360 | PlayerAIArmyCompositionReset<br><sub> Change the rate at which AI should equip new warriors (in game ticks)</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| -4922 | PlayerAIArmyCompositionReset<br><sub> Deprecated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| -5352 | PlayerAIArmyCompositionReset<br><sub> Replaced with AIArmyEquipRate</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| 5374 | PlayerAIArmyCompositionReset<br><sub> Reset the rate at which AI should equip new warriors to 0</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| -4922 | PlayerAIArmyCompositionReset<br><sub> Replaced with AISoldiersEquipRate</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
+| 5374 | PlayerAIArmyCompositionSet<br><sub> Change the rate at which AI should equip new warriors (units per hour)</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> aWarriorsPerHour: Word;</sub> | <sub></sub> |
 | 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
+| 5422 | PlayerColorChange<br><sub> Change players color</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
-| - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
+| - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
 | 4943 | PlayerMessage<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | 4943 | PlayerMessageFormatted<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 4943 | PlayerMessageGoto<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
@@ -80,9 +84,9 @@
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
 | 5094 | TerrainTriggerAdd<br><sub> Adds rectangle trigger area on to terrain</sub> | <sub>aLeft: Word; <br> aTop: Word; <br> aRight: Word; <br> aBottom: Word;</sub> | <sub>Integer // Id of trigger in case of success. Otherwise -1.</sub> |
 | 5094 | TerrainTriggerDelete<br><sub> Remove trigger area from terrain</sub> | <sub>aId: Integer;</sub> | <sub> // Id of trigger in case of success. Otherwise -1.</sub> |
-| - | UnitCarryTake<br><sub></sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken</sub> |
-| - | UnitDirectionSet<br><sub></sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
-| - | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerLevel: Integer; // Hunger level in ticks of unit life. Must be within 0 and 27000 (45 * 60 * 10)</sub> | <sub></sub> |
+| 2732 | UnitCarryTake<br><sub> Take wares from the unit (only Wagons supported yet)</sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken (0 if unsuccessfull)</sub> |
+| - | UnitDirectionSet<br><sub> Make idle unit face specified direction</sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
+| - | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerLevel: Integer; // Hunger level in ticks of unit life. Should be within 0 and 27000 (45 * MIN_TO_TICK)</sub> | <sub></sub> |
 | - | UnitKill<br><sub> Kills a unit Actual death could still take up to a couple of ticks, until all internal interactions are resolved Units in training can not die until they are trained.</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Makes unit die without exiting house, death animation and sound</sub> | <sub></sub> |
 | - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5128 | UnitOwnerChange<br><sub> Change owner of the unit. Technically it is kills old unit and creates a new one with the same basic props (type, position, direction, hp, condition, wares). All the advanced props and states do not get copied over.</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new unit</sub> |

@@ -58,9 +58,9 @@
 | - | UnitDead<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Boolean</sub> |
 | - | UnitDirection<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | 4829 | UnitGroup<br><sub> Return UID of a group to which requested Unit belongs</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
-| - | UnitHunger<br><sub> See unit hunger condition in ticks remaining till death. Result within 0 and 27000 (45 * 60 * 10)</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
+| - | UnitHunger<br><sub> See unit hunger condition in ticks remaining till death. Result within 0 and 27000 (45 * MIN_TO_TICK)</sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | 4829 | UnitHungerLow<br><sub> Return fullness level of a unit when it becomes hungry, in game ticks</sub> | <sub></sub> | <sub>Integer</sub> |
-| 4829 | UnitHungerMax<br><sub> Return maximum fullness level of a unit, in game ticks.</sub> | <sub></sub> | <sub>Integer</sub> |
+| 4829 | UnitHungerMax<br><sub> Return maximum fullness level of a unit, in game ticks</sub> | <sub></sub> | <sub>Integer</sub> |
 | - | UnitOwner<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionX<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitPositionY<br><sub></sub> | <sub>aUnitID: Integer;</sub> | <sub>Integer</sub> |
