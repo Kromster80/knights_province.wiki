@@ -6,5 +6,6 @@ Welcome to the Knights Province wiki!
  * [Events](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-events)<br>
  * [States](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-states)<br>
  * [Types](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-types)<br>
+ * [Utils](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-utils)<br>
 * [Scripting Static - Commands](https://github.com/Kromster80/knights_province/wiki/Scripting-static-commands)<br>
 * [Units](https://github.com/Kromster80/knights_province/wiki/Units)<br>
