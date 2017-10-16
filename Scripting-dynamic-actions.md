@@ -53,6 +53,8 @@
 | 5374 | PlayerAIArmyCompositionReset<br><sub> Reset the rate at which AI should equip new warriors to 0</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | -4922 | PlayerAIArmyCompositionReset<br><sub> Replaced with AISoldiersEquipRate</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | 5374 | PlayerAIArmyCompositionSet<br><sub> Change the rate at which AI should equip new warriors (units per hour)</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> aWarriorsPerHour: Word;</sub> | <sub></sub> |
+| 5458 | PlayerAIDefenceAdd<br><sub> Add defence position for players AI</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aDir: Word; <br> aGroupType: Word; <br> TKMGroupType: Word; <br> aGuardRadius: Word; <br> aRole: Word; // 0-Guards, 1-Reserve <br> aNumUnits: Word; <br> aUnitsPerRow: Word;</sub> | <sub>Boolean // Success or fail (due to bad parameters or already existing position)</sub> |
+| 5458 | PlayerAIDefenceRemove<br><sub> Remove defence position</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub> // Success or fail</sub> |
 | 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
 | 5422 | PlayerColorChange<br><sub> Change players color</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
