@@ -66,15 +66,15 @@
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; // type of the objective (see TKMObjectiveType for details) <br> aPriority: Integer; // Affects objective position in the list. Smaller numbers come first. Otherwise objectives keep order in which they were added <br> aStatus: TKMObjectiveStatus; // status of the objective (see TKMObjectiveStatus for details) <br> aCaption: String; // text displayed</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
 | - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported.</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
-| 4947 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| 4947 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
-| 4947 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String;</sub> | <sub></sub> |
-| 4947 | PlayerOverlaySetFormatted<br><sub></sub> | <sub>aPlayer: Shortint; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4947 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
+| 4947 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
+| 4947 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
+| 4947 | PlayerOverlaySetFormatted<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte;</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
-| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
-| - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Shortint; <br> aFileName: String; <br> Volume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
+| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
+| - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> Volume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
 | - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Market</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | -4943 | ShowMsg<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessage</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | -4943 | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageFormatted</sub> | <sub></sub> | <sub></sub> |

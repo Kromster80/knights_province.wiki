@@ -2,7 +2,7 @@
 
 | Ver<br>sion | State Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
-| - | FogRevealed<br><sub></sub> | <sub>aPlayer: Byte; <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | FogRevealed<br><sub></sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
 | - | GameTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | GroupAt<br><sub> Return UID of a group at requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
@@ -26,30 +26,30 @@
 | - | HouseWareInside<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWeaponsOrdered<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
-| - | IsFieldAt<br><sub> Check if there is a field owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom field must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
-| - | IsOrchardAt<br><sub> Check if there is a orchard owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom orchard must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
-| - | IsRoadAt<br><sub> Check if there is a road owned by player at coordinates</sub> | <sub>aPlayer: Shortint; // Player - player to whom road must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | IsFieldAt<br><sub> Check if there is a field owned by player at coordinates</sub> | <sub>aPlayer: Integer; // Player - player to whom field must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | IsOrchardAt<br><sub> Check if there is a orchard owned by player at coordinates</sub> | <sub>aPlayer: Integer; // Player - player to whom orchard must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
+| - | IsRoadAt<br><sub> Check if there is a road owned by player at coordinates</sub> | <sub>aPlayer: Integer; // Player - player to whom road must belong. -1 stands for any player <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
 | - | PeaceTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
-| - | PlayerAllianceCheck<br><sub></sub> | <sub>aPlayer1: Byte; <br> aPlayer2: Byte;</sub> | <sub>Boolean</sub> |
-| - | PlayerColorText<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
-| - | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
-| - | PlayerEnabled<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
-| - | PlayerGetAllGroups<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
-| - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
-| - | PlayerGetAllUnits<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer</sub> |
-| - | PlayerHouseCanBuild<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Boolean</sub> |
-| - | PlayerName<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>UnicodeString</sub> |
-| - | PlayerVictorious<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean</sub> |
-| - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType;</sub> | <sub>Byte</sub> |
-| - | StatArmyCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
-| - | StatCitizenCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
-| - | StatHouseTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aHouseType: TKMHouseType;</sub> | <sub>Integer</sub> |
+| - | PlayerAllianceCheck<br><sub></sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer;</sub> | <sub>Boolean</sub> |
+| - | PlayerColorText<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>UnicodeString</sub> |
+| - | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
+| - | PlayerEnabled<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
+| - | PlayerGetAllGroups<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>array of Integer</sub> |
+| - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>array of Integer</sub> |
+| - | PlayerGetAllUnits<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>array of Integer</sub> |
+| - | PlayerHouseCanBuild<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub>Boolean</sub> |
+| - | PlayerName<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>UnicodeString</sub> |
+| - | PlayerVictorious<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
+| - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType;</sub> | <sub>Byte</sub> |
+| - | StatArmyCount<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Integer</sub> |
+| - | StatCitizenCount<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Integer</sub> |
+| - | StatHouseTypeCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub>Integer</sub> |
 | - | StatPlayerCount<br><sub></sub> | <sub></sub> | <sub>Integer</sub> |
-| - | StatUnitCount<br><sub></sub> | <sub>aPlayer: Byte;</sub> | <sub>Integer</sub> |
-| - | StatUnitKilledCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
-| - | StatUnitLostCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
-| - | StatUnitTypeCount<br><sub></sub> | <sub>aPlayer: Byte; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
-| 4290 | StatWaresProducedCount<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Byte; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | StatUnitCount<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Integer</sub> |
+| - | StatUnitKilledCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| - | StatUnitLostCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| - | StatUnitTypeCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
+| 4290 | StatWaresProducedCount<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
 | - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitAt<br><sub> Return UID of the unit on requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
