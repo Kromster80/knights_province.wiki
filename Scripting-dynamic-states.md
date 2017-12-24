@@ -49,7 +49,9 @@
 | - | StatUnitKilledCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
 | - | StatUnitLostCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
 | - | StatUnitTypeCount<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType;</sub> | <sub>Integer</sub> |
-| 4290 | StatWaresProducedCount<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| 5606 | StatWaresBalance<br><sub> See how many wares player has at the moment</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| 5606 | StatWaresProduced<br><sub> See how many wares were produced by the player</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
+| -5606 | StatWaresProducedCount<br><sub> Replaced with StatWaresProduced</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType;</sub> | <sub></sub> |
 | - | SysRandom<br><sub></sub> | <sub></sub> | <sub>Single</sub> |
 | - | SysRandomI<br><sub></sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitAt<br><sub> Return UID of the unit on requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
