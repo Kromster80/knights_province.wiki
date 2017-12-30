@@ -7,6 +7,7 @@
 | - | GroupAt<br><sub> Return UID of a group at requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | GroupDead<br><sub> See if the group is dead (all members are dead)</sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
+| 5632 | GroupIsIdle<br><sub> See if the group is idle (ready to take orders)</sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
 | - | GroupMember<br><sub></sub> | <sub>aGroupID: Integer; <br> aMemberIndex: Integer;</sub> | <sub>Integer</sub> |
 | - | GroupMemberCount<br><sub> Returns how many member there are in this group</sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | GroupOwner<br><sub> Returns to which Hand this group belongs</sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
