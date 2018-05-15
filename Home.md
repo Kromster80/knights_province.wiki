@@ -1,5 +1,6 @@
 Welcome to the Knights Province wiki!
 
+* [Campaigns](https://github.com/Kromster80/knights_province/wiki/Campaigns) (unfinished)<br>
 * [Glossary](https://github.com/Kromster80/knights_province/wiki/Glossary)<br>
 * Scripting Dynamic
   * [Actions](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-actions)<br>
