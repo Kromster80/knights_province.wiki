@@ -22,8 +22,6 @@ Grain
 
 Bread
 
-Flour
-
 Leather
 
 Sausages
@@ -56,14 +54,6 @@ Horse
 
 Fish
 
-Mace
+Club
 
 Cider
-
-LongBow
-
-Wool
-
-Cloth
-
-Gambeson
