@@ -15,7 +15,8 @@
 | - | HouseDamage<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
 | - | HouseDeliveryBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
 | - | HouseDestroyed<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
-| - | HouseHasOccupant<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
+| -6102 | HouseHasOccupant<br><sub> Replaced with HouseHasWorker</sub> | <sub>aHouseID: Integer;</sub> | <sub></sub> |
+| 6102 | HouseHasWorker<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
 | - | HouseIsComplete<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
 | - | HouseOwner<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
 | - | HousePositionX<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |

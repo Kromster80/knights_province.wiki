@@ -15,7 +15,7 @@
 | - | GiveGroup<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
 | 4433 | GiveHouse<br><sub></sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
 | - | GiveUnit<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
-| - | GiveWares<br><sub> Wares are added to first Store</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
+| - | GiveWares<br><sub> Wares are added to first Camp</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GiveWeapons<br><sub> Weapons are added to first Barracks</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GroupOrderAttackHouse<br><sub></sub> | <sub>aGroupID: Integer; <br> aHouseID: Integer;</sub> | <sub></sub> |
 | - | GroupOrderAttackUnit<br><sub></sub> | <sub>aGroupID: Integer; <br> aUnitID: Integer;</sub> | <sub></sub> |
@@ -53,8 +53,8 @@
 | - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5374 | PlayerAIArmyCompositionReset<br><sub> Reset the rate at which AI should equip new warriors to 0</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | 5374 | PlayerAIArmyCompositionSet<br><sub> Change the rate at which AI should equip new warriors (units per hour)</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> aWarriorsPerHour: Word;</sub> | <sub></sub> |
-| 5458 | PlayerAIDefenceAdd<br><sub> Add defence position for players AI</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aDir: Word; <br> aGroupType: Word; <br> TKMGroupType: Word; <br> aGuardRadius: Word; <br> aRole: Word; // 0-Guards, 1-Reserve <br> aNumUnits: Word; <br> aUnitsPerRow: Word;</sub> | <sub>Boolean // Success or fail (due to bad parameters or already existing position)</sub> |
-| 5458 | PlayerAIDefenceRemove<br><sub> Remove defence position</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub> // Success or fail</sub> |
+| 5735 | PlayerAIDispositionAdd<br><sub> Add disposition for players AI</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aDir: Word; <br> aGroupType: Word; <br> TKMGroupType: Word; <br> aGuardRadius: Word; <br> aNumUnits: Word; <br> aUnitsPerRow: Word;</sub> | <sub>Boolean // Success or fail (due to bad parameters or already existing position)</sub> |
+| 5735 | PlayerAIDispositionRemove<br><sub> Remove disposition</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub> // Success or fail</sub> |
 | 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
 | 5422 | PlayerColorChange<br><sub> Change players color</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
@@ -63,7 +63,7 @@
 | 4943 | PlayerMessageFormatted<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 4943 | PlayerMessageGoto<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
 | 4943 | PlayerMessageGotoFormatted<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
-| 4994 | PlayerMessageOpen<br><sub> Send a message to the player, opening it at once (and setting the game on pause).</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
+| 4994 | PlayerMessageOpen<br><sub> Send a message to the player, opening it at once (and setting the game on pause after current tick is done)</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | 5027 | PlayerNameSet<br><sub> Rename a player (works only in Singleplayer and for AIs in Multiplayer) Note: renaming a player updates texts for all affected objectives created from goals</sub> | <sub>aPlayer: Integer; <br> aName: String;</sub> | <sub></sub> |
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; // type of the objective (see TKMObjectiveType for details) <br> aPriority: Integer; // Affects objective position in the list. Smaller numbers come first. Otherwise objectives keep order in which they were added <br> aStatus: TKMObjectiveStatus; // status of the objective (see TKMObjectiveStatus for details) <br> aCaption: String; // text displayed</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
@@ -75,8 +75,8 @@
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub></sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte;</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
-| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> Volume: Single;</sub> | <sub></sub> |
-| - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> Volume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
+| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single;</sub> | <sub></sub> |
+| - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
 | - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Market</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | -4943 | ShowMsg<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessage</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | -4943 | ShowMsgFormatted<br><sub> Input text is ANSI with libx codes to substitute Replaced with PlayerMessageFormatted</sub> | <sub></sub> | <sub></sub> |
