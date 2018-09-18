@@ -14,7 +14,7 @@
 | 5422 | ArrayHasElementS<br><sub> Checks whether requested array has specified single number</sub> | <sub>aElement: Single; <br> aArray: array of Single;</sub> | <sub>Boolean</sub> |
 | 5422 | EnsureRangeI<br><sub> Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>aValue: Integer; <br> aMin: Integer; <br> aMax: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | EnsureRangeS<br><sub> Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>aValue: Single; <br> aMin: Single; <br> aMax: Single;</sub> | <sub>Single</sub> |
-| 5422 | Format<br><sub> Wrapper for pascal Format function Formats aFormatting string with specified aData array of parameters</sub> | <sub>aFormatting: String; <br> aData: array of const;</sub> | <sub>string</sub> |
+| 5422 | Format<br><sub> Wrapper for pascal Format function Formats aFormat string with specified aArgs array of arguments</sub> | <sub>aFormat: String; <br> aArgs: array of const;</sub> | <sub>string</sub> |
 | 5422 | HexToInt<br><sub> Converts hex string into a number</sub> | <sub>aHexString: String; // HexString should be in form "1234AB", without $ or 0x prefix</sub> | <sub>Integer</sub> |
 | 5422 | IfThen<br><sub> Checks condition aBool and returns aTrue/aFalse string depending on check result</sub> | <sub>aBool: Boolean; <br> aTrue: AnsiString; <br> aFalse: AnsiString;</sub> | <sub>AnsiString</sub> |
 | 5422 | IfThenI<br><sub> Checks condition aBool and returns aTrue/aFalse integer depending on check result</sub> | <sub>aBool: Boolean; <br> aTrue: Integer; <br> aFalse: Integer;</sub> | <sub>Integer</sub> |
@@ -32,6 +32,8 @@
 | 5422 | MinInArrayS<br><sub> Returns min number of array elements</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub> |
 | 5422 | MinS<br><sub> Returns min number of two specified</sub> | <sub>A: Single; <br> B: Single;</sub> | <sub>Single</sub> |
 | 5422 | Power<br><sub></sub> | <sub>Base: Extended; <br> Exp: Extended; // xponentation, returns base "Base" raised to power "Exp". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>Extended</sub> |
+| 6683 | Random<br><sub> Returns random float within 0..1</sub> | <sub></sub> | <sub>Single</sub> |
+| 6683 | RandomI<br><sub> Returns random integer within 0..aMax-1</sub> | <sub>aMax: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | Sqr<br><sub> Returns A^2 = A*A</sub> | <sub>A: Extended;</sub> | <sub>Extended</sub> |
 | 5422 | SumI<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | SumS<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub> |
