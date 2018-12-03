@@ -21,6 +21,7 @@
 | - | GroupOrderSplit<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer // UID of the separated group</sub> |
 | - | GroupOrderStorm<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub></sub> |
 | - | GroupOrderWalk<br><sub></sub> | <sub>aGroupID: Integer; <br> X: Word; <br> Y: Word; <br> aDirection: Word;</sub> | <sub></sub> |
+| 6982 | GroupOwnerChange<br><sub> Change owner of the group. Technically it kills old units and creates new ones with the same basic props (type, position, direction, hp, condition). All the advanced props and states do not get copied over. If old group was moving/fighting, it is not guaranteed that new group units will be placed on the sam positions</sub> | <sub>aGroupId: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new group</sub> |
 | - | GroupSetFormation<br><sub></sub> | <sub>aGroupID: Integer; <br> aNumColumns: Byte;</sub> | <sub></sub> |
 | - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word; // number of hitpoints to take</sub> | <sub></sub> |
 | - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word; // number of hitpoints to give</sub> | <sub></sub> |
@@ -78,4 +79,4 @@
 | 6692 | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerSec: Integer; // Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)</sub> | <sub></sub> |
 | - | UnitKill<br><sub> Kills a unit Actual death could still take up to a couple of ticks, until all internal interactions are resolved Units in training can not die until they are trained.</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Makes unit die without exiting house, death animation and sound</sub> | <sub></sub> |
 | - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| 5128 | UnitOwnerChange<br><sub> Change owner of the unit. Technically it is kills old unit and creates a new one with the same basic props (type, position, direction, hp, condition, wares). All the advanced props and states do not get copied over.</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
+| 5128 | UnitOwnerChange<br><sub> Change owner of the unit. Technically it kills old unit and creates a new one with the same basic props (type, position, direction, hp, condition, wares). All the advanced props and states do not get copied over. Warriors need to change owner via GroupOwnerChange (even single ones)</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
