@@ -33,7 +33,7 @@
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub> Allow the house to be built irregardless of preceeding houses availability</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
-| - | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlocked: Boolean;</sub> | <sub></sub> |
+| 7021 | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlock: Integer;</sub> | <sub></sub> |
 | - | HouseWeaponsOrderSet<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aAmount: Integer;</sub> | <sub></sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer; <br> aChopOnly: Boolean;</sub> | <sub></sub> |
 | - | PlanAddField<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |

@@ -13,7 +13,7 @@
 | - | GroupOwner<br><sub> Returns to which Hand this group belongs</sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | HouseAt<br><sub> Get the house at coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | HouseDamage<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Integer</sub> |
-| - | HouseDeliveryBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
+| -7015 | HouseDeliveryBlocked<br><sub> Use HouseWareBlock instead</sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
 | - | HouseDestroyed<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
 | -6102 | HouseHasOccupant<br><sub> Replaced with HouseHasWorker</sub> | <sub>aHouseID: Integer;</sub> | <sub></sub> |
 | 6102 | HouseHasWorker<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
@@ -24,7 +24,7 @@
 | - | HouseRepair<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
 | 4820 | HouseTrainQueuePeek<br><sub> Get the unit type in the houses queue (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub>TKMUnitType</sub> |
 | - | HouseType<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>TKMHouseType</sub> |
-| - | HouseWareBlocked<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Boolean</sub> |
+| 7021 | HouseWareBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWareInside<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWeaponsOrdered<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer;</sub> | <sub>Boolean</sub> |
