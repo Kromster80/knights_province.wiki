@@ -1,1 +1,2 @@
- - **Add HAND_AI_CHARACTER** after HAND_ALLOW_AI / HAND_ALLOW_HUMAN
+ - **Add HAND_AI_CHARACTER** after HAND_ALLOW_AI / HAND_ALLOW_HUMAN;
+ - HAND_AI_CHARACTER needs to be either alone or with a number: 0 for Story AI character, 1 for Custom AI character;
