@@ -10,3 +10,15 @@ To upgrade static mission script (.DAT) following changes need to be made:
    - Add `!HAND_ACTIVATE` to it as well
 
  - **Finally upgrade the script version.** Change `!VERSION` value in the header to 3;
+
+Addendum:
+
+There are 4 basic hand alignments now:
+ - Neutral. Can not be played by Human nor AI. Should have only animals.
+ - Human. Can be played only by Human player.
+ - Sparring. Can be played only by AI player. 
+ - Skirmish. Can be played by Human or AI. 
+
+Sparring hand can be of 3 different characters:
+ - Story. This AI type is best suited for ..
+ - Custom. This AI will ..
