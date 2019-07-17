@@ -12,6 +12,7 @@
 | 5102 | OnTerrainTrigger<br><sub> Happens when a unit enters terrain trigger area (or gets spawned in to it, or exits a house)</sub> | <sub>aTriggerId: Integer; <br> aUnit: Integer; <br> aX: Word; <br> aY: Word;</sub> |
 | - | OnTick<br><sub> Happens right after OnMissionStart; First tick is '1'</sub> | <sub>aTick: Integer;</sub> |
 | - | OnUnitDied<br><sub></sub> | <sub>aUnit: Integer; <br> aKillerOwner: Integer;</sub> |
+| 7023 | OnUnitGiven<br><sub></sub> | <sub>aUnit: Integer;</sub> |
 | - | OnUnitTrained<br><sub></sub> | <sub>aUnit: Integer;</sub> |
 | 4349 | OnUnitWoundedByHouse<br><sub> A unit was attacked by an enemy house (surely a Tower)</sub> | <sub>aUnit: Integer; <br> aAttackerHouse: Integer;</sub> |
 | 4349 | OnUnitWoundedByUnit<br><sub> A unit was attacked by an enemy unit</sub> | <sub>aUnit: Integer; <br> aAttackerUnit: Integer;</sub> |

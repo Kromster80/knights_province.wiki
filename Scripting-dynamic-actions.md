@@ -8,9 +8,9 @@
 | - | FogRevealAll<br><sub> Reveal whole map</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogRevealCircle<br><sub> Reveal circle</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogRevealRect<br><sub> Reveal rectangle</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
-| - | GiveGroup<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
+| - | GiveGroup<br><sub> Gives group to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
 | 4433 | GiveHouse<br><sub> Places house on terrain, removing removable objects below it (trees and such)</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
-| - | GiveUnit<br><sub></sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
+| - | GiveUnit<br><sub> Gives unit to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
 | - | GiveWares<br><sub> Wares are added to first Camp</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GiveWeapons<br><sub> Weapons are added to first Barracks</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GroupOrderAttackHouse<br><sub></sub> | <sub>aGroupID: Integer; <br> aHouseID: Integer;</sub> | <sub></sub> |
@@ -21,10 +21,10 @@
 | - | GroupOrderSplit<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer // UID of the separated group</sub> |
 | - | GroupOrderStorm<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub></sub> |
 | - | GroupOrderWalk<br><sub></sub> | <sub>aGroupID: Integer; <br> X: Word; <br> Y: Word; <br> aDirection: Word;</sub> | <sub></sub> |
-| 6982 | GroupOwnerChange<br><sub> Change owner of the group. Technically it kills old units and creates new ones with the same basic props (type, position, direction, hp, condition). All the advanced props and states do not get copied over. If old group was moving/fighting, it is not guaranteed that new group units will be placed on the sam positions</sub> | <sub>aGroupId: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new group</sub> |
+| 6982 | GroupOwnerChange<br><sub> Change owner of the group. Technically it kills old units and creates new ones with the same basic props (type, position, direction, hp, condition). All the advanced props and states do not get copied over. If old group was moving/fighting, it is not guaranteed that new group units will be placed on the same positions</sub> | <sub>aGroupId: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new group</sub> |
 | - | GroupSetFormation<br><sub></sub> | <sub>aGroupID: Integer; <br> aNumColumns: Byte;</sub> | <sub></sub> |
-| - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word; // number of hitpoints to take</sub> | <sub></sub> |
-| - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word; // number of hitpoints to give</sub> | <sub></sub> |
+| - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word; // number of hitpoints to take from the house</sub> | <sub></sub> |
+| - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word; // number of hitpoints to give to the house</sub> | <sub></sub> |
 | - | HouseAddWaresTo<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | HouseAllow<br><sub> Allow or block the house from being built</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean; // Wherever to play the sound and leave rubble on terrain or not</sub> | <sub></sub> |
@@ -46,7 +46,7 @@
 | 5735 | PlayerAIDispositionAdd<br><sub> Add disposition for players AI</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aDir: Word; <br> aGroupType: Word; <br> TKMGroupType: Word; <br> aGuardRadius: Word; <br> aNumUnits: Word; <br> aUnitsPerRow: Word;</sub> | <sub>Boolean // Success or fail (due to bad parameters or already existing position)</sub> |
 | 5735 | PlayerAIDispositionRemove<br><sub> Remove disposition</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub> // Success or fail</sub> |
 | 4053 | PlayerAllianceChange<br><sub> Change alliance between players. Always symmetrical</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aAllied: Boolean; // Ally or enemy <br> aShareFOW: Boolean; // Start sharing FOW between players</sub> | <sub></sub> |
-| 5422 | PlayerColorChange<br><sub> Change players color</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
+| 5422 | PlayerColorChange<br><sub> Change players color. Note that animals have their own colors on the minimap</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
 | 4943 | PlayerMessage<br><sub> Input text with libx codes to substitute</sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
@@ -67,7 +67,7 @@
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
 | - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single;</sub> | <sub></sub> |
 | - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
-| - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Market</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
+| - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Marketplace</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> aX: Word; <br> aY: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
 | 6620 | TerrainParticleEmitterAdd<br><sub> Adds particle emitter on to terrain. Replaces any existing emitter on the spot</sub> | <sub>aX: Word; <br> aY: Word; <br> aType: Integer;</sub> | <sub></sub> |
