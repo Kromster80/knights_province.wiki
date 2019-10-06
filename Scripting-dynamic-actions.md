@@ -74,6 +74,7 @@
 | 6620 | TerrainParticleEmitterDelete<br><sub> Remove particle emitter from terrain</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub></sub> |
 | 5094 | TerrainTriggerAdd<br><sub> Adds rectangle trigger area on to terrain</sub> | <sub>aLeft: Word; <br> aTop: Word; <br> aRight: Word; <br> aBottom: Word;</sub> | <sub>Integer // Id of trigger in case of success. Otherwise -1.</sub> |
 | 5094 | TerrainTriggerDelete<br><sub> Remove trigger area from terrain</sub> | <sub>aId: Integer;</sub> | <sub></sub> |
+| 7968 | UnitCarryGive<br><sub> Give wares to the unit (only Wagons supported yet)</sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares Given (could be 0 or smaller than requested due to max Wagon capacity and ware type mismatch)</sub> |
 | 2732 | UnitCarryTake<br><sub> Take wares from the unit (only Wagons supported yet)</sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken (0 if unsuccessfull)</sub> |
 | - | UnitDirectionSet<br><sub> Make idle unit face specified direction</sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
 | 6692 | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerSec: Integer; // Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)</sub> | <sub></sub> |
