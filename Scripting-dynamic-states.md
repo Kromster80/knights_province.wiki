@@ -3,7 +3,7 @@
 | Ver<br>sion | State Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
 | - | FogRevealed<br><sub> See if tile is revealed (known or live)</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> | <sub>Boolean</sub> |
-| - | GameTime<br><sub></sub> | <sub></sub> | <sub>Cardinal</sub> |
+| - | GameTime<br><sub> Deprecated. Please use the time provided by OnTick event</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | GroupAt<br><sub> Return UID of a group at requested coordinates</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<br><sub></sub> | <sub>aGroupID: Integer;</sub> | <sub>Integer</sub> |
 | - | GroupDead<br><sub> See if the group is dead (all members are dead)</sub> | <sub>aGroupID: Integer;</sub> | <sub>Boolean</sub> |
@@ -34,7 +34,7 @@
 | - | PeaceTime<br><sub> Get the peacetime (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | PlayerAllianceCheck<br><sub></sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer;</sub> | <sub>Boolean</sub> |
 | - | PlayerColorText<br><sub> Get the string with color code of the player</sub> | <sub>aPlayer: Integer;</sub> | <sub>UnicodeString</sub> |
-| /* Version: | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
+| - | PlayerDefeated<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
 | - | PlayerEnabled<br><sub> Check if hand is enabled (chosen to be played by anyone on mission start)</sub> | <sub>aPlayer: Integer;</sub> | <sub>Boolean</sub> |
 | - | PlayerGetAllGroups<br><sub> Get list of all players groups</sub> | <sub>aPlayer: Integer;</sub> | <sub>array of Integer</sub> |
 | - | PlayerGetAllHouses<br><sub></sub> | <sub>aPlayer: Integer;</sub> | <sub>array of Integer</sub> |
