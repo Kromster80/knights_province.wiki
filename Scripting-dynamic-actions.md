@@ -8,9 +8,9 @@
 | - | FogRevealAll<br><sub> Reveal whole map</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogRevealCircle<br><sub> Reveal circle</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogRevealRect<br><sub> Reveal rectangle</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
-| - | GiveGroup<br><sub> Gives group to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group</sub> |
-| 4433 | GiveHouse<br><sub> Places house on terrain, removing removable objects below it (trees and such)</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house</sub> |
-| - | GiveUnit<br><sub> Gives unit to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit</sub> |
+| - | GiveGroup<br><sub> Gives group to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word; <br> aCount: Word; <br> aColumns: Word;</sub> | <sub>Integer // UID of the group on success</sub> |
+| 4433 | GiveHouse<br><sub> Places house on terrain, removing removable objects below it (trees and such)</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Integer // UID of the house on success</sub> |
+| - | GiveUnit<br><sub> Gives unit to a player</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> X,Y: Word; <br> aDir: Word;</sub> | <sub>Integer // UID of the unit on success</sub> |
 | - | GiveWares<br><sub> Wares are added to first Camp</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GiveWeapons<br><sub> Weapons are added to first Barracks</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | GroupOrderAttackHouse<br><sub></sub> | <sub>aGroupID: Integer; <br> aHouseID: Integer;</sub> | <sub></sub> |
@@ -25,7 +25,7 @@
 | - | GroupSetFormation<br><sub></sub> | <sub>aGroupID: Integer; <br> aNumColumns: Byte;</sub> | <sub></sub> |
 | - | HouseAddDamage<br><sub></sub> | <sub>aHouseID: Integer; <br> aDamage: Word; // number of hitpoints to take from the house</sub> | <sub></sub> |
 | - | HouseAddRepair<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepair: Word; // number of hitpoints to give to the house</sub> | <sub></sub> |
-| - | HouseAddWaresTo<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
+| -7981 | HouseAddWaresTo<br><sub> Renamed into HouseWareAdd</sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | HouseAllow<br><sub> Allow or block the house from being built</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean; // Wherever to play the sound and leave rubble on terrain or not</sub> | <sub></sub> |
 | 5194 | HouseOwnerChange<br><sub> Change owner of the House. Technically it is kills old House and creates a new one with the same basic props (type, position, direction, hp, ..). All the advanced props and states do not get copied over. Wares do not get copied over yet.</sub> | <sub>aHouseID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new House</sub> |
@@ -33,6 +33,7 @@
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
 | 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub> Allow the house to be built irregardless of preceeding houses availability</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
+| 7981 | HouseWareAdd<br><sub> Adds wares to specified house</sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word; // number of wares to add. Gets trimmed to not exceed house max storage</sub> | <sub></sub> |
 | 7021 | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlock: Integer;</sub> | <sub></sub> |
 | - | HouseWeaponsOrderSet<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aAmount: Integer;</sub> | <sub></sub> |
 | - | HouseWoodcutterChopOnly<br><sub></sub> | <sub>aHouseID: Integer; <br> aChopOnly: Boolean;</sub> | <sub></sub> |
@@ -57,7 +58,7 @@
 | 5027 | PlayerNameSet<br><sub> Rename a player (works only in Singleplayer and for AIs in Multiplayer) Note: renaming a player updates texts for all affected objectives created from goals</sub> | <sub>aPlayer: Integer; <br> aName: String;</sub> | <sub></sub> |
 | 3026 | PlayerObjectiveAdd<br><sub> Add objective for the player</sub> | <sub>aPlayer: Integer; <br> aObjectiveType: TKMObjectiveType; // type of the objective (see TKMObjectiveType for details) <br> aPriority: Integer; // Affects objective position in the list. Smaller numbers come first. Otherwise objectives keep order in which they were added <br> aStatus: TKMObjectiveStatus; // status of the objective (see TKMObjectiveStatus for details) <br> aCaption: String; // text displayed</sub> | <sub>Integer // UID of the objective</sub> |
 | 3026 | PlayerObjectiveUpdateStatus<br><sub> Update objective status</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aStatus: TKMObjectiveStatus;</sub> | <sub></sub> |
-| - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported.</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
+| - | PlayerObjectiveUpdateText<br><sub> Update objective text displayed in GUI. Color-coding is supported</sub> | <sub>aPlayer: Integer; <br> aObjectiveId: Integer; <br> aText: String;</sub> | <sub></sub> |
 | 4947 | PlayerOverlayAppend<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | 4947 | PlayerOverlayAppendFormatted<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | 4947 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
@@ -65,8 +66,8 @@
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub> Change ware distribution between players houses</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte; // New value (0..5)</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
-| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single;</sub> | <sub></sub> |
-| - | PlayWAVAtLocation<br><sub></sub> | <sub>aPlayer: Integer; <br> aFileName: String; <br> aVolume: Single; <br> X: Word; <br> Y: Word;</sub> | <sub></sub> |
+| - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFilename: String; // Name of the file from the map folder, without a path <br> aVolume: Single;</sub> | <sub></sub> |
+| - | PlayWAVAtLocation<br><sub> Play WAV file at specified location on map</sub> | <sub>aPlayer: Integer; <br> aFilename: String; // Name of the file from the map folder, without a path <br> aVolume: Single; <br> X: Word; // X tile coordinate <br> Y: Word; // Y tile coordinate</sub> | <sub></sub> |
 | - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Marketplace</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> aX: Word; <br> aY: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
