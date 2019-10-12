@@ -7,8 +7,9 @@
 | - | OnHouseDestroyed<br><sub></sub> | <sub>aHouse: Integer; <br> aDestroyerIndex: Integer;</sub> |
 | - | OnHousePlanPlaced<br><sub></sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aType: TKMHouseType;</sub> |
 | - | OnMissionStart<br><sub> Happens right before OnTick(1);</sub> | <sub></sub> |
-| - | OnPlayerDefeated<br><sub></sub> | <sub>aPlayer: Integer;</sub> |
-| - | OnPlayerVictory<br><sub></sub> | <sub>aPlayer: Integer;</sub> |
+| - | OnPlayerDefeated<br><sub> Happens when player gets defeated</sub> | <sub>aPlayer: Integer;</sub> |
+| - | OnPlayerVictory<br><sub> Happens when player gets victory</sub> | <sub>aPlayer: Integer;</sub> |
+| 7996 | OnScriptButtonClick<br><sub> Occurs when player clicks on a button in the message. Note that click events may come in late and/or repeated.</sub> | <sub>aPlayer: Integer; // Player who clicked the button <br> aTag: Integer; // Tag of the button</sub> |
 | 5102 | OnTerrainTrigger<br><sub> Happens when a unit enters terrain trigger area (or gets spawned in to it, or exits a house)</sub> | <sub>aTriggerId: Integer; <br> aUnit: Integer; <br> aX: Word; <br> aY: Word;</sub> |
 | - | OnTick<br><sub> Happens right after OnMissionStart; First tick is '1'</sub> | <sub>aTick: Integer;</sub> |
 | - | OnUnitDied<br><sub></sub> | <sub>aUnit: Integer; <br> aKillerOwner: Integer;</sub> |
