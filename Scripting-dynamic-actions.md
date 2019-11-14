@@ -2,6 +2,21 @@
 
 | Ver<br>sion | Action Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
+| 8155 | CinematicBarsHide<br><sub> Hides cinematic black bars around the screen</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicBarsShow<br><sub> Shows cinematic black bars around the screen</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicBegin<br><sub> Starts cinematic mode. Blocks all viewport controls</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicEnd<br><sub> Ends cinematic mode. Unblocks viewport controls</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicFadeIn<br><sub> Gradually reveals the screen from full black</sub> | <sub>aDurationSec: Single; // effect duration in seconds</sub> | <sub></sub> |
+| 8155 | CinematicFadeOut<br><sub> Gradually darkens the screen to full black</sub> | <sub>aDurationSec: Single; // effect duration in seconds</sub> | <sub></sub> |
+| 8155 | CinematicSubtitle<br><sub> Shows the subtitles</sub> | <sub>aText: String;</sub> | <sub></sub> |
+| 8155 | CinematicText<br><sub> Shows the text in the middle of the screen</sub> | <sub>aText: String; <br> aScale: Byte; // Text scale 1..16</sub> | <sub></sub> |
+| 8155 | CinematicViewMoveTo<br><sub> Moves the camera</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aZoom: Single; <br> aDurationSec: Single; // move duration in seconds</sub> | <sub></sub> |
+| 8155 | CinematicViewMoveToEx<br><sub> Moves the camera with more control over the setup</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aPitch: Single; <br> aDist: Single; <br> aFOV: Single; <br> aDurationSec: Single; // move duration in seconds</sub> | <sub></sub> |
+| 8155 | CinematicViewReset<br><sub> Resets the camera to default orientation and zoom</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicViewRevert<br><sub> Restores player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
+| 8155 | CinematicViewSetTo<br><sub> Sets the camera</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aZoom: Single;</sub> | <sub></sub> |
+| 8155 | CinematicViewSetToEx<br><sub> Sets the camera with more control over the setup</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aPitch: Single; <br> aDist: Single; <br> aFOV: Single;</sub> | <sub></sub> |
+| 8155 | CinematicViewStore<br><sub> Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<br><sub> Cover circle with fog</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogCoverRect<br><sub> Cover rectangle with fog</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
@@ -84,6 +99,3 @@
 | - | UnitKill<br><sub> Kills a unit Actual death could still take up to a couple of ticks, until all internal interactions are resolved Units in training can not die until they are trained.</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Makes unit die without exiting house, death animation and sound</sub> | <sub></sub> |
 | - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5128 | UnitOwnerChange<br><sub> Change owner of the unit. Technically it kills old unit and creates a new one with the same basic props (type, position, direction, hp, condition, wares). All the advanced props and states do not get copied over. Warriors need to change owner via GroupOwnerChange (even single ones)</sub> | <sub>aUnitID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
-| 8132 | ViewportPositionSet<br><sub> Instantly moves the viewport to specified position on terrain (vertice-based)</sub> | <sub>aX: Single; <br> aY: Single;</sub> | <sub></sub> |
-| 8132 | ViewportReset<br><sub> Instantly resets the viewport heading direction and zoom to default</sub> | <sub></sub> | <sub></sub> |
-| 8132 | ViewportZoomSet<br><sub> Instantly sets the viewport zoom factor (within 0..1 range)</sub> | <sub>aZoom: Single;</sub> | <sub></sub> |
