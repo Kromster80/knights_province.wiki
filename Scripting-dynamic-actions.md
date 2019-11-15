@@ -15,6 +15,7 @@
 | 8155 | CinematicViewReset<br><sub> Resets the camera to default orientation and zoom</sub> | <sub></sub> | <sub></sub> |
 | 8155 | CinematicViewRevert<br><sub> Restores player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
 | 8155 | CinematicViewSetTo<br><sub> Sets the camera</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aZoom: Single;</sub> | <sub></sub> |
+| 8166 | CinematicViewSetToDefault<br><sub> Sets the camera X and Y. Heading and zoom are set to default</sub> | <sub>aX: Single; <br> aY: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewSetToEx<br><sub> Sets the camera with more control over the setup</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aPitch: Single; <br> aDist: Single; <br> aFOV: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewStore<br><sub> Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
@@ -88,6 +89,9 @@
 | - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Marketplace</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> aX: Word; <br> aY: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
+| 8166 | TerrainHighlightDelete<br><sub> Delete highlight previously placed on terrain</sub> | <sub>aUID: Integer;</sub> | <sub></sub> |
+| 8166 | TerrainHighlightFill<br><sub> Add highlighted area to terrain</sub> | <sub>aX: Single; <br> aY: Single; <br> aWidth: Single; <br> aHeight: Single; <br> aColor: Cardinal;</sub> | <sub>Integer</sub> |
+| 8166 | TerrainHighlightLine<br><sub> Add outline highlight to terrain</sub> | <sub>aX: Single; <br> aY: Single; <br> aWidth: Single; <br> aHeight: Single; <br> aThickness: Single; <br> aColor: Cardinal;</sub> | <sub>Integer</sub> |
 | 6620 | TerrainParticleEmitterAdd<br><sub> Adds particle emitter on to terrain. Replaces any existing emitter on the spot</sub> | <sub>aX: Word; <br> aY: Word; <br> aType: Integer;</sub> | <sub></sub> |
 | 6620 | TerrainParticleEmitterDelete<br><sub> Remove particle emitter from terrain</sub> | <sub>aX: Word; <br> aY: Word;</sub> | <sub></sub> |
 | 5094 | TerrainTriggerAdd<br><sub> Adds rectangle trigger area on to terrain</sub> | <sub>aLeft: Word; <br> aTop: Word; <br> aRight: Word; <br> aBottom: Word;</sub> | <sub>Integer // Id of trigger in case of success. Otherwise -1.</sub> |
