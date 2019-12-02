@@ -1,6 +1,6 @@
 To upgrade static mission script (.DAT) following changes need to be made:
 
- - **All hands need to be activated.** Add `!HAND_ACTIVATE command after `!HAND_ALLOW_AI` / `!HAND_ALLOW_HUMAN`. No parameters needed;
+ - **All hands need to be activated.** Add `!HAND_ACTIVATE` command after `!HAND_ALLOW_AI` / `!HAND_ALLOW_HUMAN`. No parameters needed;
 
  - **Sparring hands may need a character set up.** If you have a sparring hand (one that is only `!HAND_ALLOW_AI`), then you should add `!HAND_AI_CHARACTER` command after `!HAND_ACTIVATE` with parameter (0 for Story AI character, 1 for Custom AI character). Sparring hands are Story by default;
 
