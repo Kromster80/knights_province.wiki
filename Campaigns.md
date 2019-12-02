@@ -9,9 +9,10 @@
 * * *
 Below text needs updating ..
 
- * *(n/a) Click Load Picture and select an image for the map background on the briefing screen*
+ * Set the chapter count (1 will do for start)
+ * Fill in the 1st chapter background image ("somename.png"). The image should be placed in the campaign folder (`Knights Province\campaigns\My Cool Campaign\somename.png`). The image should be 1024*768 pixels (other sizes are okay, as long as proportions are 4x3)
  * Set the mission count
- * Select each mission and drag its node to the correct location on the campaign map
+ * Select each mission marker and drag its node to the correct location on the campaign map
  * Set each missions folder name (e.g. `MissionOne`)
  * Click Save and save it as info.xml under your campaign folder, for example `campaigns\My Cool Campaign\info.xml`. This will also save images.rxx which contains the map background image
  * Create a file text.eng.libx under your campaign folder, for example `campaigns\My Cool Campaign\text.eng.libx`. Open it in a text editor and enter the required text (look at the original campaigns for the file format, 0 is the title, 10 and onwards is mission briefings)
