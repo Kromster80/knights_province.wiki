@@ -11,3 +11,8 @@ Welcome to the Knights Province wiki!
 * [Scripting Static - Commands](https://github.com/Kromster80/knights_province/wiki/Scripting-static-commands)<br>
 * [Units](https://github.com/Kromster80/knights_province/wiki/Units)<br>
 * [Wares](https://github.com/Kromster80/knights_province/wiki/Wares)<br>
+
+One-time upgrade instructions:
+  * [Upgrading campaigns from Version 1 (pre Alpha 11) to Version 2 (post Alpha 11)](https://github.com/Kromster80/knights_province/wiki/Upgrading-campaigns-from-Version-1-(pre-Alpha-11)-to-Version-2-(post-Alpha-11))<br>
+  * [Upgrading missions from Version 2 (pre Alpha 10.1) to Version 3 (post Alpha 10)
+](https://github.com/Kromster80/knights_province/wiki/Upgrading-missions-from-Version-2-(pre-Alpha-10.1)-to-Version-3-(post-Alpha-10))<br>
