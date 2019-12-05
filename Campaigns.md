@@ -23,7 +23,10 @@ If you are unsure look at the original campaigns and make sure you have the same
 
 #### Optional steps
 
-##### Translations 
+##### Scripting
+ ...
+
+##### Translations
 Run `TranslationManager.exe` from the main Knights Province folder and select your campaign text file, for example `campaigns\My Cool Campaign\text.eng.libx`. Enter translations for your campaign in the appropriate boxes and click save. Languages which do not have a translation will use English instead.
 ##### Audio
 Place the mission briefing audio as MP3 files in each mission folder, for example `campaigns\My Cool Campaign\MissionOne\MissionOne.eng.mp3`. You can provide the audio in any language by using the appropriate language code instead of eng.
