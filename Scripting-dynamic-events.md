@@ -4,7 +4,7 @@
 | ------- | --------------- | -------------------- |
 | 8250 | OnCampaignMenu<br><sub> A campaign menu has been opened. Campaign-only action!</sub> | <sub></sub> |
 | - | OnHouseBuilt<br><sub> A house has finished construction</sub> | <sub>aHouse: Integer;</sub> |
-| 7820 | OnHouseDamaged<br><sub> A house got damaged</sub> | <sub>aHouse: Integer; <br> aAttacker: ; // Attacker - UID of the attacked, can be a house, a unit or noone (e.g. if damage was applied from script) <br> TKMEntity: ;</sub> |
+| 7820 | OnHouseDamaged<br><sub> A house got damaged</sub> | <sub>aHouse: Integer; <br> aAttacker: Integer; // Attacker - UID of the attacked, can be a house, a unit or noone (e.g. if damage was applied from script)</sub> |
 | - | OnHouseDestroyed<br><sub></sub> | <sub>aHouse: Integer; <br> aDestroyerIndex: Integer;</sub> |
 | - | OnHousePlanPlaced<br><sub></sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aType: TKMHouseType;</sub> |
 | - | OnMissionStart<br><sub> Happens right before OnTick(1);</sub> | <sub></sub> |
