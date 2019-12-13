@@ -20,4 +20,4 @@ To upgrade the campaign description to version #2 you will need to open the camp
 ```  
 `Chapter` is the reference to the Chapter section above. `Title` and `Briefing` are references to text lines from libx.
 
-In the end you should have info.xml looking like the stock one (e.g. \campaigns\Introduction\info.xml)
+In the end you should have info.xml looking like the stock one (e.g. `\campaigns\Introduction\info.xml`)
