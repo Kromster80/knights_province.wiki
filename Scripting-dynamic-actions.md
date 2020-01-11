@@ -23,6 +23,8 @@
 | 8166 | CinematicViewSetToDefault<br><sub> Sets the camera X and Y. Heading and zoom are set to default</sub> | <sub>aX: Single; <br> aY: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewSetToEx<br><sub> Sets the camera with more control over the setup</sub> | <sub>aX: Single; <br> aY: Single; <br> aHeading: Single; <br> aPitch: Single; <br> aDist: Single; <br> aFOV: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewStore<br><sub> Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
+| 8461 | FenceAdd<br><sub> Set a fence on terrain</sub> | <sub>X,Y: Word; <br> aDir: Word; <br> aFenceType: Integer; // Type of the fence (default = 1) <br> aPlayer: Integer; // Owner of the fence</sub> | <sub>Boolean // Success or fail</sub> |
+| 8461 | FenceRemove<br><sub> Remove fence from terrain</sub> | <sub>X,Y: Word; <br> aDir: Word;</sub> | <sub></sub> |
 | - | FogCoverAll<br><sub> Cover whole map with fog of war for specified player</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<br><sub> Cover circle with fog of war</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aRadius: Word;</sub> | <sub></sub> |
 | - | FogCoverRect<br><sub> Cover rectangle with fog of war</sub> | <sub>aPlayer: Integer; <br> X1: Word; <br> Y1: Word; <br> X2: Word; <br> Y2: Word;</sub> | <sub></sub> |
@@ -87,11 +89,11 @@
 | 4947 | PlayerOverlaySet<br><sub></sub> | <sub>aPlayer: Integer; <br> aText: String;</sub> | <sub></sub> |
 | -8131 | PlayerOverlaySetFormatted<br><sub> Formatted messages can be made with Utils.Format()</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | - | PlayerShareFog<br><sub> Start or stop sharing FOW between players. This can be done assymetrically True means that aPlayer1 shares his FOW with aPlayer2 (in other words, P1 allows P2 to see his FOW</sub> | <sub>aPlayer1: Integer; <br> aPlayer2: Integer; <br> aShare: Boolean;</sub> | <sub></sub> |
+| 8460 | PlayerTradeAllow<br><sub> Allows or forbids trading of certain ware in Marketplace</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | - | PlayerWareDistribution<br><sub> Change ware distribution between players houses</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aHouseType: TKMHouseType; <br> aAmount: Byte; // New value (0..5)</sub> | <sub></sub> |
 | - | PlayerWin<br><sub> Sets all player IDs in aVictors to victorious. All other players are set to defeated.</sub> | <sub>aVictors: array of Integer; <br> aTeamVictory: Boolean; // If all teammates win too</sub> | <sub></sub> |
 | - | PlayWAV<br><sub> Play WAV file</sub> | <sub>aPlayer: Integer; <br> aFilename: String; // Name of the file from the map folder, without a path. Must have ".wav" extension. <br> aVolume: Single; // Playback volume. From 0.0 to 1.0</sub> | <sub></sub> |
 | - | PlayWAVAtLocation<br><sub> Play WAV file at specified location on map</sub> | <sub>aPlayer: Integer; <br> aFilename: String; // Name of the file from the map folder, without a path. Must have ".wav" extension. <br> aVolume: Single; // Playback volume. From 0.0 to 1.0 <br> X: Word; // X tile coordinate <br> Y: Word; // Y tile coordinate</sub> | <sub></sub> |
-| - | SetTradeAllowed<br><sub> Allows or forbids trading of certain ware in Marketplace</sub> | <sub>aPlayer: Integer; <br> aWareType: TKMWareType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | 4586 | StockpileAdd<br><sub> Add stockpile on the map</sub> | <sub>aWareType: TKMWareType; // Ware type <br> aX: Word; <br> aY: Word; <br> aCount: Word; // Ware count. Must be positive</sub> | <sub>Integer // UID of the stockpile in case of success</sub> |
 | 4586 | StockpileSetCount<br><sub> Change number of wares in a stockpile</sub> | <sub>aStockpileID: Integer; // UID of the stockpile <br> aCount: Word; // New ware count. If zero, stockpile will be removed</sub> | <sub></sub> |
 | 8166 | TerrainHighlightDelete<br><sub> Delete highlight previously placed on terrain</sub> | <sub>aUID: Integer;</sub> | <sub></sub> |
