@@ -51,10 +51,10 @@
 | -7981 | HouseAddWaresTo<br><sub> Renamed into HouseWareAdd</sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word;</sub> | <sub></sub> |
 | - | HouseAllow<br><sub> Allow or block the house from being built</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> aAllowed: Boolean;</sub> | <sub></sub> |
 | - | HouseDestroy<br><sub></sub> | <sub>aHouseID: Integer; <br> aSilent: Boolean; // Wherever to play the sound and leave rubble on terrain or not</sub> | <sub></sub> |
-| 5194 | HouseOwnerChange<br><sub> Change owner of the House. Technically it is kills old House and creates a new one with the same basic props (type, position, direction, hp, ..). All the advanced props and states do not get copied over. Wares do not get copied over yet.</sub> | <sub>aHouseID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new House</sub> |
+| 5194 | HouseOwnerChange<br><sub> Change owner of the House. Technically it kills old House and creates a new one with the same basic props (type, position, direction, hp, ..). All the advanced props and states do not get copied over. Wares do not get copied over yet.</sub> | <sub>aHouseID: Integer; <br> aPlayer: Integer;</sub> | <sub>Integer // UID of new House</sub> |
 | - | HouseRepairEnable<br><sub></sub> | <sub>aHouseID: Integer; <br> aRepairEnabled: Boolean;</sub> | <sub></sub> |
 | 4820 | HouseTrainQueueAdd<br><sub> Train units in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aUnitType: TKMUnitType; <br> aCount: Integer;</sub> | <sub>Integer // number of units added to the queue</sub> |
-| 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> QueueIndex: Integer;</sub> | <sub></sub> |
+| 4820 | HouseTrainQueueRemove<br><sub> Try to remove units from training queue in the house (School/Fort/Barracks)</sub> | <sub>aHouseID: Integer; <br> aQueueIndex: Integer; // Should be in 0..5 range</sub> | <sub></sub> |
 | - | HouseUnlock<br><sub> Allow the house to be built irregardless of preceeding houses availability</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType;</sub> | <sub></sub> |
 | 7981 | HouseWareAdd<br><sub> Adds wares to specified house</sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aCount: Word; // number of wares to add. Gets trimmed to not exceed house max storage</sub> | <sub></sub> |
 | 7021 | HouseWareInBlock<br><sub></sub> | <sub>aHouseID: Integer; <br> aWareType: TKMWareType; <br> aBlock: Integer;</sub> | <sub></sub> |
@@ -64,8 +64,8 @@
 | - | PlanAddField<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 4433 | PlanAddHouse<br><sub> Places house plan on terrain, removing removable objects below it (trees and such)</sub> | <sub>aPlayer: Integer; <br> aHouseType: TKMHouseType; <br> X,Y: Word; <br> aFace: TKMHouseFace;</sub> | <sub>Boolean // success or fail</sub> |
 | - | PlanAddOrchard<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
-| - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
-| - | PlanRemove<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
+| - | PlanAddRoad<br><sub></sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
+| - | PlanRemove<br><sub> Removes any house or fieldwork plan</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5374 | PlayerAIArmyCompositionReset<br><sub> Reset the rate at which AI should equip new warriors to 0</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | 5374 | PlayerAIArmyCompositionSet<br><sub> Change the rate at which AI should equip new warriors (units per hour)</sub> | <sub>aPlayer: Integer; <br> aUnitType: TKMUnitType; <br> aWarriorsPerHour: Word;</sub> | <sub></sub> |
 | 5735 | PlayerAIDispositionAdd<br><sub> Add disposition for players AI</sub> | <sub>aPlayer: Integer; <br> X: Word; <br> Y: Word; <br> aDir: Word; <br> aGroupType: Word; <br> TKMGroupType: Word; <br> aGuardRadius: Word; <br> aNumUnits: Word; <br> aUnitsPerRow: Word;</sub> | <sub>Boolean // Success or fail (due to bad parameters or already existing position)</sub> |
@@ -74,7 +74,7 @@
 | 5422 | PlayerColorChange<br><sub> Change players color. Note that animals have their own colors on the minimap</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aColor: Integer; // New color</sub> | <sub></sub> |
 | - | PlayerDefeat<br><sub> Set player defeated</sub> | <sub>aPlayer: Integer;</sub> | <sub></sub> |
 | - | PlayerGoalsSetDefault<br><sub> Add default multiplayer goals for a player - to kill all enemies.</sub> | <sub>aPlayer: Integer; // Player index (0..N-1) <br> aBuildings: Boolean; // destroy core houses too</sub> | <sub></sub> |
-| 8180 | PlayerMessage<br><sub> Send a message to the player. Message gets stored in message log</sub> | <sub>aPlayer: Integer; <br> aText: String; // text with libx codes to substitute <br> aOpen: Boolean; // should the message be opened to the player at once</sub> | <sub></sub> |
+| 8180 | PlayerMessage<br><sub> Send a message to the player. Message gets stored in message log</sub> | <sub>aPlayer: Integer; // can be -1 to send the message to all the players <br> aText: String; // text with libx codes to substitute <br> aOpen: Boolean; // should the message be opened to the player at once</sub> | <sub></sub> |
 | -8131 | PlayerMessageFormatted<br><sub> Formatted messages can be made with Utils.Format()</sub> | <sub>aPlayer: Integer; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
 | -8180 | PlayerMessageGoto<br><sub> Goto messages should be done with Actions.PlayerMessageWithButtons</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String;</sub> | <sub></sub> |
 | -8131 | PlayerMessageGotoFormatted<br><sub> Formatted messages can be made with Utils.Format()</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aText: String; <br> Params: array of const;</sub> | <sub></sub> |
@@ -105,7 +105,7 @@
 | 5094 | TerrainTriggerDelete<br><sub> Remove trigger area from terrain</sub> | <sub>aId: Integer;</sub> | <sub></sub> |
 | 7968 | UnitCarryGive<br><sub> Give wares to the unit (only Wagons supported yet)</sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares Given (could be 0 or smaller than requested due to max Wagon capacity and ware type mismatch)</sub> |
 | 2732 | UnitCarryTake<br><sub> Take wares from the unit (only Wagons supported yet)</sub> | <sub>aUnitID: Integer; <br> aCarry: TKMWareType; <br> aCount: Integer;</sub> | <sub>Integer // number of wares taken (0 if unsuccessfull)</sub> |
-| - | UnitDirectionSet<br><sub> Make idle unit face specified direction</sub> | <sub>aUnitID: Integer; <br> aDirection: Integer;</sub> | <sub>Boolean // success or fail</sub> |
+| - | UnitDirectionSet<br><sub> Make idle unit face specified direction</sub> | <sub>aUnitID: Integer; <br> aDir: Integer;</sub> | <sub>Boolean // success or fail</sub> |
 | 6692 | UnitHungerSet<br><sub> Set unit hunger level.</sub> | <sub>aUnitID: Integer; // ID of the unit <br> aHungerSec: Integer; // Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)</sub> | <sub></sub> |
 | - | UnitKill<br><sub> Kills a unit Actual death could still take up to a couple of ticks, until all internal interactions are resolved Units in training can not die until they are trained.</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean; // Makes unit die without exiting house, death animation and sound</sub> | <sub></sub> |
 | - | UnitOrderWalk<br><sub> Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean // success or fail</sub> |
