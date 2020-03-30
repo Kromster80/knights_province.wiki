@@ -5,10 +5,6 @@
  * Browse to the folder "campaigns" under your Knights Province folder
  * Create a new folder with the name of your campaign, for example `Knights Province\campaigns\My Cool Campaign`
  * Run `CampaignBuilder.exe` from the main Knights Province folder
-
-* * *
-Below text needs updating ..
-
  * Set the chapter count (1 will do for start)
  * Fill in the 1st chapter background image ("somename.png"). The image should be placed in the campaign folder (`Knights Province\campaigns\My Cool Campaign\somename.png`). The image should be 1024*768 pixels (other sizes are okay, as long as proportions are 4x3)
  * Set the mission count
