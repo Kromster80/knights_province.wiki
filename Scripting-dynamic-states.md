@@ -5,7 +5,7 @@
 | 8721 | CampaignMissionCount<sub><br/>Get total number of missions in the current campaign. Campaign-only action!</sub> | <sub></sub> | <sub>Integer</sub> |
 | 8723 | CampaignMissionWon<sub><br/>See if the mission was won. Campaign-only action!</sub> | <sub>**aMission**: Integer; //_mission index to check_</sub> | <sub>Boolean</sub> |
 | 7969 | EntityType<sub><br/>Get the entity type by its UID (0 - unknown or none, 1 - Unit, 2 - House, 3 - UnitGroup, 4 - Stockpile)</sub> | <sub>**aEntityID**: Integer;</sub> | <sub>Integer</sub> |
-| - | FogRevealed<sub><br/>See if tile is revealed (known or live)</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
+| -8743 | FogRevealed<sub><br/>Renamed to PlayerFogRevealed</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | GameTime<sub><br/>Deprecated. Please use the time provided by OnTick event</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | GroupAt<sub><br/>Return UID of a group at requested coordinates</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer</sub> |
 | - | GroupColumnCount<sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
@@ -39,6 +39,7 @@
 | - | PlayerColorText<sub><br/>Get the string with color code of the player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>UnicodeString</sub> |
 | - | PlayerDefeated<sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | PlayerEnabled<sub><br/>Check if hand is enabled (chosen to be played by anyone on mission start)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
+| 8743 | PlayerFogRevealed<sub><br/>See if tile is revealed to the player (known or live)</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | PlayerGetAllGroups<sub><br/>Get list of all players groups</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | PlayerGetAllHouses<sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | PlayerGetAllUnits<sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
