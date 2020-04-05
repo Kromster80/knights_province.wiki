@@ -9,7 +9,7 @@
 | - | OnHousePlanPlaced<sub></sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word; <br/> **aType**: TKMHouseType;</sub> |
 | - | OnMissionStart<sub><br/>Happens right before OnTick(1);</sub> | <sub></sub> |
 | - | OnPlayerDefeated<sub><br/>Happens when player gets defeated</sub> | <sub>**aPlayer**: Integer;</sub> |
-| - | OnPlayerVictory<sub><br/>Happens when player gets victory</sub> | <sub>**aPlayer**: Integer;</sub> |
+| - | OnPlayerVictory<sub><br/>Event is fired right before victory gets registered.<br/>It's a good time to set the mission highscore or passing campaign data</sub> | <sub>**aPlayer**: Integer;</sub> |
 | 7996 | OnScriptButtonClick<sub><br/>Occurs when player clicks on a button in the message.<br/>Note that click events may come in late and/or repeated.</sub> | <sub>**aPlayer**: Integer; //_Player who clicked the button_ <br/> **aTag**: Integer; //_Tag of the button_</sub> |
 | 5102 | OnTerrainTrigger<sub><br/>Happens when a unit enters terrain trigger area (or gets spawned in to it, or exits a house)</sub> | <sub>**aTriggerId**: Integer; <br/> **aUnit**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> |
 | - | OnTick<sub><br/>Happens right after OnMissionStart;<br/>First tick is '1'</sub> | <sub>**aTick**: Integer;</sub> |

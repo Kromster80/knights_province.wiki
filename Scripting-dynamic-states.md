@@ -57,6 +57,7 @@
 | - | StatUnitTypeCount<sub><br/>See how many units of certain type player has alive</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType;</sub> | <sub>Integer</sub> |
 | 5606 | StatWaresBalance<sub><br/>See how many wares player has at the moment</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
 | 5606 | StatWaresProduced<sub><br/>See how many wares were produced by the player</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
+| 8785 | StatWaresProducedValue<sub><br/>Get total value of all wares produced by player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
 | -6683 | SysRandom<sub><br/>Moved to Utils.Random</sub> | <sub></sub> | <sub>Single</sub> |
 | -6683 | SysRandomI<sub><br/>Moved to Utils.RandomI</sub> | <sub>**aMax**: Integer;</sub> | <sub>Integer</sub> |
 | - | UnitAt<sub><br/>Return UID of the unit on requested coordinates</sub> | <sub>**aX**: Word; <br/> **aY**: Word;</sub> | <sub>Integer</sub> |
