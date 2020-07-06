@@ -1,5 +1,12 @@
 ### Events
 
+Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
+```pascal
+    procedure OnHouseBuilt(aHouseID: Integer);
+    begin
+      // code
+    end;
+```
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
 | 8250 | OnCampaignMenu<sub><br/>A campaign menu has been opened. Campaign-only action!</sub> | <sub></sub> |
