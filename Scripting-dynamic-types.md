@@ -7,7 +7,7 @@ TKMHouseType
       htNone,
       htFoundry,        htWeaponSmithy,   htCoalMaker,      htIronMine,       htGoldMine, 
       htFisherHut,      htBakery,         htFarm,           htWoodcutters,    htArmorSmithy, 
-      htCamp,           htStables,        htSchool,         htStonecutters,   htMetallurgists, 
+      htCamp,           htStables,        htSchool,         htStonecutters,   htMint, 
       htSwine,          htTowerArrow,     htRangerShop,     htWeaponWorkshop, htArmorWorkshop, 
       htBarracks,       htMill,           htSiegeWorkshop,  htButchers,       htTannery, 
       htStore,          htTavern,         htBrewery,        htMarketplace,    htFort, 
