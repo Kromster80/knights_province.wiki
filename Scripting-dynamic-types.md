@@ -19,7 +19,7 @@ TKMUnitType
       utNone, 
       utSerf,          utBuilder, 
       utWoodcutter,    utMiner,         utBreeder,       utFarmer, 
-      utLumberjack,    utBaker,         utButcher,       utTailor, 
+      utCarpenter,    utBaker,         utButcher,       utTailor, 
       utBrewer,        utFisher,        utStoneCutter,   utSmith, 
       utMetallurgist,  utRecruit, 
       utMilitia,       utAxeFighter,    utSwordsman,     utBowman, 
