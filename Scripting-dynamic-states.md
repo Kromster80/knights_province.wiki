@@ -36,7 +36,7 @@
 | - | IsRoadAt<sub><br/>Check if there is a road owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; //_Player - player to whom road must belong. -1 stands for any player_ <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | PeaceTime<sub><br/>Get the peacetime (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | PlayerAllianceCheck<sub></sub> | <sub>**aPlayer1**: Integer; <br/> **aPlayer2**: Integer;</sub> | <sub>Boolean</sub> |
-| - | PlayerColorText<sub><br/>Get the string with color code of the player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>UnicodeString</sub> |
+| - | PlayerColorText<sub><br/>Get the string with color code of the player (adjusted brighter for text display)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>UnicodeString</sub> |
 | - | PlayerDefeated<sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | PlayerEnabled<sub><br/>Check if hand is enabled (chosen to be played by anyone on mission start)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | 8743 | PlayerFogRevealed<sub><br/>See if tile is revealed to the player (known or live)</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
