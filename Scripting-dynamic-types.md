@@ -29,7 +29,8 @@ TKMUnitType
       utWagon,         utWagon2,        utCatapult,      utBallista, 
       utWolf,          utFish,          utWatersnake,    utSeastar, 
       utCrab,          utWaterflower,   utWaterleaf,     utDuck, 
-      utDeer,          utBoar,          utBear
+      utDeer,          utBoar,          utBear,          utDuck2,
+      utHorse
 
 TKMWareType
 
