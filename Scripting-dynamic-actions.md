@@ -1,5 +1,18 @@
 ### Actions
 
+Actions are written in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
+```pascal
+    if States.StatArmyCount(0) <= 3 then
+      Actions.PlayerDefeat(0); // Defeat 1st player
+```
+
+Most of action parameters are numeric (except houses, units and some others when mentioned).
+
+Version column description:
+<sub>"-" Means this action was added from the start.</sub>
+<sub>"5678" Means this action was introduced in revision 5678.</sub>
+<sub>"-5678" Means this action was removed in revision 5678.</sub>
+
 | Ver<br/>sion | Action description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 8250 | CampaignChapterSetup<sub><br/>Sets up campaign chapter info in campaign menu. Campaign-only action!</sub> | <sub>**aChapter**: Integer; //_chapter index to set up_ <br/> **aTitle**: String; //_text to display for the chapter title_ <br/> **aShortTitle**: String; //_text to display for the chapter short title_ <br/> **aBackgroundImg**: String; //_sprite to be used for the chapter background map (*.png)_</sub> | <sub></sub> |
