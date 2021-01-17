@@ -1,5 +1,10 @@
 ### Utils
 
+Version column description:  
+<sub>"-" Means this util was added from the start.</sub>  
+<sub>"5678" Means this util was introduced in revision 5678.</sub>  
+<sub>"-5678" Means this util was removed in revision 5678.</sub>
+
 | Ver<br/>sion | Utility function<br/> description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 5422 | AbsI<sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |

@@ -1,12 +1,18 @@
 ### Events
 
-Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
+Events are written in a form `procedure EVENT_NAME(EVENT_PARAMETERS);` like so:
 ```pascal
     procedure OnHouseBuilt(aHouseID: Integer);
     begin
       // code
     end;
 ```
+
+Version column description:  
+<sub>"-" Means this event was added from the start.</sub>  
+<sub>"5678" Means this event was introduced in revision 5678.</sub>  
+<sub>"-5678" Means this event was removed in revision 5678.</sub>
+
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
 | 8250 | OnCampaignMenu<sub><br/>A campaign menu has been opened. Campaign-only action!</sub> | <sub></sub> |
