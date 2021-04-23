@@ -39,7 +39,7 @@ Version column description:
 | 8166 | CinematicViewSetToDefault<sub><br/>Sets the camera X and Y. Heading and zoom are set to default</sub> | <sub>**aX**: Single; <br/> **aY**: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewSetToEx<sub><br/>Sets the camera with more control over the setup</sub> | <sub>**aX**: Single; <br/> **aY**: Single; <br/> **aHeading**: Single; <br/> **aPitch**: Single; <br/> **aDist**: Single; <br/> **aFOV**: Single;</sub> | <sub></sub> |
 | 8155 | CinematicViewStore<sub><br/>Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
-| 8461 | FenceAdd<sub><br/>Set a fence on terrain</sub> | <sub>**X,Y**: Word; <br/> **aDir**: Word; <br/> **aFenceType**: Integer; //_Type of the fence (default = 1)_ <br/> **aPlayer**: Integer; //_Owner of the fence_</sub> | <sub>Boolean //Success or fail</sub> |
+| 8461 | FenceAdd<sub><br/>Set a fence on terrain</sub> | <sub>**X,Y**: Word; <br/> **aDir**: Word; <br/> **aFenceType**: Integer; //_Type of the fence_ <br/> **TKMFenceType**: Integer; <br/> **aPlayer**: Integer; //_Owner of the fence_</sub> | <sub>Boolean //Success or fail</sub> |
 | 8461 | FenceRemove<sub><br/>Remove fence from terrain</sub> | <sub>**X,Y**: Word; <br/> **aDir**: Word;</sub> | <sub></sub> |
 | - | FogCoverAll<sub><br/>Cover whole map with fog of war for specified player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub></sub> |
 | - | FogCoverCircle<sub><br/>Cover circle with fog of war</sub> | <sub>**aPlayer**: Integer; <br/> **X**: Word; <br/> **Y**: Word; <br/> **aRadius**: Word;</sub> | <sub></sub> |
