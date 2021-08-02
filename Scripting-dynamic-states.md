@@ -56,6 +56,7 @@ Version column description:
 | - | <a id="PlayerGetAllHouses">PlayerGetAllHouses</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | <a id="PlayerGetAllUnits">PlayerGetAllUnits</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | <a id="PlayerHouseCanBuild">PlayerHouseCanBuild</a><sub><br/>Check if Player can build certain house type</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
+| 10470 | <a id="PlayerIsNeutral">PlayerIsNeutral</a><sub><br/>Check if the player is neutral (animals)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerName">PlayerName</a><sub><br/>Get the players name</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>UnicodeString</sub> |
 | - | <a id="PlayerVictorious">PlayerVictorious</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerWareDistribution">PlayerWareDistribution</a><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Byte</sub> |
