@@ -54,6 +54,7 @@ Version column description:
 | 8743 | <a id="PlayerFogRevealed">PlayerFogRevealed</a><sub><br/>See if tile is revealed to the player (known or live)</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerGetAllGroups">PlayerGetAllGroups</a><sub><br/>Get list of all players groups</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | <a id="PlayerGetAllHouses">PlayerGetAllHouses</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
+| - | <a id="PlayerGetAllRoads">PlayerGetAllRoads</a><sub><br/>Get list of all players roads</sub> | <sub>**aPlayer**: Integer; //_Player - player to whom roads must belong. 0..N-1_</sub> | <sub>TKMPointArray</sub> |
 | - | <a id="PlayerGetAllUnits">PlayerGetAllUnits</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>array of Integer</sub> |
 | - | <a id="PlayerHouseCanBuild">PlayerHouseCanBuild</a><sub><br/>Check if Player can build certain house type</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | 10470 | <a id="PlayerIsNeutral">PlayerIsNeutral</a><sub><br/>Check if the player is neutral (animals)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
