@@ -16,6 +16,8 @@ Version column description:
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
 | 8250 | <a id="OnCampaignMenu">OnCampaignMenu</a><sub><br/>A campaign menu has been opened. Campaign-only action!</sub> | <sub></sub> |
+| 10626 | <a id="OnGroupBeforeDied">OnGroupBeforeDied</a><sub><br/>Group will cease to exist in a moment (last current member will die). The process is irreversible<br/>Most of the group properties can still be accessed<br/>Note that groups can be rearranged, split and joined. Single warrior is a group too.</sub> | <sub>**aGroup**: Integer;</sub> |
+| 10626 | <a id="OnGroupDied">OnGroupDied</a><sub><br/>Group has ceased to exist (all current members have died). The process is irreversible<br/>Most of the group properties can no longer be accessed<br/>Note that groups can be rearranged, split and joined. Single warrior is a group too.</sub> | <sub>**aGroup**: Integer;</sub> |
 | - | <a id="OnHouseBuilt">OnHouseBuilt</a><sub><br/>A house has finished construction</sub> | <sub>**aHouse**: Integer;</sub> |
 | 7820 | <a id="OnHouseDamaged">OnHouseDamaged</a><sub><br/>A house got damaged</sub> | <sub>**aHouse**: Integer; <br/> **aAttacker**: Integer; //_Attacker - UID of the attacked, can be a house, a unit or noone (e.g. if damage was applied from script)_</sub> |
 | - | <a id="OnHouseDestroyed">OnHouseDestroyed</a><sub></sub> | <sub>**aHouse**: Integer; <br/> **aDestroyerIndex**: Integer;</sub> |
@@ -26,7 +28,8 @@ Version column description:
 | 7996 | <a id="OnScriptButtonClick">OnScriptButtonClick</a><sub><br/>Occurs when player clicks on a button in the message.<br/>Note that click events may come in late and/or repeated.</sub> | <sub>**aPlayer**: Integer; //_Player who clicked the button_ <br/> **aTag**: Integer; //_Tag of the button_</sub> |
 | 5102 | <a id="OnTerrainTrigger">OnTerrainTrigger</a><sub><br/>Happens when a unit enters terrain trigger area (or gets spawned in to it, or exits a house)</sub> | <sub>**aTriggerId**: Integer; <br/> **aUnit**: Integer; <br/> **aX**: Word; <br/> **aY**: Word;</sub> |
 | - | <a id="OnTick">OnTick</a><sub><br/>Happens right after OnMissionStart;<br/>First tick is '1'</sub> | <sub>**aTick**: Integer;</sub> |
-| - | <a id="OnUnitDied">OnUnitDied</a><sub></sub> | <sub>**aUnit**: Integer; <br/> **aKillerOwner**: Integer;</sub> |
+| 10626 | <a id="OnUnitBeforeDied">OnUnitBeforeDied</a><sub><br/>Unit will cease to exist in a moment. The process is irreversible<br/>Most of the unit properties can still be accessed</sub> | <sub>**aUnit**: Integer; <br/> **aKillerOwner**: Integer;</sub> |
+| - | <a id="OnUnitDied">OnUnitDied</a><sub><br/>Unit has died. The process is irreversible<br/>Most of unit properties can no longer be accessed</sub> | <sub>**aUnit**: Integer; <br/> **aKillerOwner**: Integer;</sub> |
 | 7023 | <a id="OnUnitGiven">OnUnitGiven</a><sub></sub> | <sub>**aUnit**: Integer;</sub> |
 | - | <a id="OnUnitTrained">OnUnitTrained</a><sub></sub> | <sub>**aUnit**: Integer;</sub> |
 | 4349 | <a id="OnUnitWoundedByHouse">OnUnitWoundedByHouse</a><sub><br/>A unit was attacked by an enemy house (surely a Tower)</sub> | <sub>**aUnit**: Integer; <br/> **aAttackerHouse**: Integer;</sub> |
