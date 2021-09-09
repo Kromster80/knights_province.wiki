@@ -1,6 +1,6 @@
-####Types
+## Types
 
-Knights Province supports not only basic types like strings or integers, but also custom types
+Knights Province supports not only basic types like strings or integers, but also custom types.
 
 TKMHouseType
 
@@ -43,14 +43,8 @@ TKMWareType
       wtArbalet, wtHorse,   wtFish,        wtMace,      wtCider, 
       wtLongBow, wtWool,    wtCloth,       wtGambeson
 
-TKMPoint
-    record X,Y: Integer; end;
-TIntegerArray
-    array of Integer
-TKMPointArray
-    array of TKMPoint
-
 TKMGroupType
+
     gtNone, gtMelee, gtAntiHorse, gtRanged, gtMounted
 
 TKMHouseFace
@@ -64,3 +58,17 @@ TKMObjectiveType
 TKMObjectiveStatus
 
     osHidden, osActive, osFailed, osCompleted
+
+And some handy data types:
+
+TKMPoint
+
+    record X,Y: Integer; end;
+
+TIntegerArray
+
+    array of Integer
+
+TKMPointArray
+
+    array of TKMPoint
