@@ -12,7 +12,7 @@ TKMHouseType
       htBarracks,       htMill,           htSiegeWorkshop,  htButchers,       htTannery, 
       htStore,          htTavern,         htBrewery,        htMarketplace,    htFort, 
       htTowerBolt,      htCiderMaker,     htSawmill,        htSheepFarm,      htClothMaker, 
-      htCampfire
+      htCampfire,       htCottage,        htWolfsDen,       htBearsDen
 
 TKMUnitType
 
@@ -30,7 +30,7 @@ TKMUnitType
       utWolf,          utFish,          utWatersnake,    utSeastar, 
       utCrab,          utWaterflower,   utWaterleaf,     utDuck, 
       utDeer,          utBoar,          utBear,          utDuck2,
-      utHorse
+      utHorse,         utSheep
 
 TKMWareType
 
@@ -43,6 +43,20 @@ TKMWareType
       wtArbalet, wtHorse,   wtFish,        wtMace,      wtCider, 
       wtLongBow, wtWool,    wtCloth,       wtGambeson
 
+TKMPoint
+    record X,Y: Integer; end;
+TIntegerArray
+    array of Integer
+TKMPointArray
+    array of TKMPoint
+
+TKMGroupType
+    gtNone, gtMelee, gtAntiHorse, gtRanged, gtMounted
+
+TKMHouseFace
+
+    toSouth, toWest
+
 TKMObjectiveType
 
     otMain, otAdditional
@@ -50,7 +64,3 @@ TKMObjectiveType
 TKMObjectiveStatus
 
     osHidden, osActive, osFailed, osCompleted
-
-TKMHouseFace
-
-    toSouth, toWest
