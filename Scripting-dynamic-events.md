@@ -20,7 +20,7 @@ Version column description:
 | 10626 | <a id="OnGroupDied">OnGroupDied</a><sub><br/>Group has ceased to exist (all current members have died). The process is irreversible<br/>Most of the group properties can no longer be accessed<br/>Note that groups can be rearranged, split and joined. Single warrior is a group too.</sub> | <sub>**aGroup**: Integer;</sub> |
 | - | <a id="OnHouseBuilt">OnHouseBuilt</a><sub><br/>A house has finished construction</sub> | <sub>**aHouse**: Integer;</sub> |
 | 7820 | <a id="OnHouseDamaged">OnHouseDamaged</a><sub><br/>A house got damaged</sub> | <sub>**aHouse**: Integer; <br/> **aAttacker**: Integer; //_Attacker - UID of the attacked, can be a house, a unit or noone (e.g. if damage was applied from script)_</sub> |
-| - | <a id="OnHouseDestroyed">OnHouseDestroyed</a><sub></sub> | <sub>**aHouse**: Integer; <br/> **aDestroyerIndex**: Integer;</sub> |
+| - | <a id="OnHouseDestroyed">OnHouseDestroyed</a><sub><br/>Occurs right before house gets destroyed</sub> | <sub>**aHouse**: Integer; <br/> **aDestroyerIndex**: Integer;</sub> |
 | - | <a id="OnHousePlanPlaced">OnHousePlanPlaced</a><sub><br/>HouseFace added in r10532</sub> | <sub>**aPlayer**: Integer; <br/> **aX**: Word; <br/> **aY**: Word; <br/> **aType**: TKMHouseType; <br/> **aFace**: TKMHouseFace; //_Face - toSouth or toWest_</sub> |
 | - | <a id="OnMissionStart">OnMissionStart</a><sub><br/>Happens right before OnTick(1);</sub> | <sub></sub> |
 | - | <a id="OnPlayerDefeated">OnPlayerDefeated</a><sub><br/>Happens when player gets defeated</sub> | <sub>**aPlayer**: Integer;</sub> |
