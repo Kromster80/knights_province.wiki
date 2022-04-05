@@ -11,6 +11,87 @@ Version column description:
 <sub>"5678" Means this state was introduced in revision 5678.</sub>  
 <sub>"-5678" Means this state was removed in revision 5678.</sub>
 
+
+***
+
+* <a href="#CampaignMissionCount">CampaignMissionCount</a>
+* <a href="#CampaignMissionWon">CampaignMissionWon</a>
+* <a href="#EntityType">EntityType</a>
+* <a href="#FogRevealed">FogRevealed</a>
+* <a href="#GameTime">GameTime</a>
+* <a href="#GroupAt">GroupAt</a>
+* <a href="#GroupColumnCount">GroupColumnCount</a>
+* <a href="#GroupDead">GroupDead</a>
+* <a href="#GroupIsIdle">GroupIsIdle</a>
+* <a href="#GroupMember">GroupMember</a>
+* <a href="#GroupMemberCount">GroupMemberCount</a>
+* <a href="#GroupOwner">GroupOwner</a>
+* <a href="#HouseAt">HouseAt</a>
+* <a href="#HouseDamage">HouseDamage</a>
+* <a href="#HouseDeliveryBlocked">HouseDeliveryBlocked</a>
+* <a href="#HouseDestroyed">HouseDestroyed</a>
+* <a href="#HouseHasOccupant">HouseHasOccupant</a>
+* <a href="#HouseHasWorker">HouseHasWorker</a>
+* <a href="#HouseIsComplete">HouseIsComplete</a>
+* <a href="#HouseOwner">HouseOwner</a>
+* <a href="#HousePositionX">HousePositionX</a>
+* <a href="#HousePositionY">HousePositionY</a>
+* <a href="#HouseRepair">HouseRepair</a>
+* <a href="#HouseTrainQueuePeek">HouseTrainQueuePeek</a>
+* <a href="#HouseType">HouseType</a>
+* <a href="#HouseWareBlock">HouseWareBlock</a>
+* <a href="#HouseWareInside">HouseWareInside</a>
+* <a href="#HouseWaresBlock">HouseWaresBlock</a>
+* <a href="#HouseWeaponsOrdered">HouseWeaponsOrdered</a>
+* <a href="#HouseWoodcutterChopOnly">HouseWoodcutterChopOnly</a>
+* <a href="#IsFieldAt">IsFieldAt</a>
+* <a href="#IsOrchardAt">IsOrchardAt</a>
+* <a href="#IsRoadAt">IsRoadAt</a>
+* <a href="#PeaceTime">PeaceTime</a>
+* <a href="#PlayerAllianceCheck">PlayerAllianceCheck</a>
+* <a href="#PlayerColorText">PlayerColorText</a>
+* <a href="#PlayerDefeated">PlayerDefeated</a>
+* <a href="#PlayerEnabled">PlayerEnabled</a>
+* <a href="#PlayerFogRevealed">PlayerFogRevealed</a>
+* <a href="#PlayerGetAllGroups">PlayerGetAllGroups</a>
+* <a href="#PlayerGetAllHouses">PlayerGetAllHouses</a>
+* <a href="#PlayerGetAllRoads">PlayerGetAllRoads</a>
+* <a href="#PlayerGetAllUnits">PlayerGetAllUnits</a>
+* <a href="#PlayerHouseBlocked">PlayerHouseBlocked</a>
+* <a href="#PlayerHouseCanBuild">PlayerHouseCanBuild</a>
+* <a href="#PlayerHouseGranted">PlayerHouseGranted</a>
+* <a href="#PlayerIsNeutral">PlayerIsNeutral</a>
+* <a href="#PlayerName">PlayerName</a>
+* <a href="#PlayerVictorious">PlayerVictorious</a>
+* <a href="#PlayerWareDistribution">PlayerWareDistribution</a>
+* <a href="#StatArmyCount">StatArmyCount</a>
+* <a href="#StatCitizenCount">StatCitizenCount</a>
+* <a href="#StatHouseTypeCount">StatHouseTypeCount</a>
+* <a href="#StatPlayerCount">StatPlayerCount</a>
+* <a href="#StatUnitCount">StatUnitCount</a>
+* <a href="#StatUnitKilledCount">StatUnitKilledCount</a>
+* <a href="#StatUnitLostCount">StatUnitLostCount</a>
+* <a href="#StatUnitTypeCount">StatUnitTypeCount</a>
+* <a href="#StatWaresBalance">StatWaresBalance</a>
+* <a href="#StatWaresProduced">StatWaresProduced</a>
+* <a href="#StatWaresProducedValue">StatWaresProducedValue</a>
+* <a href="#SysRandom">SysRandom</a>
+* <a href="#SysRandomI">SysRandomI</a>
+* <a href="#UnitAt">UnitAt</a>
+* <a href="#UnitCarryCount">UnitCarryCount</a>
+* <a href="#UnitCarryType">UnitCarryType</a>
+* <a href="#UnitDead">UnitDead</a>
+* <a href="#UnitDirection">UnitDirection</a>
+* <a href="#UnitGroup">UnitGroup</a>
+* <a href="#UnitHunger">UnitHunger</a>
+* <a href="#UnitHungerLow">UnitHungerLow</a>
+* <a href="#UnitHungerMax">UnitHungerMax</a>
+* <a href="#UnitOwner">UnitOwner</a>
+* <a href="#UnitPositionX">UnitPositionX</a>
+* <a href="#UnitPositionY">UnitPositionY</a>
+* <a href="#UnitType">UnitType</a>
+<br />
+
 | Ver<br/>sion | State description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 8721 | <a id="CampaignMissionCount">CampaignMissionCount</a><sub><br/>Get total number of missions in the current campaign. Campaign-only action!</sub> | <sub></sub> | <sub>Integer</sub> |

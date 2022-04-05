@@ -5,6 +5,47 @@ Version column description:
 <sub>"5678" Means this util was introduced in revision 5678.</sub>  
 <sub>"-5678" Means this util was removed in revision 5678.</sub>
 
+
+***
+
+* <a href="#AbsI">AbsI</a>
+* <a href="#AbsS">AbsS</a>
+* <a href="#ArrayElementCount">ArrayElementCount</a>
+* <a href="#ArrayElementCountI">ArrayElementCountI</a>
+* <a href="#ArrayElementCountI">ArrayElementCountI</a>
+* <a href="#ArrayElementCountS">ArrayElementCountS</a>
+* <a href="#ArrayHasElement">ArrayHasElement</a>
+* <a href="#ArrayHasElementI">ArrayHasElementI</a>
+* <a href="#ArrayHasElementI">ArrayHasElementI</a>
+* <a href="#ArrayHasElementS">ArrayHasElementS</a>
+* <a href="#EnsureRangeI">EnsureRangeI</a>
+* <a href="#EnsureRangeS">EnsureRangeS</a>
+* <a href="#Format">Format</a>
+* <a href="#HexToInt">HexToInt</a>
+* <a href="#IfThen">IfThen</a>
+* <a href="#IfThenI">IfThenI</a>
+* <a href="#IfThenS">IfThenS</a>
+* <a href="#InAreaI">InAreaI</a>
+* <a href="#InAreaS">InAreaS</a>
+* <a href="#InRangeI">InRangeI</a>
+* <a href="#InRangeS">InRangeS</a>
+* <a href="#MaxI">MaxI</a>
+* <a href="#MaxInArrayI">MaxInArrayI</a>
+* <a href="#MaxInArrayS">MaxInArrayS</a>
+* <a href="#MaxS">MaxS</a>
+* <a href="#MinI">MinI</a>
+* <a href="#MinInArrayI">MinInArrayI</a>
+* <a href="#MinInArrayS">MinInArrayS</a>
+* <a href="#MinS">MinS</a>
+* <a href="#Power">Power</a>
+* <a href="#Random">Random</a>
+* <a href="#RandomI">RandomI</a>
+* <a href="#Sqr">Sqr</a>
+* <a href="#SumI">SumI</a>
+* <a href="#SumS">SumS</a>
+* <a href="#TimeToString">TimeToString</a>
+<br />
+
 | Ver<br/>sion | Utility function<br/> description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 5422 | <a id="AbsI">AbsI</a><sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |

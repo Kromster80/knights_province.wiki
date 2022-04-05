@@ -13,6 +13,32 @@ Version column description:
 <sub>"5678" Means this event was introduced in revision 5678.</sub>  
 <sub>"-5678" Means this event was removed in revision 5678.</sub>
 
+
+***
+
+* <a href="#OnCampaignMenu">OnCampaignMenu</a>
+* <a href="#OnGroupBeforeDied">OnGroupBeforeDied</a>
+* <a href="#OnGroupDied">OnGroupDied</a>
+* <a href="#OnHouseBuilt">OnHouseBuilt</a>
+* <a href="#OnHouseDamaged">OnHouseDamaged</a>
+* <a href="#OnHouseDestroyed">OnHouseDestroyed</a>
+* <a href="#OnHousePlanPlaced">OnHousePlanPlaced</a>
+* <a href="#OnMissionStart">OnMissionStart</a>
+* <a href="#OnPlayerDefeated">OnPlayerDefeated</a>
+* <a href="#OnPlayerVictory">OnPlayerVictory</a>
+* <a href="#OnScriptButtonClick">OnScriptButtonClick</a>
+* <a href="#OnTerrainTrigger">OnTerrainTrigger</a>
+* <a href="#OnTick">OnTick</a>
+* <a href="#OnUnitBeforeDied">OnUnitBeforeDied</a>
+* <a href="#OnUnitDied">OnUnitDied</a>
+* <a href="#OnUnitGiven">OnUnitGiven</a>
+* <a href="#OnUnitOwnerChanged">OnUnitOwnerChanged</a>
+* <a href="#OnUnitTrained">OnUnitTrained</a>
+* <a href="#OnUnitWoundedByHouse">OnUnitWoundedByHouse</a>
+* <a href="#OnUnitWoundedByUnit">OnUnitWoundedByUnit</a>
+* <a href="#OnWarriorEquipped">OnWarriorEquipped</a>
+<br />
+
 | Ver<br/>sion | Event description | Parameters<br/>and types |
 | ------- | ------------------------------------ | -------------- |
 | 8250 | <a id="OnCampaignMenu">OnCampaignMenu</a><sub><br/>A campaign menu has been opened. Campaign-only action!</sub> | <sub></sub> |
