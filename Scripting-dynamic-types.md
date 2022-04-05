@@ -49,7 +49,7 @@ TKMGroupType
 
 TKMHouseFace
 
-    toSouth, toWest
+    toSouth, toWest, toNorth, toEast
 
 TKMObjectiveType
 
