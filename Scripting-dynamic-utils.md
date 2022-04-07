@@ -12,10 +12,8 @@ Version column description:
 * <a href="#AbsS">AbsS</a>
 * <a href="#ArrayElementCount">ArrayElementCount</a>
 * <a href="#ArrayElementCountI">ArrayElementCountI</a>
-* <a href="#ArrayElementCountI">ArrayElementCountI</a>
 * <a href="#ArrayElementCountS">ArrayElementCountS</a>
 * <a href="#ArrayHasElement">ArrayHasElement</a>
-* <a href="#ArrayHasElementI">ArrayHasElementI</a>
 * <a href="#ArrayHasElementI">ArrayHasElementI</a>
 * <a href="#ArrayHasElementS">ArrayHasElementS</a>
 * <a href="#EnsureRangeI">EnsureRangeI</a>
@@ -51,17 +49,15 @@ Version column description:
 | 5422 | <a id="AbsI">AbsI</a><sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="AbsS">AbsS</a><sub><br/>Returns absolute value of specified single number</sub> | <sub>**aValue**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="ArrayElementCount">ArrayElementCount</a><sub><br/>Checks how many times specified string comes in requested array</sub> | <sub>**aElement**: String; <br/> **aArray**: array of String;</sub> | <sub>Integer</sub> |
-| 5422 | <a id="ArrayElementCountI">ArrayElementCountI</a><sub><br/>Checks how many times specified integer comes in requested array</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayElementCountI">ArrayElementCountI</a><sub><br/>Checks how many times specified boolean comes in requested array</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayElementCountS">ArrayElementCountS</a><sub><br/>Checks how many times specified single comes in requested array</sub> | <sub>**aElement**: Single; <br/> **aArray**: array of Single;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayHasElement">ArrayHasElement</a><sub><br/>Checks whether requested array has specified string</sub> | <sub>**aElement**: String; <br/> **aArray**: array of String;</sub> | <sub>Boolean</sub> |
-| 5422 | <a id="ArrayHasElementI">ArrayHasElementI</a><sub><br/>Checks whether requested array has specified integer</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementI">ArrayHasElementI</a><sub><br/>Checks whether requested array has specified boolean</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementS">ArrayHasElementS</a><sub><br/>Checks whether requested array has specified single number</sub> | <sub>**aElement**: Single; <br/> **aArray**: array of Single;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="EnsureRangeI">EnsureRangeI</a><sub><br/>Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br/> **aMin**: Integer; <br/> **aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="EnsureRangeS">EnsureRangeS</a><sub><br/>Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br/> **aMin**: Single; <br/> **aMax**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="Format">Format</a><sub><br/>Wrapper for pascal Format function<br/>Formats aFormat string with specified aArgs array of arguments</sub> | <sub>**aFormat**: String; <br/> **aArgs**: array of const;</sub> | <sub>string</sub> |
-| 5422 | <a id="HexToInt">HexToInt</a><sub><br/>Converts hex string into a number</sub> | <sub>**aHexString**: String; //_HexString should be in form "1234AB", without $ or 0x prefix_</sub> | <sub>Integer</sub> |
+| 5422 | <a id="HexToInt">HexToInt</a><sub><br/>Converts hex string into a number</sub> | <sub>**aHexString**: String; // _should be in form "1234AB", without $ or 0x prefix_</sub> | <sub>Integer</sub> |
 | 5422 | <a id="IfThen">IfThen</a><sub><br/>Checks condition aBool and returns aTrue/aFalse string depending on check result</sub> | <sub>**aBool**: Boolean; <br/> **aTrue**: String; <br/> **aFalse**: String;</sub> | <sub>string</sub> |
 | 5422 | <a id="IfThenI">IfThenI</a><sub><br/>Checks condition aBool and returns aTrue/aFalse integer depending on check result</sub> | <sub>**aBool**: Boolean; <br/> **aTrue**: Integer; <br/> **aFalse**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="IfThenS">IfThenS</a><sub><br/>Checks condition aBool and returns aTrue/aFalse single number depending on check result</sub> | <sub>**aBool**: Boolean; <br/> **aTrue**: Single; <br/> **aFalse**: Single;</sub> | <sub>Single</sub> |
@@ -77,7 +73,7 @@ Version column description:
 | 5422 | <a id="MinInArrayI">MinInArrayI</a><sub><br/>Returns min number of array elements</sub> | <sub>**aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="MinInArrayS">MinInArrayS</a><sub><br/>Returns min number of array elements</sub> | <sub>**aArray**: array of Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="MinS">MinS</a><sub><br/>Returns min number of two specified</sub> | <sub>**A**: Single; <br/> **B**: Single;</sub> | <sub>Single</sub> |
-| 5422 | <a id="Power">Power</a><sub></sub> | <sub>**Base**: Extended; <br/> **Exp**: Extended; //_xponentation, returns base "Base" raised to power "Exp". F.e. Power(3, 2) = 3^2 = 9_</sub> | <sub>Extended</sub> |
+| 5422 | <a id="Power">Power</a><sub><br/>Exponentation, returns base "Base" raised to power "Exp". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>**Base**: Extended; <br/> **Exp**: Extended;</sub> | <sub>Extended</sub> |
 | 6683 | <a id="Random">Random</a><sub><br/>Returns random float within 0..1</sub> | <sub></sub> | <sub>Single</sub> |
 | 6683 | <a id="RandomI">RandomI</a><sub><br/>Returns random integer within 0..aMax-1</sub> | <sub>**aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="Sqr">Sqr</a><sub><br/>Returns A^2 = A*A</sub> | <sub>**A**: Extended;</sub> | <sub>Extended</sub> |
