@@ -180,8 +180,8 @@ Version column description:
 | - | <a id="GiveGroup">GiveGroup</a><sub><br/>Gives group to a player</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType; <br/> **X, Y**: Word; <br/> **aDir**: Word; <br/> **aCount**: Word; <br/> **aColumns**: Word;</sub> | <sub>Integer // UID of the group on success</sub> |
 | 4433 | <a id="GiveHouse">GiveHouse</a><sub><br/>Places house on terrain, removing removable objects below it (trees and such)<br/>If there are units below - placement fails</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType; <br/> **X, Y**: Word; <br/> **aFace**: TKMHouseFace;</sub> | <sub>Integer // UID of the house on success</sub> |
 | - | <a id="GiveUnit">GiveUnit</a><sub><br/>Gives unit to a player</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType; <br/> **X, Y**: Word; <br/> **aDir**: Word;</sub> | <sub>Integer // UID of the unit on success</sub> |
-| - | <a id="GiveWares">GiveWares</a><sub><br/>Wares are added to first Camp</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
-| - | <a id="GiveWeapons">GiveWeapons</a><sub><br/>Weapons are added to first Barracks</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
+| - | <a id="GiveWares">GiveWares</a><sub><br/>Add appropriate wares to the players first Camp</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
+| - | <a id="GiveWeapons">GiveWeapons</a><sub><br/>Adds appropriate weapons to the players first Barracks</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | - | <a id="GroupOrderAttackHouse">GroupOrderAttackHouse</a><sub></sub> | <sub>**aGroupID**: Integer; <br/> **aHouseID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderAttackUnit">GroupOrderAttackUnit</a><sub></sub> | <sub>**aGroupID**: Integer; <br/> **aUnitID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderFood">GroupOrderFood</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub></sub> |
