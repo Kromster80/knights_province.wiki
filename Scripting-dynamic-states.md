@@ -56,6 +56,7 @@ Version column description:
 * <a href="#PlayerGetAllHouses">PlayerGetAllHouses</a>
 * <a href="#PlayerGetAllRoads">PlayerGetAllRoads</a>
 * <a href="#PlayerGetAllUnits">PlayerGetAllUnits</a>
+* <a href="#PlayerGetHouses">PlayerGetHouses</a>
 * <a href="#PlayerHouseBlocked">PlayerHouseBlocked</a>
 * <a href="#PlayerHouseCanBuild">PlayerHouseCanBuild</a>
 * <a href="#PlayerHouseGranted">PlayerHouseGranted</a>
@@ -135,6 +136,7 @@ Version column description:
 | - | <a id="PlayerGetAllHouses">PlayerGetAllHouses</a><sub><br/>Return all players houses that are not destroyed</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
 | - | <a id="PlayerGetAllRoads">PlayerGetAllRoads</a><sub><br/>Get list of all players roads</sub> | <sub>**aPlayer**: Integer; // _player to whom roads must belong. 0..N-1_</sub> | <sub>TKMPointArray</sub> |
 | - | <a id="PlayerGetAllUnits">PlayerGetAllUnits</a><sub><br/>Return all players units that are not dead and not in training</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
+| 12942 | <a id="PlayerGetHouses">PlayerGetHouses</a><sub><br/>Return all players houses of certain type that are not destroyed</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType; // _house type to return. htAny for all houses_ <br/> **aOnlyCompleted**: Boolean; // _return only completed houses_</sub> | <sub>TKMIntegerArray</sub> |
 | 10697 | <a id="PlayerHouseBlocked">PlayerHouseBlocked</a><sub><br/>Check if Player has the house type explicitly blocked from being built</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerHouseCanBuild">PlayerHouseCanBuild</a><sub><br/>Check if Player can build certain house type</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | 10697 | <a id="PlayerHouseGranted">PlayerHouseGranted</a><sub><br/>Check if Player has the house explicitly granted (allowed to be built<br/>If house is both granted and blocked - it will be blocked</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |

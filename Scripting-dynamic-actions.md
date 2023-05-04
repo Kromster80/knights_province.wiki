@@ -34,6 +34,7 @@ Version column description:
 * <a href="#CinematicSpeechBubbleUnit">CinematicSpeechBubbleUnit</a>
 * <a href="#CinematicSubtitle">CinematicSubtitle</a>
 * <a href="#CinematicTalkingHead">CinematicTalkingHead</a>
+* <a href="#CinematicTalkingHeadWithButtons">CinematicTalkingHeadWithButtons</a>
 * <a href="#CinematicText">CinematicText</a>
 * <a href="#CinematicViewMoveTo">CinematicViewMoveTo</a>
 * <a href="#CinematicViewMoveToEx">CinematicViewMoveToEx</a>
@@ -82,6 +83,10 @@ Version column description:
 * <a href="#HouseWaresInBlock">HouseWaresInBlock</a>
 * <a href="#HouseWeaponsOrderSet">HouseWeaponsOrderSet</a>
 * <a href="#HouseWoodcutterMode">HouseWoodcutterMode</a>
+* <a href="#InteractionMarkerAdd">InteractionMarkerAdd</a>
+* <a href="#InteractionMarkerAddOnUnit">InteractionMarkerAddOnUnit</a>
+* <a href="#InteractionMarkerRemove">InteractionMarkerRemove</a>
+* <a href="#InteractionMarkerUpdate">InteractionMarkerUpdate</a>
 * <a href="#MissionHighscore">MissionHighscore</a>
 * <a href="#PlanAddField">PlanAddField</a>
 * <a href="#PlanAddHouse">PlanAddHouse</a>
@@ -165,6 +170,7 @@ Version column description:
 | 12776 | <a id="CinematicSpeechBubbleUnit">CinematicSpeechBubbleUnit</a><sub><br/>Shows speech bubble for specified unit</sub> | <sub>**aUnitID**: Integer; <br/> **aScale**: Byte; <br/> **aText**: string; <br/> **aDurationSec**: Single; // _for how many game seconds to show this bubble_</sub> | <sub></sub> |
 | 8155 | <a id="CinematicSubtitle">CinematicSubtitle</a><sub><br/>Shows the subtitles</sub> | <sub>**aText**: string;</sub> | <sub></sub> |
 | 12776 | <a id="CinematicTalkingHead">CinematicTalkingHead</a><sub><br/>Shows an avatar with a message</sub> | <sub>**aImage**: string; // _image names (need to be .png)_ <br/> **aText**: string; // _message text_ <br/> **aSound**: string; // _sound to play_</sub> | <sub></sub> |
+| 12947 | <a id="CinematicTalkingHeadWithButtons">CinematicTalkingHeadWithButtons</a><sub><br/>Shows an avatar with a message</sub> | <sub>**aImage**: string; // _image names (need to be .png)_ <br/> **aText**: string; // _message text_ <br/> **aSound**: string; // _sound to play_ <br/> **aButtons**: array of string; <br/> **aTags**: array of Integer;</sub> | <sub></sub> |
 | 8155 | <a id="CinematicText">CinematicText</a><sub><br/>Shows the text in the middle of the screen</sub> | <sub>**aText**: string; <br/> **aScale**: Byte; // _Text scale 1..16_</sub> | <sub></sub> |
 | 8155 | <a id="CinematicViewMoveTo">CinematicViewMoveTo</a><sub><br/>Moves the camera</sub> | <sub>**aX, aY**: Single; <br/> **aHeading**: Single; <br/> **aZoom**: Single; <br/> **aDurationSec**: Single; // _move duration in seconds_</sub> | <sub></sub> |
 | 8155 | <a id="CinematicViewMoveToEx">CinematicViewMoveToEx</a><sub><br/>Moves the camera with more control over the setup</sub> | <sub>**aX, aY**: Single; <br/> **aHeading**: Single; <br/> **aPitch**: Single; <br/> **aDist**: Single; <br/> **aFOV**: Single; <br/> **aDurationSec**: Single; // _move duration in seconds_</sub> | <sub></sub> |
@@ -213,6 +219,10 @@ Version column description:
 | 10399 | <a id="HouseWaresInBlock">HouseWaresInBlock</a><sub><br/>Set common house ware delivery policy. Works only for spacious houses (Camp, Fort, Store, Barracks)</sub> | <sub>**aHouseID**: Integer; <br/> **aBlock**: Integer; // _0 - allow, 1 - block_</sub> | <sub></sub> |
 | - | <a id="HouseWeaponsOrderSet">HouseWeaponsOrderSet</a><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aAmount**: Integer;</sub> | <sub></sub> |
 | 8900 | <a id="HouseWoodcutterMode">HouseWoodcutterMode</a><sub><br/>Modes are: 1 - cut and plant, 2 - chop only, 3 - plant only</sub> | <sub>**aHouseID**: Integer; <br/> **aChopMode**: Byte;</sub> | <sub></sub> |
+| 12950 | <a id="InteractionMarkerAdd">InteractionMarkerAdd</a><sub><br/>Adds interaction marker</sub> | <sub>**aMarkerType**: TKMInteractionType; // _type of the marker_ <br/> **aX, aY**: Single;</sub> | <sub>Integer // unique ID of the created marker</sub> |
+| 12950 | <a id="InteractionMarkerAddOnUnit">InteractionMarkerAddOnUnit</a><sub><br/>Adds interaction marker on to a unit</sub> | <sub>**aMarkerType**: TKMInteractionType; // _type of the marker_ <br/> **aUnitID**: Integer; // _UID of the unit_</sub> | <sub>Integer // unique ID of the created marker</sub> |
+| 12950 | <a id="InteractionMarkerRemove">InteractionMarkerRemove</a><sub><br/>Removes interaction marker</sub> | <sub>**aMarkerID**: Integer; // _identifier of the marker_</sub> | <sub></sub> |
+| 12950 | <a id="InteractionMarkerUpdate">InteractionMarkerUpdate</a><sub><br/>Updates interaction marker properties<br/>aColor: enable or disable glow around the marker</sub> | <sub>**aMarkerID**: Integer; // _identifier of the marker_ <br/> **aColor**: Integer; // _new RGB color of the marker. Pass -1 to reset to default_ <br/> **aGlow**: Boolean; <br/> **aHeight**: Single; // _new height of the marker (must be within range 0 .. 2.0). Pass -1 to reset to default_</sub> | <sub></sub> |
 | 8775 | <a id="MissionHighscore">MissionHighscore</a><sub><br/>Sets the mission score<br/>Score can be set only for single-player Campaign and Story missions that have Highscores enabled in MapEd.<br/>Timed missions can have highscores too, but the score there is supplementary.<br/>Good highscore mission are:<br/>- Single-Player, so other players can not affect the outcome<br/>- Story, so player can not choose weaker or stronger AI opponents<br/>- If it is in a campaign - not affected by previous campaign missions<br/>- Have no random or dynamic difficulty or difficulty/bonuses choice via script<br/>Thus, only mapmaker can tell if mission should be scored or not, and it can be done by calling this action</sub> | <sub>**aScore**: Integer; // _number between -1 and 99999. -1 will keep highscore calculation to the default game formula_</sub> | <sub></sub> |
 | - | <a id="PlanAddField">PlanAddField</a><sub></sub> | <sub>**aPlayer**: Integer; <br/> **X, Y**: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 4433 | <a id="PlanAddHouse">PlanAddHouse</a><sub><br/>Places house plan on terrain, removing removable objects below it (trees and such)</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType; <br/> **X, Y**: Word; <br/> **aFace**: TKMHouseFace;</sub> | <sub>Boolean // success or fail</sub> |
