@@ -56,8 +56,8 @@ Version column description:
 | 5422 | <a id="ArrayHasElement">ArrayHasElement</a><sub><br/>Checks whether requested array has specified string</sub> | <sub>**aElement**: string; <br/> **aArray**: array of String;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementI">ArrayHasElementI</a><sub><br/>Checks whether requested array has specified integer</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementS">ArrayHasElementS</a><sub><br/>Checks whether requested array has specified single number</sub> | <sub>**aElement**: Single; <br/> **aArray**: array of Single;</sub> | <sub>Boolean</sub> |
-| 14363 | <a id="DistanceI">DistanceI</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Single</sub> |
-| 14363 | <a id="DistanceS">DistanceS</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Single;</sub> | <sub>Single</sub> |
+| 14152 | <a id="DistanceI">DistanceI</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Single</sub> |
+| 14152 | <a id="DistanceS">DistanceS</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="EnsureRangeI">EnsureRangeI</a><sub><br/>Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br/> **aMin, aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="EnsureRangeS">EnsureRangeS</a><sub><br/>Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br/> **aMin, aMax**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="Format">Format</a><sub><br/>Wrapper for pascal Format function<br/>Formats aFormat string with specified aArgs array of arguments</sub> | <sub>**aFormat**: string; <br/> **aArgs**: array of const;</sub> | <sub>string</sub> |

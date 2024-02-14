@@ -48,6 +48,8 @@ Version column description:
 * <a href="#IsFieldAt">IsFieldAt</a>
 * <a href="#IsOrchardAt">IsOrchardAt</a>
 * <a href="#IsRoadAt">IsRoadAt</a>
+* <a href="#PlayerAIDispositionCount">PlayerAIDispositionCount</a>
+* <a href="#PlayerAIDispositionGet">PlayerAIDispositionGet</a>
 * <a href="#PlayerAllianceCheck">PlayerAllianceCheck</a>
 * <a href="#PlayerColorText">PlayerColorText</a>
 * <a href="#PlayerDefeated">PlayerDefeated</a>
@@ -90,6 +92,7 @@ Version column description:
 * <a href="#UnitOwner">UnitOwner</a>
 * <a href="#UnitPositionX">UnitPositionX</a>
 * <a href="#UnitPositionY">UnitPositionY</a>
+* <a href="#UnitsAt">UnitsAt</a>
 * <a href="#UnitType">UnitType</a>
 <br />
 
@@ -129,6 +132,8 @@ Version column description:
 | - | <a id="IsFieldAt">IsFieldAt</a><sub><br/>Check if there is a field owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom field must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="IsOrchardAt">IsOrchardAt</a><sub><br/>Check if there is a orchard owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom orchard must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="IsRoadAt">IsRoadAt</a><sub><br/>Check if there is a road owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom road must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
+| 14152 | <a id="PlayerAIDispositionCount">PlayerAIDispositionCount</a><sub><br/>Return how many dispositions AI has<br/>-1 if the player does not exist or is not AI</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
+| 14152 | <a id="PlayerAIDispositionGet">PlayerAIDispositionGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub></sub> |
 | - | <a id="PlayerAllianceCheck">PlayerAllianceCheck</a><sub><br/>Checking alliances with Neutral will always return True (despite some animals being agressive)</sub> | <sub>**aPlayer1**: Integer; <br/> **aPlayer2**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerColorText">PlayerColorText</a><sub><br/>Get the string with color code of the player (adjusted brighter for text display)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>string</sub> |
 | - | <a id="PlayerDefeated">PlayerDefeated</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
@@ -171,4 +176,5 @@ Version column description:
 | - | <a id="UnitOwner">UnitOwner</a><sub><br/>See unit owner hand</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitPositionX">UnitPositionX</a><sub><br/>Get rounded unit position X<br/>-1 if unit does not exist</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitPositionY">UnitPositionY</a><sub><br/>Get rounded unit position Y<br/>-1 if unit does not exist</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
+| 14152 | <a id="UnitsAt">UnitsAt</a><sub><br/>Return UIDs of the units within requested coordinates<br/>For convenience, bounds can exceed map coordinates without generating an error</sub> | <sub>**aX1**: Integer; <br/> **aY1**: Integer; <br/> **aX2**: Integer; <br/> **aY2**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
 | - | <a id="UnitType">UnitType</a><sub><br/>See unit type</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>TKMUnitType</sub> |
