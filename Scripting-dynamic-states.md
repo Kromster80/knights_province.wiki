@@ -50,6 +50,7 @@ Version column description:
 * <a href="#IsRoadAt">IsRoadAt</a>
 * <a href="#PlayerAIDispositionCount">PlayerAIDispositionCount</a>
 * <a href="#PlayerAIDispositionGet">PlayerAIDispositionGet</a>
+* <a href="#PlayerAIDispositionGroup">PlayerAIDispositionGroup</a>
 * <a href="#PlayerAllianceCheck">PlayerAllianceCheck</a>
 * <a href="#PlayerColorText">PlayerColorText</a>
 * <a href="#PlayerDefeated">PlayerDefeated</a>
@@ -134,6 +135,7 @@ Version column description:
 | - | <a id="IsRoadAt">IsRoadAt</a><sub><br/>Check if there is a road owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom road must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | 14152 | <a id="PlayerAIDispositionCount">PlayerAIDispositionCount</a><sub><br/>Return how many dispositions AI has<br/>-1 if the player does not exist or is not AI</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
 | 14152 | <a id="PlayerAIDispositionGet">PlayerAIDispositionGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub></sub> |
+| 14405 | <a id="PlayerAIDispositionGroup">PlayerAIDispositionGroup</a><sub><br/>Returns group currently assigned to the disposition<br/>Returns zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="PlayerAllianceCheck">PlayerAllianceCheck</a><sub><br/>Checking alliances with Neutral will always return True (despite some animals being agressive)</sub> | <sub>**aPlayer1**: Integer; <br/> **aPlayer2**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerColorText">PlayerColorText</a><sub><br/>Get the string with color code of the player (adjusted brighter for text display)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>string</sub> |
 | - | <a id="PlayerDefeated">PlayerDefeated</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
