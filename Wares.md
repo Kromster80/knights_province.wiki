@@ -1,59 +1,35 @@
-Wares available in the game:
-
-Trunk
-
-Stone
-
-Wood
-
-Iron Ore
-
-Gold Ore
-
-Coal
-
-Steel
-
-Gold
-
-Ale
-
-Grain
-
-Bread
-
-Leather
-
-Sausages
-
-Pig
-
-Skin
-
-Shield
-
-Metal Shield
-
-Armor
-
-Metal Armor
-
-Axe
-
-Sword
-
-Pike
-
-Hallebard
-
-Bow
-
-Arbalet
-
-Horse
-
-Fish
-
-Club
-
-Cider
+Waresavailableinthegame:
+- Trunk
+- Stone
+- Wood
+- IronOre
+- GoldOre
+- Coal
+- Steel
+- Gold
+- Ale
+- Grain
+- Bread
+- Flour
+- Leather
+- Sausages
+- Beef
+- Cowhide
+- Shield
+- MetalShield
+- Armor
+- MetalArmor
+- Axe
+- Sword
+- Pike
+- Halberd
+- Bow
+- Arbalet
+- Horse
+- Fish
+- Club
+- Cider
+- Wool
+- Cloth
+- Gambeson
+- 
