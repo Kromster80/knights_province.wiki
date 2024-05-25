@@ -32,4 +32,3 @@ Waresavailableinthegame:
 - Wool
 - Cloth
 - Gambeson
-- 
