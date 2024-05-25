@@ -24,6 +24,7 @@ General acronyms used in code and chat
 * **SP** – Single Player mode
 * **PT** – Peacetime
 * **MapEd** – Map Editor
+* **KT** – Knights Tavern, online highscore tracking platform
 * **GUI** – Graphical User Interface
 * **PS** – PascalScript
 * **GIP** – GameInputProcess
