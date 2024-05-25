@@ -57,6 +57,7 @@ Version column description:
 * <a href="#GiveUnit">GiveUnit</a>
 * <a href="#GiveWares">GiveWares</a>
 * <a href="#GiveWeapons">GiveWeapons</a>
+* <a href="#GroupBannerDisplay">GroupBannerDisplay</a>
 * <a href="#GroupOrderAttackHouse">GroupOrderAttackHouse</a>
 * <a href="#GroupOrderAttackUnit">GroupOrderAttackUnit</a>
 * <a href="#GroupOrderFood">GroupOrderFood</a>
@@ -136,6 +137,8 @@ Version column description:
 * <a href="#TerrainObjectRemoveTile">TerrainObjectRemoveTile</a>
 * <a href="#TerrainObjectRemoveVert">TerrainObjectRemoveVert</a>
 * <a href="#TerrainObjectSet">TerrainObjectSet</a>
+* <a href="#TerrainObjectSetEx">TerrainObjectSetEx</a>
+* <a href="#TerrainObjectStateChange">TerrainObjectStateChange</a>
 * <a href="#TerrainParticleEmitterAdd">TerrainParticleEmitterAdd</a>
 * <a href="#TerrainParticleEmitterDelete">TerrainParticleEmitterDelete</a>
 * <a href="#TerrainTriggerAdd">TerrainTriggerAdd</a>
@@ -144,14 +147,25 @@ Version column description:
 * <a href="#UnitCarryGive">UnitCarryGive</a>
 * <a href="#UnitCarryTake">UnitCarryTake</a>
 * <a href="#UnitDirectionSet">UnitDirectionSet</a>
+* <a href="#UnitFlagColorOverride">UnitFlagColorOverride</a>
+* <a href="#UnitHitpointsChange">UnitHitpointsChange</a>
+* <a href="#UnitHitpointsMax">UnitHitpointsMax</a>
+* <a href="#UnitHitpointsRestorePace">UnitHitpointsRestorePace</a>
+* <a href="#UnitHitpointsSet">UnitHitpointsSet</a>
+* <a href="#UnitHungerChange">UnitHungerChange</a>
 * <a href="#UnitHungerSet">UnitHungerSet</a>
 * <a href="#UnitKill">UnitKill</a>
 * <a href="#UnitOrderWalk">UnitOrderWalk</a>
 * <a href="#UnitOwnerChange">UnitOwnerChange</a>
+* <a href="#UnitSight">UnitSight</a>
 * <a href="#UnitUnlock">UnitUnlock</a>
 * <a href="#UnitWagonOrderEnterHouse">UnitWagonOrderEnterHouse</a>
 * <a href="#UnitWagonOrderHalt">UnitWagonOrderHalt</a>
 * <a href="#UnitWagonOrderWalk">UnitWagonOrderWalk</a>
+* <a href="#WeatherAmbColorSet">WeatherAmbColorSet</a>
+* <a href="#WeatherSkyColorSet">WeatherSkyColorSet</a>
+* <a href="#WeatherSunColorSet">WeatherSunColorSet</a>
+* <a href="#WeatherSunPositionSet">WeatherSunPositionSet</a>
 <br />
 
 | Ver<br/>sion | Action description | Parameters<br/>and types | Returns |
@@ -184,8 +198,8 @@ Version column description:
 | 8166 | <a id="CinematicViewSetToDefault">CinematicViewSetToDefault</a><sub><br/>Sets the camera X and Y. Heading and zoom are set to default</sub> | <sub>**aX, aY**: Single;</sub> | <sub></sub> |
 | 8155 | <a id="CinematicViewSetToEx">CinematicViewSetToEx</a><sub><br/>Sets the camera with more control over the setup</sub> | <sub>**aX, aY**: Single; <br/> **aHeading**: Single; <br/> **aPitch**: Single; <br/> **aDist**: Single; <br/> **aFOV**: Single;</sub> | <sub></sub> |
 | 8155 | <a id="CinematicViewStore">CinematicViewStore</a><sub><br/>Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
-| 8461 | <a id="FenceAdd">FenceAdd</a><sub><br/>Set a fence on terrain</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word; <br/> **aFenceType**: TKMFenceType; // _Type of the fence_ <br/> **aPlayer**: Integer; // _Owner of the fence_</sub> | <sub>Boolean // Success or fail</sub> |
-| 8461 | <a id="FenceRemove">FenceRemove</a><sub><br/>Remove fence from terrain</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word;</sub> | <sub></sub> |
+| 8461 | <a id="FenceAdd">FenceAdd</a><sub><br/>Set a fence on terrain<br/>X,Y: Tile where the fence should be set</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word; // _Side of the tile (only N, E, S and W are allowed)_ <br/> **aFenceType**: TKMFenceType; // _Type of the fence_ <br/> **aPlayer**: Integer; // _Owner of the fence_</sub> | <sub>Boolean // Success or fail</sub> |
+| 8461 | <a id="FenceRemove">FenceRemove</a><sub><br/>Remove fence from terrain<br/>X,Y: Tile from which the fence should be removed</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word; // _Side of the tile (only N, E, S and W are allowed)_</sub> | <sub></sub> |
 | - | <a id="FogCoverAll">FogCoverAll</a><sub><br/>Cover whole map with fog of war for specified player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub></sub> |
 | - | <a id="FogCoverCircle">FogCoverCircle</a><sub><br/>Cover circle with fog of war to fully dark<br/>Circle will have a GPU assist for 10 ticks fading out in 30 ticks after that<br/>Note that covering inside active area (e.g. town) will not work and/or flicker as the fow gets immediately re-reveled by houses/units</sub> | <sub>**aPlayer**: Integer; <br/> **X, Y**: Word; <br/> **aRadius**: Word;</sub> | <sub></sub> |
 | - | <a id="FogCoverRect">FogCoverRect</a><sub><br/>Cover rectangle with fog of war to fully dark<br/>Note that covering inside active area (e.g. town) will not work and/or flicker as the fow gets immediately re-reveled by houses/units</sub> | <sub>**aPlayer**: Integer; <br/> **X1**: Word; <br/> **Y1**: Word; <br/> **X2**: Word; <br/> **Y2**: Word;</sub> | <sub></sub> |
@@ -197,6 +211,7 @@ Version column description:
 | - | <a id="GiveUnit">GiveUnit</a><sub><br/>Gives unit to a player</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType; <br/> **X, Y**: Word; <br/> **aDir**: Word;</sub> | <sub>Integer // UID of the unit on success</sub> |
 | - | <a id="GiveWares">GiveWares</a><sub><br/>Try to give wares to the player. Wares will be added to the first suitable house</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | -12605 | <a id="GiveWeapons">GiveWeapons</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#GiveWares">GiveWares</a> instead*</sub><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
+| r14230 | <a id="GroupBannerDisplay">GroupBannerDisplay</a><sub><br/>Hides or shows groups banner for the specified group</sub> | <sub>**aGroupID**: Integer; <br/> **aShow**: Boolean;</sub> | <sub></sub> |
 | - | <a id="GroupOrderAttackHouse">GroupOrderAttackHouse</a><sub></sub> | <sub>**aGroupID**: Integer; <br/> **aHouseID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderAttackUnit">GroupOrderAttackUnit</a><sub></sub> | <sub>**aGroupID**: Integer; <br/> **aUnitID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderFood">GroupOrderFood</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub></sub> |
@@ -275,7 +290,9 @@ Version column description:
 | 8166 | <a id="TerrainHighlightLine">TerrainHighlightLine</a><sub><br/>Add outline highlight to terrain</sub> | <sub>**aX, aY**: Single; <br/> **aWidth**: Single; <br/> **aHeight**: Single; <br/> **aThickness**: Single; <br/> **aColor**: Cardinal;</sub> | <sub>Integer // Id of the highlight (to be used in delete). -1 in case of fail</sub> |
 | 13765 | <a id="TerrainObjectRemoveTile">TerrainObjectRemoveTile</a><sub><br/>Tries to remove an object from the terrain tile<br/>Function may fail if the object was used by someone in the game (e.g. grain being cut)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Boolean // Success or fail</sub> |
 | 13765 | <a id="TerrainObjectRemoveVert">TerrainObjectRemoveVert</a><sub><br/>Tries to remove an object from the terrain vertice<br/>Function may fail if the object was used by someone in the game (e.g. tree being cut)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Boolean // Success or fail</sub> |
-| 13765 | <a id="TerrainObjectSet">TerrainObjectSet</a><sub><br/>Tries to set an object on to the terrain (possibly replacing existing on)<br/>Consult with the MapEd to see which objects are tile-placed and vertice-placed<br/>Trees, grain fields and such are allowed and supported<br/>Function may fail if the tile/vertice was used by someone in the game (e.g. unit or a house)</sub> | <sub>**aX, aY**: Integer; <br/> **aRot**: Byte; <br/> **aObject**: Word;</sub> | <sub>Boolean // Success or fail</sub> |
+| 13765 | <a id="TerrainObjectSet">TerrainObjectSet</a><sub><br/>Tries to set an object on to the terrain (possibly replacing existing one)<br/>Consult with the MapEd to see which objects are tile-placed and vertice-placed<br/>Trees, grain fields and such are allowed and supported<br/>Function may fail if the tile/vertice was used by someone in the game (e.g. unit or a house)</sub> | <sub>**aX, aY**: Integer; <br/> **aRot**: Byte; <br/> **aObject**: Word;</sub> | <sub>Boolean // Success or fail</sub> |
+| 14725 | <a id="TerrainObjectSetEx">TerrainObjectSetEx</a><sub><br/>Tries to set an object on to the terrain (possibly replacing existing one)<br/>Consult with the MapEd to see which objects are tile-placed and vertice-placed<br/>Trees, grain fields and such are allowed and supported<br/>Function may fail if the tile/vertice was used by someone in the game (e.g. unit or a house)</sub> | <sub>**aX, aY**: Integer; <br/> **aRot**: Byte; <br/> **aObject**: AnsiString;</sub> | <sub>Boolean // Success or fail</sub> |
+| 14230 | <a id="TerrainObjectStateChange">TerrainObjectStateChange</a><sub><br/>Toggles map object to certain state</sub> | <sub>**aX, aY**: Integer; <br/> **aCoord**: Byte; <br/> **aNewState**: Byte; // _New state (as listed in MapEd)_ <br/> **aSkipAnim**: Boolean; // _Change objects state without transition animation_</sub> | <sub>Boolean</sub> |
 | 6620 | <a id="TerrainParticleEmitterAdd">TerrainParticleEmitterAdd</a><sub><br/>Adds particle emitter on to terrain. Replaces any existing emitter on the spot</sub> | <sub>**aX, aY**: Word; <br/> **aType**: Integer;</sub> | <sub></sub> |
 | 6620 | <a id="TerrainParticleEmitterDelete">TerrainParticleEmitterDelete</a><sub><br/>Remove particle emitter from terrain</sub> | <sub>**aX, aY**: Word;</sub> | <sub></sub> |
 | 5094 | <a id="TerrainTriggerAdd">TerrainTriggerAdd</a><sub><br/>Adds rectangle trigger area on to terrain</sub> | <sub>**aLeft**: Word; <br/> **aTop**: Word; <br/> **aRight**: Word; <br/> **aBottom**: Word;</sub> | <sub>Integer // Id of the trigger in case of success. Otherwise -1.</sub> |
@@ -284,11 +301,22 @@ Version column description:
 | 7968 | <a id="UnitCarryGive">UnitCarryGive</a><sub><br/>Give wares to the unit (only Wagons supported yet)</sub> | <sub>**aUnitID**: Integer; <br/> **aCarry**: TKMWareType; <br/> **aCount**: Integer;</sub> | <sub>Integer // number of wares Given (could be 0 or smaller than requested due to max Wagon capacity and ware type mismatch)</sub> |
 | 2732 | <a id="UnitCarryTake">UnitCarryTake</a><sub><br/>Take wares from the unit (only Wagons supported yet)</sub> | <sub>**aUnitID**: Integer; <br/> **aCarry**: TKMWareType; <br/> **aCount**: Integer;</sub> | <sub>Integer // number of wares taken (0 if unsuccessfull)</sub> |
 | - | <a id="UnitDirectionSet">UnitDirectionSet</a><sub><br/>Make idle unit face specified direction</sub> | <sub>**aUnitID**: Integer; <br/> **aDir**: Integer;</sub> | <sub>Boolean // success or fail</sub> |
-| 6692 | <a id="UnitHungerSet">UnitHungerSet</a><sub><br/>Set unit hunger level.</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aHungerSec**: Integer; // _Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)_</sub> | <sub></sub> |
+| 14230 | <a id="UnitFlagColorOverride">UnitFlagColorOverride</a><sub><br/>Changed unit flag color to a custom one. Valid values are 0..$FFFFFF. Use -1 to reset to default</sub> | <sub>**aUnitID**: Integer; <br/> **aColor**: Integer;</sub> | <sub></sub> |
+| 14498 | <a id="UnitHitpointsChange">UnitHitpointsChange</a><sub><br/>Changes unit Hitpoints. If hitpoints reach zero, unit will die with animation</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aValue**: Integer; // _Hitpoints change. Plus to add, Minus to reduce_</sub> | <sub></sub> |
+| 14505 | <a id="UnitHitpointsMax">UnitHitpointsMax</a><sub><br/>Sets unit maximum Hitpoints</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aValue**: Integer; // _Allowed values are 1 .. 500_</sub> | <sub></sub> |
+| 14505 | <a id="UnitHitpointsRestorePace">UnitHitpointsRestorePace</a><sub><br/>One hitpoint will be restored for the unit once every X ticks<br/>Note that hitpoint restoration is naturally paused when unit is taking damage<br/>If unit changes owner, this setting will be carried over</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aValue**: Integer; // _Restore pace. Allowed values are 0 (no restoration), 1 .. 600_</sub> | <sub></sub> |
+| 14498 | <a id="UnitHitpointsSet">UnitHitpointsSet</a><sub><br/>Set unit Hitpoints. If hitpoints are set to zero, unit will die with animation</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aValue**: Integer; // _Hitpoints_</sub> | <sub></sub> |
+| 14498 | <a id="UnitHungerChange">UnitHungerChange</a><sub><br/>Changes unit hunger level.<br/>If unit changes owner, this setting will be carried over</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aHungerSec**: Integer; // _Hunger level change in seconds of unit life. Should be within 0 and 2700 (45min). Plus to add, Minus to reduce_</sub> | <sub></sub> |
+| 6692 | <a id="UnitHungerSet">UnitHungerSet</a><sub><br/>Set unit hunger level.<br/>If unit changes owner, this setting will be carried over</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aHungerSec**: Integer; // _Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)_</sub> | <sub></sub> |
 | - | <a id="UnitKill">UnitKill</a><sub><br/>Kills a unit<br/>Actual death could still take up to a couple of ticks, until all internal interactions are resolved<br/>Units in training can not die until they are trained.</sub> | <sub>**aUnitID**: Integer; <br/> **aSilent**: Boolean; // _Makes unit die without exiting house, death animation and sound_</sub> | <sub></sub> |
 | - | <a id="UnitOrderWalk">UnitOrderWalk</a><sub><br/>Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>**aUnitID**: Integer; <br/> **X, Y**: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5128 | <a id="UnitOwnerChange">UnitOwnerChange</a><sub><br/>Change owner of the unit. Technically it kills old unit and creates a new one with the same basic properties<br/>(type, position, direction, hp, condition, wares). All the advanced props and states do not get carried over.<br/>Warriors need to change owner via GroupOwnerChange (even single ones)</sub> | <sub>**aUnitID**: Integer; <br/> **aPlayer**: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
+| 14501 | <a id="UnitSight">UnitSight</a><sub><br/>Change unit sight radius. Measured in whole tiles from the units position<br/>If unit changes owner, this setting will be carried over<br/>Valid values are 1 .. 32</sub> | <sub>**aUnitID**: Integer; <br/> **aSight**: Integer;</sub> | <sub></sub> |
 | Alpha 11.2 | <a id="UnitUnlock">UnitUnlock</a><sub><br/>Allow the unit to be trained (if was blocked in a static script)</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType;</sub> | <sub></sub> |
 | r10636 | <a id="UnitWagonOrderEnterHouse">UnitWagonOrderEnterHouse</a><sub><br/>Order wagon to enter a building</sub> | <sub>**aWagonID**: Integer; <br/> **aHouseID**: Integer;</sub> | <sub></sub> |
 | r10636 | <a id="UnitWagonOrderHalt">UnitWagonOrderHalt</a><sub><br/>Order wagon to stop movement</sub> | <sub>**aWagonID**: Integer;</sub> | <sub></sub> |
 | r10636 | <a id="UnitWagonOrderWalk">UnitWagonOrderWalk</a><sub><br/>Order wagon to move to destination</sub> | <sub>**aWagonID**: Integer; <br/> **aX, aY**: Word; <br/> **aDirection**: Word;</sub> | <sub></sub> |
+| 14230 | <a id="WeatherAmbColorSet">WeatherAmbColorSet</a><sub><br/>Sets new color for the ambient lighting</sub> | <sub>**aColor**: Integer; // _RGB color value. Use -1 to reset to default_</sub> | <sub></sub> |
+| 14230 | <a id="WeatherSkyColorSet">WeatherSkyColorSet</a><sub><br/>Sets new color for the sky</sub> | <sub>**aColor**: Integer; // _RGB color value. Use -1 to reset to default_</sub> | <sub></sub> |
+| 14230 | <a id="WeatherSunColorSet">WeatherSunColorSet</a><sub><br/>Sets new color for the sun</sub> | <sub>**aColor**: Integer; // _RGB color value. Use -1 to reset to default_</sub> | <sub></sub> |
+| 14230 | <a id="WeatherSunPositionSet">WeatherSunPositionSet</a><sub><br/>Sets new position for the sun</sub> | <sub>**aAzimuth**: Integer; // _Setting the sun to shine from North is 0, from East is 90, from South is 180, from West is 270. Value is 0..360. Use -1 to reset to default_ <br/> **aAltitude**: Integer; // _Sunset is at 0 degrees, Noon is at 90 degrees. Value is 0..90. Use -1 to reset to default_</sub> | <sub></sub> |

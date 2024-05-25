@@ -16,6 +16,9 @@ Version column description:
 * <a href="#ArrayHasElement">ArrayHasElement</a>
 * <a href="#ArrayHasElementI">ArrayHasElementI</a>
 * <a href="#ArrayHasElementS">ArrayHasElementS</a>
+* <a href="#ColorFromHSB">ColorFromHSB</a>
+* <a href="#ColorFromHSV">ColorFromHSV</a>
+* <a href="#ColorFromRGB">ColorFromRGB</a>
 * <a href="#DistanceI">DistanceI</a>
 * <a href="#DistanceS">DistanceS</a>
 * <a href="#EnsureRangeI">EnsureRangeI</a>
@@ -56,8 +59,11 @@ Version column description:
 | 5422 | <a id="ArrayHasElement">ArrayHasElement</a><sub><br/>Checks whether requested array has specified string</sub> | <sub>**aElement**: string; <br/> **aArray**: array of String;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementI">ArrayHasElementI</a><sub><br/>Checks whether requested array has specified integer</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="ArrayHasElementS">ArrayHasElementS</a><sub><br/>Checks whether requested array has specified single number</sub> | <sub>**aElement**: Single; <br/> **aArray**: array of Single;</sub> | <sub>Boolean</sub> |
-| 14152 | <a id="DistanceI">DistanceI</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Single</sub> |
-| 14152 | <a id="DistanceS">DistanceS</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Single;</sub> | <sub>Single</sub> |
+| 14387 | <a id="ColorFromHSB">ColorFromHSB</a><sub><br/>Create RGB color from Hue, Saturation and Volume<br/>Hue goes from 0.0 to 1.0 (RoyG.Biv)<br/>Saturation goes from 0.0 to 1.0 (Grey to Colorful)<br/>Brightness goes from 0.0 to 1.0 (Black to Bright to White)<br/>Returns RGB color balue</sub> | <sub>**H**: Single; <br/> **S**: Single; <br/> **B**: Single;</sub> | <sub>Integer</sub> |
+| 14387 | <a id="ColorFromHSV">ColorFromHSV</a><sub><br/>Create RGB color from Hue, Saturation and Volume<br/>Hue goes from 0.0 to 1.0 (RoyG.Biv)<br/>Saturation goes from 0.0 to 1.0 (Grey to Colorful)<br/>Volume goes from 0.0 to 1.0 (Black to Bright)<br/>Returns RGB color balue</sub> | <sub>**H**: Single; <br/> **S**: Single; <br/> **V**: Single;</sub> | <sub>Integer</sub> |
+| 14387 | <a id="ColorFromRGB">ColorFromRGB</a><sub><br/>Create RGB color from Red, Green and Blue components<br/>All values need to be in the range 0.0 to 1.0<br/>Returns RGB color balue</sub> | <sub>**R**: Single; <br/> **G**: Single; <br/> **B**: Single;</sub> | <sub>Integer</sub> |
+| 14363 | <a id="DistanceI">DistanceI</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Single</sub> |
+| 14363 | <a id="DistanceS">DistanceS</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="EnsureRangeI">EnsureRangeI</a><sub><br/>Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br/> **aMin, aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="EnsureRangeS">EnsureRangeS</a><sub><br/>Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br/> **aMin, aMax**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="Format">Format</a><sub><br/>Wrapper for pascal Format function<br/>Formats aFormat string with specified aArgs array of arguments</sub> | <sub>**aFormat**: string; <br/> **aArgs**: array of const;</sub> | <sub>string</sub> |
@@ -77,7 +83,7 @@ Version column description:
 | 5422 | <a id="MinInArrayI">MinInArrayI</a><sub><br/>Returns min number of array elements</sub> | <sub>**aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="MinInArrayS">MinInArrayS</a><sub><br/>Returns min number of array elements</sub> | <sub>**aArray**: array of Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="MinS">MinS</a><sub><br/>Returns min number of two specified</sub> | <sub>**A, B**: Single;</sub> | <sub>Single</sub> |
-| 5422 | <a id="Power">Power</a><sub><br/>Exponentation, returns base "Base" raised to power "Exp". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>**Base**: Extended; <br/> **Exp**: Extended;</sub> | <sub>Extended</sub> |
+| 5422 | <a id="Power">Power</a><sub><br/>Exponentation, returns base "aBase" raised to power "aExp". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>**aBase**: Extended; <br/> **aExp**: Extended;</sub> | <sub>Extended</sub> |
 | 6683 | <a id="Random">Random</a><sub><br/>Returns random float within 0..1</sub> | <sub></sub> | <sub>Single</sub> |
 | 6683 | <a id="RandomI">RandomI</a><sub><br/>Returns random integer within 0..aMax-1</sub> | <sub>**aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="Sqr">Sqr</a><sub><br/>Returns A^2 = A*A</sub> | <sub>**A**: Extended;</sub> | <sub>Extended</sub> |
