@@ -60,6 +60,7 @@ Version column description:
 * <a href="#PlayerGetAllGroups">PlayerGetAllGroups</a>
 * <a href="#PlayerGetAllGroupsFilter">PlayerGetAllGroupsFilter</a>
 * <a href="#PlayerGetAllHouses">PlayerGetAllHouses</a>
+* <a href="#PlayerGetAllObjectives">PlayerGetAllObjectives</a>
 * <a href="#PlayerGetAllRoads">PlayerGetAllRoads</a>
 * <a href="#PlayerGetAllUnits">PlayerGetAllUnits</a>
 * <a href="#PlayerGetAllUnitsFilter">PlayerGetAllUnitsFilter</a>
@@ -69,6 +70,8 @@ Version column description:
 * <a href="#PlayerHouseGranted">PlayerHouseGranted</a>
 * <a href="#PlayerIsNeutral">PlayerIsNeutral</a>
 * <a href="#PlayerName">PlayerName</a>
+* <a href="#PlayerObjectiveStatus">PlayerObjectiveStatus</a>
+* <a href="#PlayerObjectiveType">PlayerObjectiveType</a>
 * <a href="#PlayerVictorious">PlayerVictorious</a>
 * <a href="#PlayerWareDistribution">PlayerWareDistribution</a>
 * <a href="#StatArmyCount">StatArmyCount</a>
@@ -152,6 +155,7 @@ Version column description:
 | - | <a id="PlayerGetAllGroups">PlayerGetAllGroups</a><sub><br/>Get list of all players groups</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
 | 14495 | <a id="PlayerGetAllGroupsFilter">PlayerGetAllGroupsFilter</a><sub><br/>Get list of all players groups</sub> | <sub>**aPlayer**: Integer; <br/> **aGroupType**: TKMGroupTypeSet;</sub> | <sub>TKMIntegerArray</sub> |
 | - | <a id="PlayerGetAllHouses">PlayerGetAllHouses</a><sub><br/>Return all players houses that are not destroyed</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
+| 14892 | <a id="PlayerGetAllObjectives">PlayerGetAllObjectives</a><sub><br/>Return all players objectives</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
 | - | <a id="PlayerGetAllRoads">PlayerGetAllRoads</a><sub><br/>Get list of all players roads</sub> | <sub>**aPlayer**: Integer; // _player to whom roads must belong. 0..N-1_</sub> | <sub>TKMPointArray</sub> |
 | - | <a id="PlayerGetAllUnits">PlayerGetAllUnits</a><sub><br/>Return all players units that are not dead and not in training</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>TKMIntegerArray</sub> |
 | 14495 | <a id="PlayerGetAllUnitsFilter">PlayerGetAllUnitsFilter</a><sub><br/>Return all players units that are not dead and not in training</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitTypes**: TKMUnitTypeSet;</sub> | <sub>TKMIntegerArray</sub> |
@@ -161,6 +165,8 @@ Version column description:
 | 10697 | <a id="PlayerHouseGranted">PlayerHouseGranted</a><sub><br/>Check if Player has the house explicitly granted (allowed to be built<br/>If house is both granted and blocked - it will be blocked</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | 10470 | <a id="PlayerIsNeutral">PlayerIsNeutral</a><sub><br/>Check if the player is neutral (animals)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerName">PlayerName</a><sub><br/>Get the players full name</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>string</sub> |
+| 14892 | <a id="PlayerObjectiveStatus">PlayerObjectiveStatus</a><sub><br/>Get the objective status</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveStatus</sub> |
+| 14892 | <a id="PlayerObjectiveType">PlayerObjectiveType</a><sub><br/>Get the objective type</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveType</sub> |
 | - | <a id="PlayerVictorious">PlayerVictorious</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerWareDistribution">PlayerWareDistribution</a><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Byte</sub> |
 | - | <a id="StatArmyCount">StatArmyCount</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
