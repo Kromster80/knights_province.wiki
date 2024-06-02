@@ -27,8 +27,8 @@ Examplar `modinfo.xml:`
   <ModInfo EngName="geometry_map_objects" Version="0.0.1" Title="title" Author="Krom" GameVersion="0.13.0" Description="description">
 </Root>
 ```
-first row should be used as is, it's for parsing the mod correctly
-- `Root` is also a standard structural element
+- `<?xml version="1.0" encoding="UTF-8"?>` should be kept as is, it's for parsing the mod correctly
+- `<Root> / </Root>` is also a standard structural element that should be kept as is
 - `ModInfo` contains all the good stuff:
 - `EngName` is a string with EngineName of the mod, it should be alphanumeric English and unique
 - `Version` is a mod version and should follow the Semantic Versioning format (https://semver.org/). Currently it is not used in meaningful way, but later on it can help players and KP to distinguish between mod versions. Typically not very important for campaign and mission mods, as those always come in "one package", but for game mods this is highly recommended to keep correct.
