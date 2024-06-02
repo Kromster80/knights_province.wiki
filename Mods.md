@@ -19,3 +19,20 @@ mods have to have a certain structure:
 - `modinfo.xml` description of the mod for the game engine
 - `preview.png` is a mod preview image, preferably 400x240 pixels
 - `readme.txt` describing the mod, license, author contact and everything else in plain text format
+
+Examplar `modinfo.xml:`
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ModInfo EngName="geometry_map_objects" Version="0.0.1" Title="title" Author="Krom" GameVersion="0.13.0" Description="description">
+</Root>
+```
+first row should be used as is, it's for parsing the mod correctly
+- `Root` is also a standard structural element
+- `ModInfo` contains all the good stuff:
+- `EngName` is a string with EngineName of the mod, it should be alphanumeric English and unique
+- `Version` is a mod version and should follow the Semantic Versioning format (https://semver.org/). Currently it is not used in meaningful way, but later on it can help players and KP to distinguish between mod versions. Typically not very important for campaign and mission mods, as those always come in "one package", but for game mods this is highly recommended to keep correct.
+- `Title` alphanumeric reference to the LIBX line (in the text\ folder. Yep, now LIBX use alphanumeric keys
+- `A-uthor` authors name (not localized)
+- `GameVersion` game version this mod needs. Not checked at the moment, but will be important later on
+- `Description` alphanumeric reference to the LIBX line (in the text\ folder
