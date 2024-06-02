@@ -45,7 +45,7 @@ The game has everything split into big separate resource chunks. Mapobjects is j
 
 Mapobjects can be tile-placed and vertice-placed. Generally it is advised that mapobjects reside within 1x1x1 meter space. If you need something bigger - make it not reachable by game units, or split and place it in several separate mapobjects.
 
-# 3D model format
+# Appendix 1 - 3D model format
 
 Golden standard 3D model format for everything in the game is Lightwave 3D LWO. Lightwave 3D has a really nice standalone app called Modeler which has a superb set of tools for lowpoly editing without any extra fluff that apps like Blender have.
 
