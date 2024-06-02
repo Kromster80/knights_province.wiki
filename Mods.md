@@ -40,3 +40,27 @@ Examplar `modinfo.xml:`
 ## Game specs and assets 
 
 The game has everything split into big separate resource chunks. Mapobjects is just one of them and as said earlier - mapobjects mods are checked and tested and given examples of, other resources will follow in the future. Example of: Alerts, Atmosphere, Emitters, Fences, Fonts, Houses, Projectiles, Stockpiles, TerrainSurfaces, TerrainDecals, Units, Wares, Waterfalls, Workplans, and many more.
+
+# 3D model format
+
+Golden standard 3D model format for everything in the game is Lightwave 3D LWO. Lightwave 3D has a really nice standalone app called Modeler which has a superb set of tools for lowpoly editing without any extra fluff that apps like Blender have.
+
+![image](https://github.com/Kromster80/knights_province/assets/4618474/1621eaab-bad9-432a-96d9-fb7ae4cf6a9e)
+
+Second-class citizen model formats are FBX and OBJ, they are basically supported but lack a lot of features compared to LWO. Their parsing has not been fully implemented (meaning that some unusual variations in data can cause corrupt models or games crash).
+
+There are number of ways models can be brought to LWO format, but they might need an additional investigation:
+- if you have access to Lightwave 3D, you can import other formats and bring them up to required level
+- Modo can create and export LWOs
+- perhaps some 3D editing apps can export to LWO
+- there are tools like Deep Exploration that can view and export between number of 3D formats
+
+Some guidelines for the LWO 3D format:
+- standard unit of scale is meters
+- one tile in the game is 1 meter by 1 meter. Typical units height is also ~1meter
+- polygons are supported, no need to split everything into triangles!
+- surface colors are imported well
+- UV maps are supported
+- layers can be used for ease of editing
+- layer named LOD will be used for a lowpoly hittest (cursor interaction in the game)
+- all polygons are treated as double-sided
