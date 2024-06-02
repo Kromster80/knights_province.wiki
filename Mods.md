@@ -36,3 +36,7 @@ Examplar `modinfo.xml:`
 - `A-uthor` authors name (not localized)
 - `GameVersion` game version this mod needs. Not checked at the moment, but will be important later on
 - `Description` alphanumeric reference to the LIBX line (in the text\ folder
+
+## Game specs and assets 
+
+The game has everything split into big separate resource chunks. Mapobjects is just one of them and as said earlier - mapobjects mods are checked and tested and given examples of, other resources will follow in the future. Example of: Alerts, Atmosphere, Emitters, Fences, Fonts, Houses, Projectiles, Stockpiles, TerrainSurfaces, TerrainDecals, Units, Wares, Waterfalls, Workplans, and many more.
