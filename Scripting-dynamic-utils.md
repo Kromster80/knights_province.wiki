@@ -32,6 +32,9 @@ Version column description:
 * <a href="#InAreaS">InAreaS</a>
 * <a href="#InRangeI">InRangeI</a>
 * <a href="#InRangeS">InRangeS</a>
+* <a href="#Lerp">Lerp</a>
+* <a href="#LerpXY">LerpXY</a>
+* <a href="#MapRange">MapRange</a>
 * <a href="#MaxI">MaxI</a>
 * <a href="#MaxInArrayI">MaxInArrayI</a>
 * <a href="#MaxInArrayS">MaxInArrayS</a>
@@ -75,6 +78,9 @@ Version column description:
 | 5422 | <a id="InAreaS">InAreaS</a><sub><br/>2D variant of InRange</sub> | <sub>**aX, aY**: Single; <br/> **aXMin**: Single; <br/> **aYMin**: Single; <br/> **aXMax**: Single; <br/> **aYMax**: Single;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="InRangeI">InRangeI</a><sub><br/>Checks whether specified aValue is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br/> **aMin, aMax**: Integer;</sub> | <sub>Boolean</sub> |
 | 5422 | <a id="InRangeS">InRangeS</a><sub><br/>Checks whether specified aValue is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br/> **aMin, aMax**: Single;</sub> | <sub>Boolean</sub> |
+| 14995 | <a id="Lerp">Lerp</a><sub><br/>Interpolates linearly between A and B.<br/>The function will work with any value of aFraction, but usually it must be between 0.0 and 1.0</sub> | <sub>**A, B**: Single; <br/> **aFrac**: Single;</sub> | <sub>Single</sub> |
+| 14995 | <a id="LerpXY">LerpXY</a><sub><br/>Interpolates linearly between two sets of X and Y values.<br/>The function will work with any value of aFrac, but usually it must be between 0.0 and 1.0</sub> | <sub>**aX1**: Single; <br/> **aX2**: Single; <br/> **aY1**: Single; <br/> **aY2**: Single; <br/> **aFracX**: Single; <br/> **aFracY**: Single;</sub> | <sub>Single</sub> |
+| 14995 | <a id="MapRange">MapRange</a><sub><br/>Maps a value proportionally from one range to another</sub> | <sub>**aValue**: Single; <br/> **aFromMin**: Single; <br/> **aFromMax**: Single; <br/> **aToMin**: Single; <br/> **aToMax**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="MaxI">MaxI</a><sub><br/>Returns max number of two specified</sub> | <sub>**A, B**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="MaxInArrayI">MaxInArrayI</a><sub><br/>Returns max number of array elements</sub> | <sub>**aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="MaxInArrayS">MaxInArrayS</a><sub><br/>Returns max number of array elements</sub> | <sub>**aArray**: array of Single;</sub> | <sub>Single</sub> |
