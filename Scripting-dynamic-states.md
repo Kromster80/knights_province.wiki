@@ -36,6 +36,8 @@ Version column description:
 * <a href="#HouseHasWorker">HouseHasWorker</a>
 * <a href="#HouseIsComplete">HouseIsComplete</a>
 * <a href="#HouseOwner">HouseOwner</a>
+* <a href="#HousePosition">HousePosition</a>
+* <a href="#HousePositionDoorstep">HousePositionDoorstep</a>
 * <a href="#HousePositionX">HousePositionX</a>
 * <a href="#HousePositionY">HousePositionY</a>
 * <a href="#HouseRepair">HouseRepair</a>
@@ -132,6 +134,8 @@ Version column description:
 | 6102 | <a id="HouseHasWorker">HouseHasWorker</a><sub><br/>Check if the house has a worker assigned to it</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseIsComplete">HouseIsComplete</a><sub><br/>Check if house is complete</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseOwner">HouseOwner</a><sub><br/>See to which player the house belongs</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
+| 15016 | <a id="HousePosition">HousePosition</a><sub><br/>Returns location of the house <br/>X:-1, Y:-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint</sub> |
+| 15016 | <a id="HousePositionDoorstep">HousePositionDoorstep</a><sub><br/>Returns location of the tile in front of the house main entrance, taking house facing direction into account<br/>X:-1, Y:-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMPoint</sub> |
 | - | <a id="HousePositionX">HousePositionX</a><sub><br/>-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="HousePositionY">HousePositionY</a><sub><br/>-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="HouseRepair">HouseRepair</a><sub><br/>Check if house repair is enabled</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
