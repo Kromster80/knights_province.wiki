@@ -46,6 +46,10 @@ Version column description:
 * <a href="#HouseType">HouseType</a>
 * <a href="#HouseWareBlock">HouseWareBlock</a>
 * <a href="#HouseWareInside">HouseWareInside</a>
+* <a href="#HouseWareInType">HouseWareInType</a>
+* <a href="#HouseWareInTypeCount">HouseWareInTypeCount</a>
+* <a href="#HouseWareOutType">HouseWareOutType</a>
+* <a href="#HouseWareOutTypeCount">HouseWareOutTypeCount</a>
 * <a href="#HouseWaresBlock">HouseWaresBlock</a>
 * <a href="#HouseWeaponsOrdered">HouseWeaponsOrdered</a>
 * <a href="#HouseWoodcutterChopOnly">HouseWoodcutterChopOnly</a>
@@ -144,7 +148,11 @@ Version column description:
 | 4820 | <a id="HouseTrainQueuePeek">HouseTrainQueuePeek</a><sub><br/>Get the unit type in the houses training queue (School/Fort/Barracks)</sub> | <sub>**aHouseID**: Integer; <br/> **QueueIndex**: Integer;</sub> | <sub>TKMUnitType</sub> |
 | - | <a id="HouseType">HouseType</a><sub><br/>Get the house type</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMHouseType</sub> |
 | 7021 | <a id="HouseWareBlock">HouseWareBlock</a><sub><br/>Lookup spacious house ware delivery policy. Works only for spacious houses (Camp, Fort, Store, Barracks)</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer // 0 - allow, 1 - block, 2 - evacuate</sub> |
-| - | <a id="HouseWareInside">HouseWareInside</a><sub><br/>-1 if house does not exist or ware can not be in that house</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | <a id="HouseWareInside">HouseWareInside</a><sub><br/>See the total amount of wares (in and out) in a house<br/>-1 if house does not exist or ware can not be in that house</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
+| 15065 | <a id="HouseWareInType">HouseWareInType</a><sub><br/>Get the ware type in the house input<br/>For spacious houses ware types are listed both for input and output<br/>Returns wtNone in case of an error</sub> | <sub>**aHouseType**: TKMHouseType; <br/> **aIndex**: Integer;</sub> | <sub>TKMWareType</sub> |
+| 15065 | <a id="HouseWareInTypeCount">HouseWareInTypeCount</a><sub><br/>Get the number of ware types in the house input<br/>For spacious houses ware types are listed both for input and output<br/>Returns -1 in case of an error</sub> | <sub>**aHouseType**: TKMHouseType;</sub> | <sub>Integer</sub> |
+| 15065 | <a id="HouseWareOutType">HouseWareOutType</a><sub><br/>Get the ware type in the house output<br/>For spacious houses ware types are listed both for input and output<br/>Returns wtNone in case of an error</sub> | <sub>**aHouseType**: TKMHouseType; <br/> **aIndex**: Integer;</sub> | <sub>TKMWareType</sub> |
+| 15065 | <a id="HouseWareOutTypeCount">HouseWareOutTypeCount</a><sub><br/>Get the number of ware types in the house output<br/>For spacious houses ware types are listed both for input and output<br/>Returns -1 in case of an error</sub> | <sub>**aHouseType**: TKMHouseType;</sub> | <sub>Integer</sub> |
 | 10399 | <a id="HouseWaresBlock">HouseWaresBlock</a><sub><br/>Lookup common ware delivery policy. Works only for common houses</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer // 0 - allow, 1 - block</sub> |
 | - | <a id="HouseWeaponsOrdered">HouseWeaponsOrdered</a><sub><br/>Get the amount of weapons ordered in the house</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
 | -15056 | <a id="HouseWoodcutterChopOnly">HouseWoodcutterChopOnly</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseWoodcutterMode">HouseWoodcutterMode</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
