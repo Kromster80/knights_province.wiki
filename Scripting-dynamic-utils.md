@@ -10,6 +10,9 @@ Version column description:
 
 * <a href="#AbsI">AbsI</a>
 * <a href="#AbsS">AbsS</a>
+* <a href="#ArrayAppend">ArrayAppend</a>
+* <a href="#ArrayAppendI">ArrayAppendI</a>
+* <a href="#ArrayAppendS">ArrayAppendS</a>
 * <a href="#ArrayElementCount">ArrayElementCount</a>
 * <a href="#ArrayElementCountI">ArrayElementCountI</a>
 * <a href="#ArrayElementCountS">ArrayElementCountS</a>
@@ -56,6 +59,9 @@ Version column description:
 | ------- | ------------------------------------ | -------------- | ------- |
 | 5422 | <a id="AbsI">AbsI</a><sub><br/>Returns absolute value of specified integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="AbsS">AbsS</a><sub><br/>Returns absolute value of specified single number</sub> | <sub>**aValue**: Single;</sub> | <sub>Single</sub> |
+| 15066 | <a id="ArrayAppend">ArrayAppend</a><sub><br/>Appends value to an array of string and returns new array.<br/>String array should be declared as TKMStringArray instead of "array of string".</sub> | <sub>**var aArray**: TKMStringArray; <br/> **aValue**: string;</sub> | <sub></sub> |
+| 15066 | <a id="ArrayAppendI">ArrayAppendI</a><sub><br/>Appends value to an array of integer and returns new array.<br/>Integer array should be declared as TKMIntegerArray instead of "array of integer".</sub> | <sub>**var aArray**: TKMIntegerArray; <br/> **aValue**: Integer;</sub> | <sub></sub> |
+| 15066 | <a id="ArrayAppendS">ArrayAppendS</a><sub><br/>Appends value to an array of single and returns new array.<br/>Single array should be declared as TKMSingleArray instead of "array of single".</sub> | <sub>**var aArray**: TKMSingleArray; <br/> **aValue**: Single;</sub> | <sub></sub> |
 | 5422 | <a id="ArrayElementCount">ArrayElementCount</a><sub><br/>Checks how many times specified string comes in requested array</sub> | <sub>**aElement**: string; <br/> **aArray**: array of String;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayElementCountI">ArrayElementCountI</a><sub><br/>Checks how many times specified integer comes in requested array</sub> | <sub>**aElement**: Integer; <br/> **aArray**: array of Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayElementCountS">ArrayElementCountS</a><sub><br/>Checks how many times specified single comes in requested array</sub> | <sub>**aElement**: Single; <br/> **aArray**: array of Single;</sub> | <sub>Integer</sub> |
