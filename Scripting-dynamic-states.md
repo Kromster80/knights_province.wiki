@@ -185,8 +185,8 @@ Version column description:
 | 10697 | <a id="PlayerHouseGranted">PlayerHouseGranted</a><sub><br/>Check if Player has the house explicitly granted (allowed to be built<br/>If house is both granted and blocked - it will be blocked</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Boolean</sub> |
 | 10470 | <a id="PlayerIsNeutral">PlayerIsNeutral</a><sub><br/>Check if the player is neutral (animals)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerName">PlayerName</a><sub><br/>Get the players full name</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>string</sub> |
-| 14892 | <a id="PlayerObjectiveStatus">PlayerObjectiveStatus</a><sub><br/>Get the objective status</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveStatus</sub> |
-| 14892 | <a id="PlayerObjectiveType">PlayerObjectiveType</a><sub><br/>Get the objective type</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveType</sub> |
+| 14892 | <a id="PlayerObjectiveStatus">PlayerObjectiveStatus</a><sub><br/>Get the objective status<br/>Returns osHidden in case of fail</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveStatus</sub> |
+| 14892 | <a id="PlayerObjectiveType">PlayerObjectiveType</a><sub><br/>Get the objective type<br/>Returns otMain in case of fail</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveType</sub> |
 | - | <a id="PlayerVictorious">PlayerVictorious</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerWareDistribution">PlayerWareDistribution</a><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Byte</sub> |
 | - | <a id="StatArmyCount">StatArmyCount</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
