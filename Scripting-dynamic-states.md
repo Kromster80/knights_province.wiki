@@ -204,8 +204,8 @@ Version column description:
 | -6683 | <a id="SysRandomI">SysRandomI</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#Utils.RandomI">Utils.RandomI</a> instead*</sub><sub></sub> | <sub>**aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 14250 | <a id="TerrainObjectState">TerrainObjectState</a><sub><br/>Get the state of the terrain object<br/>If there's no object - default state of 0 is returned</sub> | <sub>**aX, aY**: Integer; <br/> **aCoord**: Byte;</sub> | <sub>Byte</sub> |
 | - | <a id="UnitAt">UnitAt</a><sub><br/>Return UID of the unit on requested coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
-| - | <a id="UnitCarryCount">UnitCarryCount</a><sub><br/>See how many wares that unit is carrying</sub> | <sub>**aUnitID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
-| - | <a id="UnitCarryType">UnitCarryType</a><sub><br/>See ware type that unit is carrying</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>TKMWareType</sub> |
+| - | <a id="UnitCarryCount">UnitCarryCount</a><sub><br/>See how many wares that unit (porter or wagon) is carrying</sub> | <sub>**aUnitID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
+| - | <a id="UnitCarryType">UnitCarryType</a><sub><br/>See ware type that unit (porter or wagon) is carrying</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>TKMWareType</sub> |
 | - | <a id="UnitDead">UnitDead</a><sub><br/>Check if unit is dead</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="UnitDirection">UnitDirection</a><sub><br/>See unit facing direction (0 .. 7)<br/>-1 if direction is uninitialized</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | 4829 | <a id="UnitGroup">UnitGroup</a><sub><br/>Return UID of a group to which requested Unit belongs</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
