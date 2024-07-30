@@ -17,7 +17,7 @@ Version column description:
 * <a href="#CampaignMissionCount">CampaignMissionCount</a>
 * <a href="#CampaignMissionWon">CampaignMissionWon</a>
 * <a href="#EntityType">EntityType</a>
-* <a href="#FogRevealed">FogRevealed</a>
+* <a href="#FogRevealed">&#x274C; FogRevealed</a>
 * <a href="#GamePeaceTime">GamePeaceTime</a>
 * <a href="#GroupAt">GroupAt</a>
 * <a href="#GroupBannerDisplay">GroupBannerDisplay</a>
@@ -30,9 +30,9 @@ Version column description:
 * <a href="#GroupType">GroupType</a>
 * <a href="#HouseAt">HouseAt</a>
 * <a href="#HouseDamage">HouseDamage</a>
-* <a href="#HouseDeliveryBlocked">HouseDeliveryBlocked</a>
+* <a href="#HouseDeliveryBlocked">&#x274C; HouseDeliveryBlocked</a>
 * <a href="#HouseDestroyed">HouseDestroyed</a>
-* <a href="#HouseHasOccupant">HouseHasOccupant</a>
+* <a href="#HouseHasOccupant">&#x274C; HouseHasOccupant</a>
 * <a href="#HouseHasWorker">HouseHasWorker</a>
 * <a href="#HouseIsComplete">HouseIsComplete</a>
 * <a href="#HouseOwner">HouseOwner</a>
@@ -52,7 +52,7 @@ Version column description:
 * <a href="#HouseWareOutTypeCount">HouseWareOutTypeCount</a>
 * <a href="#HouseWaresBlock">HouseWaresBlock</a>
 * <a href="#HouseWeaponsOrdered">HouseWeaponsOrdered</a>
-* <a href="#HouseWoodcutterChopOnly">HouseWoodcutterChopOnly</a>
+* <a href="#HouseWoodcutterChopOnly">&#x274C; HouseWoodcutterChopOnly</a>
 * <a href="#HouseWoodcutterMode">HouseWoodcutterMode</a>
 * <a href="#IsFieldAt">IsFieldAt</a>
 * <a href="#IsOrchardAt">IsOrchardAt</a>
@@ -95,8 +95,8 @@ Version column description:
 * <a href="#StatWaresBalance">StatWaresBalance</a>
 * <a href="#StatWaresProduced">StatWaresProduced</a>
 * <a href="#StatWaresProducedValue">StatWaresProducedValue</a>
-* <a href="#SysRandom">SysRandom</a>
-* <a href="#SysRandomI">SysRandomI</a>
+* <a href="#SysRandom">&#x274C; SysRandom</a>
+* <a href="#SysRandomI">&#x274C; SysRandomI</a>
 * <a href="#TerrainObjectState">TerrainObjectState</a>
 * <a href="#UnitAt">UnitAt</a>
 * <a href="#UnitCarryCount">UnitCarryCount</a>
