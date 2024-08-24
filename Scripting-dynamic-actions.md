@@ -160,10 +160,12 @@ Version column description:
 * <a href="#UnitHungerChange">UnitHungerChange</a>
 * <a href="#UnitHungerSet">UnitHungerSet</a>
 * <a href="#UnitKill">UnitKill</a>
+* <a href="#UnitMoraleOverride">UnitMoraleOverride</a>
 * <a href="#UnitNameSet">UnitNameSet</a>
 * <a href="#UnitOrderWalk">UnitOrderWalk</a>
 * <a href="#UnitOwnerChange">UnitOwnerChange</a>
-* <a href="#UnitSight">UnitSight</a>
+* <a href="#UnitSightSet">UnitSightSet</a>
+* <a href="#UnitSpeedSet">UnitSpeedSet</a>
 * <a href="#UnitUnlock">UnitUnlock</a>
 * <a href="#UnitWagonOrderEnterHouse">UnitWagonOrderEnterHouse</a>
 * <a href="#UnitWagonOrderHalt">UnitWagonOrderHalt</a>
@@ -320,10 +322,12 @@ Version column description:
 | 14498 | <a id="UnitHungerChange">UnitHungerChange</a><sub><br/>Changes unit hunger level.<br/>If unit changes owner, this setting will be carried over</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aHungerSec**: Integer; // _Hunger level change in seconds of unit life. Should be within 0 and 2700 (45min). Plus to add, Minus to reduce_</sub> | <sub></sub> |
 | 6692 | <a id="UnitHungerSet">UnitHungerSet</a><sub><br/>Set unit hunger level.<br/>If unit changes owner, this setting will be carried over</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aHungerSec**: Integer; // _Hunger level in seconds of unit life. Should be within 0 and 2700 (45min)_</sub> | <sub></sub> |
 | - | <a id="UnitKill">UnitKill</a><sub><br/>Kills a unit<br/>Actual death could still take up to a couple of ticks, until all internal interactions are resolved<br/>Units in training can not die until they are trained.</sub> | <sub>**aUnitID**: Integer; <br/> **aSilent**: Boolean; // _Makes unit die without exiting house, death animation and sound_</sub> | <sub></sub> |
+| 15303 | <a id="UnitMoraleOverride">UnitMoraleOverride</a><sub><br/>Override current unit morale</sub> | <sub>**aUnitID**: Integer; <br/> **aMorale**: Integer; // _New unit morale as a percentage between 0 and 100. Set to -1 to disable the override_</sub> | <sub> // UID of new unit</sub> |
 | 15063 | <a id="UnitNameSet">UnitNameSet</a><sub><br/>Set unit name to be diplayed in HUD</sub> | <sub>**aUnitID**: Integer; // _ID of the unit_ <br/> **aName**: string; // _Name of the unit. Pass empty string to reset to default_</sub> | <sub></sub> |
 | - | <a id="UnitOrderWalk">UnitOrderWalk</a><sub><br/>Order a unit to walk to location. Can not order to animals. Only idle units can be ordered to walk.</sub> | <sub>**aUnitID**: Integer; <br/> **X, Y**: Word;</sub> | <sub>Boolean // success or fail</sub> |
 | 5128 | <a id="UnitOwnerChange">UnitOwnerChange</a><sub><br/>Change owner of the unit. Technically it kills old unit and creates a new one with the same basic properties<br/>(type, position, direction, hp, condition, wares). All the advanced props and states do not get carried over.<br/>Warriors need to change owner via GroupOwnerChange (even single ones)</sub> | <sub>**aUnitID**: Integer; <br/> **aPlayer**: Integer;</sub> | <sub>Integer // UID of new unit</sub> |
-| 14501 | <a id="UnitSight">UnitSight</a><sub><br/>Change unit sight radius. Measured in whole tiles from the units position<br/>If unit changes owner, this setting will be carried over<br/>Valid values are 1 .. 32. Pass -1 to reset to default</sub> | <sub>**aUnitID**: Integer; <br/> **aSight**: Integer;</sub> | <sub></sub> |
+| 15347 | <a id="UnitSightSet">UnitSightSet</a><sub><br/>Change unit sight radius. Measured in whole tiles from the units position<br/>If unit changes owner, this setting will be carried over<br/>Valid values are 1 .. 32. Pass -1 to reset to default</sub> | <sub>**aUnitID**: Integer; <br/> **aSight**: Integer;</sub> | <sub></sub> |
+| 15338 | <a id="UnitSpeedSet">UnitSpeedSet</a><sub><br/>Change unit speed. Measured in number of steps it takes to cross 1 tile<br/>Higher value means slower movement speed<br/>If unit changes owner, this setting will be carried over<br/>Valid values are 4 .. 32. Pass -1 to reset to default</sub> | <sub>**aUnitID**: Integer; <br/> **aSpeed**: Integer;</sub> | <sub></sub> |
 | Alpha 11.2 | <a id="UnitUnlock">UnitUnlock</a><sub><br/>Allow the unit to be trained (if was blocked in a static script)</sub> | <sub>**aPlayer**: Integer; <br/> **aUnitType**: TKMUnitType;</sub> | <sub></sub> |
 | r10636 | <a id="UnitWagonOrderEnterHouse">UnitWagonOrderEnterHouse</a><sub><br/>Order wagon to enter a building</sub> | <sub>**aWagonID**: Integer; <br/> **aHouseID**: Integer;</sub> | <sub></sub> |
 | r10636 | <a id="UnitWagonOrderHalt">UnitWagonOrderHalt</a><sub><br/>Order wagon to stop movement</sub> | <sub>**aWagonID**: Integer;</sub> | <sub></sub> |
