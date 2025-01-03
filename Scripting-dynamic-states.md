@@ -101,6 +101,8 @@ Version column description:
 * <a href="#UnitAt">UnitAt</a>
 * <a href="#UnitCarryCount">UnitCarryCount</a>
 * <a href="#UnitCarryType">UnitCarryType</a>
+* <a href="#UnitDamageMax">UnitDamageMax</a>
+* <a href="#UnitDamageMin">UnitDamageMin</a>
 * <a href="#UnitDead">UnitDead</a>
 * <a href="#UnitDirection">UnitDirection</a>
 * <a href="#UnitGroup">UnitGroup</a>
@@ -206,6 +208,8 @@ Version column description:
 | - | <a id="UnitAt">UnitAt</a><sub><br/>Return UID of the unit on requested coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitCarryCount">UnitCarryCount</a><sub><br/>See how many wares that unit (porter or wagon) is carrying</sub> | <sub>**aUnitID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitCarryType">UnitCarryType</a><sub><br/>See ware type that unit (porter or wagon) is carrying</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>TKMWareType</sub> |
+| 15556 | <a id="UnitDamageMax">UnitDamageMax</a><sub><br/>Returns maximum damage of a unit. 0 if unit can not deal damage. -1 if there's no such unit</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
+| 15556 | <a id="UnitDamageMin">UnitDamageMin</a><sub><br/>Returns minimum damage of a unit. 0 if unit can not deal damage. -1 if there's no such unit</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitDead">UnitDead</a><sub><br/>Check if unit is dead</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="UnitDirection">UnitDirection</a><sub><br/>See unit facing direction (0 .. 7)<br/>-1 if direction is uninitialized</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | 4829 | <a id="UnitGroup">UnitGroup</a><sub><br/>Return UID of a group to which requested Unit belongs</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
