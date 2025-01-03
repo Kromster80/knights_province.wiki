@@ -9,7 +9,7 @@ Welcome to the Knights Province wiki!
   * [Types](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-types)<br>
   * [Utils](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-utils)<br>
 * [Scripting Static - Commands](https://github.com/Kromster80/knights_province/wiki/Scripting-static-commands)<br>
-* [Text Color](https://github.com/Kromster80/knights_province/wiki/Text-color)<br>
+* [Text Style](https://github.com/Kromster80/knights_province/wiki/Text-style)<br>
 * [Wares](https://github.com/Kromster80/knights_province/wiki/Wares)<br>
 
 One-time upgrade instructions:
