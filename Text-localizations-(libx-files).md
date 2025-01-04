@@ -1,9 +1,12 @@
 Knights Province features new text localization format (libx files).
 
 New features include:
-`#` - optional comments
-`abc123:` - alphanumeric keys
-`[domain.system.etc]` - optional hierarchical keys
+
+ - `#` - optional comments
+ - `abc123:` - alphanumeric keys
+ - `[domain.system.etc]` - optional hierarchical keys
+
+Allowed characters for keys are `'0'..'9'`, `'a'..'z'`, `'A'..'Z'` and `'_'`
 
 Example:
 ```
