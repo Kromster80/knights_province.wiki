@@ -21,3 +21,7 @@ Note that text coloring works multiplicatively, so if you take font which is nor
 
 **`[u]`** - will start the underlined text  
 **`[/u]`** - will end the underlined text
+
+#### End all
+
+**`[]`** - will end all styles and revert text to default style

@@ -6,12 +6,18 @@ New features include:
  - `abc123:` - alphanumeric keys
  - `[domain.system.etc]` - optional hierarchical categories
 
-Allowed characters for keys are `'0'..'9'`, `'a'..'z'`, `'A'..'Z'` and `'_'`
+Allowed characters for keys are `0..9`, `a..z`, `A..Z`, `_` and `.`. Keys are case-insensitive.
 
 Simple style with plain keys:
 ```
 armory_desc:In here a carpenter will make wooden shields for your warriors
 armory_name:Armory workshop
+```
+
+Simple style with nested keys:
+```
+armory.desc:In here a carpenter will make wooden shields for your warriors
+armory.name:Armory workshop
 ```
 
 Simple style with backwards-compatible numeric keys:
