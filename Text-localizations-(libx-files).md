@@ -22,7 +22,6 @@ Example with tree-like categories and keys:
 ```
 Alt style with plain keys:
 ```
-[category.subcategory]
-  desc:In here a carpenter will make wooden shields for your warriors
-  name:Armory workshop
+something_desc:In here a carpenter will make wooden shields for your warriors
+something_name:Armory workshop
 ```
