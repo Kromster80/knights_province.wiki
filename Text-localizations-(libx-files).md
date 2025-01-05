@@ -8,7 +8,19 @@ New features include:
 
 Allowed characters for keys are `'0'..'9'`, `'a'..'z'`, `'A'..'Z'` and `'_'`
 
-Example with tree-like categories and keys:
+Simple style with plain keys:
+```
+armory_desc:In here a carpenter will make wooden shields for your warriors
+armory_name:Armory workshop
+```
+
+Simple style with backwards-compatible numeric keys:
+```
+1:In here a carpenter will make wooden shields for your warriors
+2:Armory workshop
+```
+
+Example with comment and tree-like categories:
 ```
 #Knights Province localization file
 #Padding is purely visual thing. Format does not care about it
@@ -19,9 +31,4 @@ Example with tree-like categories and keys:
     [category.subcategory]
         desc:In here a carpenter will make wooden shields for your warriors
         name:Armory workshop
-```
-Alt style with plain keys:
-```
-something_desc:In here a carpenter will make wooden shields for your warriors
-something_name:Armory workshop
 ```
