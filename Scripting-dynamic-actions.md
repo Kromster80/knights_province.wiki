@@ -72,6 +72,7 @@ Version column description:
 * <a href="#HouseAddRepair">HouseAddRepair</a>
 * <a href="#HouseAddWaresTo">&#x274C; HouseAddWaresTo</a>
 * <a href="#HouseAllow">&#x274C; HouseAllow</a>
+* <a href="#HouseDenMaxBeasts">HouseDenMaxBeasts</a>
 * <a href="#HouseDestroy">HouseDestroy</a>
 * <a href="#HouseOwnerChange">HouseOwnerChange</a>
 * <a href="#HouseRepairEnable">HouseRepairEnable</a>
@@ -234,6 +235,7 @@ Version column description:
 | - | <a id="HouseAddRepair">HouseAddRepair</a><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aRepair**: Word; // _number of hitpoints to give to the house_</sub> | <sub></sub> |
 | -7981 | <a id="HouseAddWaresTo">HouseAddWaresTo</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseWareAdd">HouseWareAdd</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aCount**: Word;</sub> | <sub></sub> |
 | -10696 | <a id="HouseAllow">HouseAllow</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#PlayerHouseBlock">PlayerHouseBlock</a> instead*</sub><sub><br/>Allow or block the house from being built</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType; <br/> **aAllowed**: Boolean;</sub> | <sub></sub> |
+| 15606 | <a id="HouseDenMaxBeasts">HouseDenMaxBeasts</a><sub><br/>When reducing the value, old beasts do not get killed off.</sub> | <sub>**aHouseID**: Integer; <br/> **aMaxBeasts**: Integer; // _how many beasts the house should keep spawned. Valid values are 0..9. Set -1 to reset to default (3)_</sub> | <sub></sub> |
 | - | <a id="HouseDestroy">HouseDestroy</a><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aSilent**: Boolean; // _Wherever to play the sound and leave rubble on terrain or not_</sub> | <sub></sub> |
 | 5194 | <a id="HouseOwnerChange">HouseOwnerChange</a><sub><br/>Change owner of the House. Technically it destroys old House and creates a new one with the same basic props<br/>(type, position, direction, hp, ..). All the advanced props and states do not get copied over.<br/>Wares do not get copied over yet.</sub> | <sub>**aHouseID**: Integer; <br/> **aPlayer**: Integer;</sub> | <sub>Integer // UID of new House</sub> |
 | - | <a id="HouseRepairEnable">HouseRepairEnable</a><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aRepairEnabled**: Boolean;</sub> | <sub></sub> |
