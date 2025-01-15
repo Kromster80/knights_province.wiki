@@ -21,6 +21,7 @@ Version column description:
 * <a href="#GamePeaceTime">GamePeaceTime</a>
 * <a href="#GroupAt">GroupAt</a>
 * <a href="#GroupBannerDisplay">GroupBannerDisplay</a>
+* <a href="#GroupCanTakeOrders">GroupCanTakeOrders</a>
 * <a href="#GroupColumnCount">GroupColumnCount</a>
 * <a href="#GroupDead">GroupDead</a>
 * <a href="#GroupIsIdle">GroupIsIdle</a>
@@ -128,9 +129,10 @@ Version column description:
 | - | <a id="GamePeaceTime">GamePeaceTime</a><sub><br/>Get the peacetime duration (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | <a id="GroupAt">GroupAt</a><sub><br/>Return UID of a group at requested coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
 | 14898 | <a id="GroupBannerDisplay">GroupBannerDisplay</a><sub><br/>Returns state of the groups banner display. False if the group is already dead</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
-| - | <a id="GroupColumnCount">GroupColumnCount</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
+| 15640 | <a id="GroupCanTakeOrders">GroupCanTakeOrders</a><sub><br/>See if the group can take orders (i.e. not in a fight)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
+| - | <a id="GroupColumnCount">GroupColumnCount</a><sub><br/>Returns 0 if group does not exist</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="GroupDead">GroupDead</a><sub><br/>See if the group is dead (all members are dead)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
-| 5632 | <a id="GroupIsIdle">GroupIsIdle</a><sub><br/>See if the group is idle (ready to take orders)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
+| 5632 | <a id="GroupIsIdle">GroupIsIdle</a><sub><br/>See if the group has no active orders</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="GroupMember">GroupMember</a><sub><br/>Get N-th group member</sub> | <sub>**aGroupID**: Integer; <br/> **aMemberIndex**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="GroupMemberCount">GroupMemberCount</a><sub><br/>Returns how many member there are in this group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="GroupOwner">GroupOwner</a><sub><br/>Returns to which Hand this group belongs</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
