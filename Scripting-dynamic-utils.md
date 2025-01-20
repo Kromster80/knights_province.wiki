@@ -38,6 +38,7 @@ Version column description:
 * <a href="#DistanceS">DistanceS</a>
 * <a href="#EnsureRangeI">EnsureRangeI</a>
 * <a href="#EnsureRangeS">EnsureRangeS</a>
+* <a href="#FMod">FMod</a>
 * <a href="#Format">Format</a>
 * <a href="#HexToInt">HexToInt</a>
 * <a href="#IfThen">IfThen</a>
@@ -99,6 +100,7 @@ Version column description:
 | 14363 | <a id="DistanceS">DistanceS</a><sub><br/>Returns the length of the vector. Sqrt(x * x + y * y)</sub> | <sub>**aX, aY**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="EnsureRangeI">EnsureRangeI</a><sub><br/>Returns the closest to aValue integer that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Integer; <br/> **aMin, aMax**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="EnsureRangeS">EnsureRangeS</a><sub><br/>Returns the closest to aValue single number that is in interval [aMin..aMax]</sub> | <sub>**aValue**: Single; <br/> **aMin, aMax**: Single;</sub> | <sub>Single</sub> |
+| 15658 | <a id="FMod">FMod</a><sub><br/>Returns floating point remainder of aNumerator / aDenominator (like mod in integers) with the same sign as aNumerator.</sub> | <sub>**aNumerator**: Single; <br/> **aDenominator**: Single;</sub> | <sub>Single</sub> |
 | 5422 | <a id="Format">Format</a><sub><br/>Wrapper for pascal Format function<br/>Formats aFormat string with specified aArgs array of arguments</sub> | <sub>**aFormat**: string; <br/> **aArgs**: array of const;</sub> | <sub>string</sub> |
 | 5422 | <a id="HexToInt">HexToInt</a><sub><br/>Converts hex string into a number</sub> | <sub>**aHexString**: string; // _should be in form "1234AB", without $ or 0x prefix_</sub> | <sub>Integer</sub> |
 | 5422 | <a id="IfThen">IfThen</a><sub><br/>Checks condition aBool and returns aTrue/aFalse string depending on check result</sub> | <sub>**aBool**: Boolean; <br/> **aTrue**: string; <br/> **aFalse**: string;</sub> | <sub>string</sub> |

@@ -64,6 +64,7 @@ Version column description:
 * <a href="#GroupOrderHalt">GroupOrderHalt</a>
 * <a href="#GroupOrderLink">GroupOrderLink</a>
 * <a href="#GroupOrderSplit">GroupOrderSplit</a>
+* <a href="#GroupOrderSplitCount">GroupOrderSplitCount</a>
 * <a href="#GroupOrderStorm">GroupOrderStorm</a>
 * <a href="#GroupOrderWalk">GroupOrderWalk</a>
 * <a href="#GroupOwnerChange">GroupOwnerChange</a>
@@ -227,7 +228,8 @@ Version column description:
 | - | <a id="GroupOrderFood">GroupOrderFood</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderHalt">GroupOrderHalt</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderLink">GroupOrderLink</a><sub><br/>Order the group to link to another group (if possible)</sub> | <sub>**aGroupID**: Integer; <br/> **aDestGroupID**: Integer;</sub> | <sub></sub> |
-| - | <a id="GroupOrderSplit">GroupOrderSplit</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer // UID of the separated group</sub> |
+| - | <a id="GroupOrderSplit">GroupOrderSplit</a><sub><br/>Split group in half (or split different unit types apart)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer // UID of the separated group</sub> |
+| 15650 | <a id="GroupOrderSplitCount">GroupOrderSplitCount</a><sub><br/>Split N warriors from the group</sub> | <sub>**aGroupID**: Integer; <br/> **aCount**: Integer;</sub> | <sub>Integer // UID of the separated group</sub> |
 | - | <a id="GroupOrderStorm">GroupOrderStorm</a><sub></sub> | <sub>**aGroupID**: Integer;</sub> | <sub></sub> |
 | - | <a id="GroupOrderWalk">GroupOrderWalk</a><sub></sub> | <sub>**aGroupID**: Integer; <br/> **aX, aY**: Word; <br/> **aDirection**: Word;</sub> | <sub></sub> |
 | 6982 | <a id="GroupOwnerChange">GroupOwnerChange</a><sub><br/>Change owner of the group. Technically it kills old units and creates new ones with the same basic properties<br/>(type, position, direction, hp, condition). All the advanced props and states do not get copied over.<br/>If old group was moving/fighting, it is not guaranteed that new group units will be placed on the same positions</sub> | <sub>**aGroupID**: Integer; <br/> **aPlayer**: Integer;</sub> | <sub>Integer // UID of new group</sub> |
