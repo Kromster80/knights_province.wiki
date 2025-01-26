@@ -17,6 +17,8 @@ Version column description:
 ***
 
 * <a href="#AlertAdd">AlertAdd</a>
+* <a href="#AlertColor">AlertColor</a>
+* <a href="#AlertDuration">AlertDuration</a>
 * <a href="#AlertRemove">AlertRemove</a>
 * <a href="#AlertUpdate">AlertUpdate</a>
 * <a href="#CampaignChapterSetup">CampaignChapterSetup</a>
@@ -185,6 +187,8 @@ Version column description:
 | Ver<br/>sion | Action description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
 | 15690 | <a id="AlertAdd">AlertAdd</a><sub><br/>Creates alert on the minimap<br/>aX, aY: floating-point coordinates of the centerpoint of the alert</sub> | <sub>**aPlayer**: Integer; // _Player who will see the alert_ <br/> **aX, aY**: Single; <br/> **aImage**: string; // _alert icon filename from the mission folder (needs to be .png)_ <br/> **aScale**: Single; // _alert icon scale (needs to be within 0.0 and 10.0)_ <br/> **aPulse**: Boolean; // _pulse alert brightness_</sub> | <sub>Integer // alert id to be used to update or delete the alert</sub> |
+| 15692 | <a id="AlertColor">AlertColor</a><sub><br/>Sets alert color and opacity</sub> | <sub>**aAlertId**: Integer; <br/> **aColor**: Integer; // _RGB color of the alert icon. Color gets multiplied with the image_ <br/> **aOpacity**: Single; // _opasity of the icon (0.0. .. 1.0). Opacity gets multiplied with the image alpha_</sub> | <sub></sub> |
+| 15692 | <a id="AlertDuration">AlertDuration</a><sub><br/>Sets alert duration in game ticks. Alert will be automatically removed afterwards</sub> | <sub>**aAlertId**: Integer; <br/> **aDuration**: Integer; // _duration in game ticks. Set to 0 or negative for indefinite duration_</sub> | <sub></sub> |
 | 15690 | <a id="AlertRemove">AlertRemove</a><sub><br/>Deletes alert from the minimap</sub> | <sub>**aAlertId**: Integer;</sub> | <sub></sub> |
 | 15690 | <a id="AlertUpdate">AlertUpdate</a><sub><br/>Updates alert on the minimap<br/>aX, aY: floating-point coordinates of the centerpoint of the alert</sub> | <sub>**aAlertId**: Integer; <br/> **aX, aY**: Single; <br/> **aImage**: string; // _alert icon filename from the mission folder (needs to be .png)_ <br/> **aScale**: Single; // _alert icon scale (needs to be within 0.0 and 10.0)_ <br/> **aPulse**: Boolean; // _pulse alert brightness_</sub> | <sub></sub> |
 | 8250 | <a id="CampaignChapterSetup">CampaignChapterSetup</a><sub><br/>Sets up campaign chapter info in campaign menu. Campaign-only action!</sub> | <sub>**aChapter**: Integer; // _chapter index to set up_ <br/> **aTitle**: string; // _text to display for the chapter title_ <br/> **aShortTitle**: string; // _text to display for the chapter short title_ <br/> **aBackgroundImg**: string; // _sprite to be used for the chapter background map (*.png)_</sub> | <sub></sub> |
