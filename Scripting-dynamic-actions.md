@@ -16,6 +16,9 @@ Version column description:
 
 ***
 
+* <a href="#AlertAdd">AlertAdd</a>
+* <a href="#AlertRemove">AlertRemove</a>
+* <a href="#AlertUpdate">AlertUpdate</a>
 * <a href="#CampaignChapterSetup">CampaignChapterSetup</a>
 * <a href="#CampaignMissionResult">CampaignMissionResult</a>
 * <a href="#CampaignMissionSetup">CampaignMissionSetup</a>
@@ -181,6 +184,9 @@ Version column description:
 
 | Ver<br/>sion | Action description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
+| 15690 | <a id="AlertAdd">AlertAdd</a><sub><br/>Creates alert on the minimap<br/>aX, aY: floating-point coordinates of the centerpoint of the alert</sub> | <sub>**aPlayer**: Integer; // _Player who will see the alert_ <br/> **aX, aY**: Single; <br/> **aImage**: string; // _alert icon filename from the mission folder (needs to be .png)_ <br/> **aScale**: Single; // _alert icon scale (needs to be within 0.0 and 10.0)_ <br/> **aPulse**: Boolean; // _pulse alert brightness_</sub> | <sub>Integer // alert id to be used to update or delete the alert</sub> |
+| 15690 | <a id="AlertRemove">AlertRemove</a><sub><br/>Deletes alert from the minimap</sub> | <sub>**aAlertId**: Integer;</sub> | <sub></sub> |
+| 15690 | <a id="AlertUpdate">AlertUpdate</a><sub><br/>Updates alert on the minimap<br/>aX, aY: floating-point coordinates of the centerpoint of the alert</sub> | <sub>**aAlertId**: Integer; <br/> **aX, aY**: Single; <br/> **aImage**: string; // _alert icon filename from the mission folder (needs to be .png)_ <br/> **aScale**: Single; // _alert icon scale (needs to be within 0.0 and 10.0)_ <br/> **aPulse**: Boolean; // _pulse alert brightness_</sub> | <sub></sub> |
 | 8250 | <a id="CampaignChapterSetup">CampaignChapterSetup</a><sub><br/>Sets up campaign chapter info in campaign menu. Campaign-only action!</sub> | <sub>**aChapter**: Integer; // _chapter index to set up_ <br/> **aTitle**: string; // _text to display for the chapter title_ <br/> **aShortTitle**: string; // _text to display for the chapter short title_ <br/> **aBackgroundImg**: string; // _sprite to be used for the chapter background map (*.png)_</sub> | <sub></sub> |
 | 8794 | <a id="CampaignMissionResult">CampaignMissionResult</a><sub><br/>Sets up mission result in campaign menu. Campaign-only action!</sub> | <sub>**aMission**: Integer; // _mission index to set up_ <br/> **aResult**: string; // _text to display for the mission result_</sub> | <sub></sub> |
 | 8250 | <a id="CampaignMissionSetup">CampaignMissionSetup</a><sub><br/>Sets up all of the campaign mission info in campaign menu. Campaign-only action!</sub> | <sub>**aMission**: Integer; // _mission index to set up_ <br/> **aUnlocked**: Boolean; // _Should it be available for selection and play_ <br/> **aWon**: Boolean; // _should it be marked as won_ <br/> **aFlagImgLocked**: string; // _sprite to be used for the locked state flag (*.png)_ <br/> **aFlagImgNormal**: string; // _sprite to be used for the normal state flag (*.png)_ <br/> **aFlagImgWon**: string; // _sprite to be used for the won state flag (*.png)_ <br/> **aFlagPosX**: Integer; // _flag X position on the campaign map_ <br/> **aFlagPosY**: Integer; // _flag Y position on the campaign map_ <br/> **aTitle**: string; // _text to display for the mission title_ <br/> **aBriefing**: string; // _text to display for the mission briefing_</sub> | <sub></sub> |
