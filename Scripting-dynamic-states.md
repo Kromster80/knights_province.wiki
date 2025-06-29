@@ -14,6 +14,7 @@ Version column description:
 
 ***
 
+* <a href="#AlertExists">AlertExists</a>
 * <a href="#CampaignMissionCount">CampaignMissionCount</a>
 * <a href="#CampaignMissionWon">CampaignMissionWon</a>
 * <a href="#EntityType">EntityType</a>
@@ -126,6 +127,7 @@ Version column description:
 
 | Ver<br/>sion | State description | Parameters<br/>and types | Returns |
 | ------- | ------------------------------------ | -------------- | ------- |
+| 16615 | <a id="AlertExists">AlertExists</a><sub><br/>Checks if the alert exists</sub> | <sub>**aAlertId**: Integer;</sub> | <sub>Boolean</sub> |
 | 8721 | <a id="CampaignMissionCount">CampaignMissionCount</a><sub><br/>Get total number of missions in the current campaign. Campaign-only action!</sub> | <sub></sub> | <sub>Integer</sub> |
 | 8723 | <a id="CampaignMissionWon">CampaignMissionWon</a><sub><br/>See if the mission was won. Campaign-only action!</sub> | <sub>**aMission**: Integer; // _mission index to check_</sub> | <sub>Boolean</sub> |
 | 7969 | <a id="EntityType">EntityType</a><sub><br/>Get the entity type by its UID (0 - unknown or none, 1 - Unit, 2 - House, 3 - UnitGroup, 4 - Stockpile)</sub> | <sub>**aEntityID**: Integer;</sub> | <sub>Integer</sub> |
