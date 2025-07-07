@@ -25,6 +25,7 @@ Version column description:
 * <a href="#GroupCanTakeOrders">GroupCanTakeOrders</a>
 * <a href="#GroupColumnCount">GroupColumnCount</a>
 * <a href="#GroupDead">GroupDead</a>
+* <a href="#GroupExists">GroupExists</a>
 * <a href="#GroupIsIdle">GroupIsIdle</a>
 * <a href="#GroupMember">GroupMember</a>
 * <a href="#GroupMemberCount">GroupMemberCount</a>
@@ -35,6 +36,7 @@ Version column description:
 * <a href="#HouseDamage">HouseDamage</a>
 * <a href="#HouseDeliveryBlocked">&#x274C; HouseDeliveryBlocked</a>
 * <a href="#HouseDestroyed">HouseDestroyed</a>
+* <a href="#HouseExists">HouseExists</a>
 * <a href="#HouseHasOccupant">&#x274C; HouseHasOccupant</a>
 * <a href="#HouseHasWorker">HouseHasWorker</a>
 * <a href="#HouseIsComplete">HouseIsComplete</a>
@@ -109,6 +111,7 @@ Version column description:
 * <a href="#UnitDamageMin">UnitDamageMin</a>
 * <a href="#UnitDead">UnitDead</a>
 * <a href="#UnitDirection">UnitDirection</a>
+* <a href="#UnitExists">UnitExists</a>
 * <a href="#UnitGroup">UnitGroup</a>
 * <a href="#UnitHitpoints">UnitHitpoints</a>
 * <a href="#UnitHitpointsMax">UnitHitpointsMax</a>
@@ -138,6 +141,7 @@ Version column description:
 | 15640 | <a id="GroupCanTakeOrders">GroupCanTakeOrders</a><sub><br/>See if the group can take orders (i.e. not in a fight)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="GroupColumnCount">GroupColumnCount</a><sub><br/>Returns 0 if group does not exist</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="GroupDead">GroupDead</a><sub><br/>See if the group is dead (all members are dead)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
+| 16670 | <a id="GroupExists">GroupExists</a><sub><br/>Checks if group exists</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | 5632 | <a id="GroupIsIdle">GroupIsIdle</a><sub><br/>See if the group has no active orders</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="GroupMember">GroupMember</a><sub><br/>Get N-th group member</sub> | <sub>**aGroupID**: Integer; <br/> **aMemberIndex**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="GroupMemberCount">GroupMemberCount</a><sub><br/>Returns how many member there are in this group</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Integer</sub> |
@@ -148,6 +152,7 @@ Version column description:
 | - | <a id="HouseDamage">HouseDamage</a><sub><br/>Check house damage<br/>-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
 | -7015 | <a id="HouseDeliveryBlocked">HouseDeliveryBlocked</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseWareBlock">HouseWareBlock</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseDestroyed">HouseDestroyed</a><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
+| 16670 | <a id="HouseExists">HouseExists</a><sub><br/>Checks if house exists</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | -6102 | <a id="HouseHasOccupant">HouseHasOccupant</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseHasWorker">HouseHasWorker</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub></sub> |
 | 6102 | <a id="HouseHasWorker">HouseHasWorker</a><sub><br/>Check if the house has a worker assigned to it</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseIsComplete">HouseIsComplete</a><sub><br/>Check if house is complete</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
@@ -200,9 +205,9 @@ Version column description:
 | 14892 | <a id="PlayerObjectiveStatus">PlayerObjectiveStatus</a><sub><br/>Get the objective status<br/>Returns osHidden in case of fail</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveStatus</sub> |
 | 14892 | <a id="PlayerObjectiveType">PlayerObjectiveType</a><sub><br/>Get the objective type<br/>Returns otMain in case of fail</sub> | <sub>**aPlayer**: Integer; <br/> **aObjectiveId**: Integer;</sub> | <sub>TKMObjectiveType</sub> |
 | - | <a id="PlayerVictorious">PlayerVictorious</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Boolean</sub> |
-| - | <a id="PlayerWareDistribution">PlayerWareDistribution</a><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Byte</sub> |
-| - | <a id="StatArmyCount">StatArmyCount</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
-| - | <a id="StatCitizenCount">StatCitizenCount</a><sub></sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
+| - | <a id="PlayerWareDistribution">PlayerWareDistribution</a><sub><br/>Gets player ware distribution value for house type</sub> | <sub>**aPlayer**: Integer; <br/> **aWareType**: TKMWareType; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Byte</sub> |
+| - | <a id="StatArmyCount">StatArmyCount</a><sub><br/>See how many warriors player has</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
+| - | <a id="StatCitizenCount">StatCitizenCount</a><sub><br/>See how many citizens player has</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="StatHouseTypeCount">StatHouseTypeCount</a><sub><br/>Return number of completed houses of specified type that player has at this moment</sub> | <sub>**aPlayer**: Integer; <br/> **aHouseType**: TKMHouseType;</sub> | <sub>Integer</sub> |
 | - | <a id="StatPlayerCount">StatPlayerCount</a><sub><br/>See how many enabled players there are in the mission (chosen to be played by anyone on mission start)</sub> | <sub></sub> | <sub>Integer</sub> |
 | - | <a id="StatUnitCount">StatUnitCount</a><sub><br/>See how many units player has alive</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
@@ -222,6 +227,7 @@ Version column description:
 | 15556 | <a id="UnitDamageMin">UnitDamageMin</a><sub><br/>Returns minimum damage of a unit. 0 if unit can not deal damage. -1 if there's no such unit</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="UnitDead">UnitDead</a><sub><br/>Check if unit is dead</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="UnitDirection">UnitDirection</a><sub><br/>See unit facing direction (0 .. 7)<br/>-1 if direction is uninitialized</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
+| 16670 | <a id="UnitExists">UnitExists</a><sub><br/>Checks if unit exists</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Boolean</sub> |
 | 4829 | <a id="UnitGroup">UnitGroup</a><sub><br/>Return UID of a group to which requested Unit belongs</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | 14497 | <a id="UnitHitpoints">UnitHitpoints</a><sub><br/>See current unit hitpoints</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
 | 14497 | <a id="UnitHitpointsMax">UnitHitpointsMax</a><sub><br/>See maximum unit hitpoints</sub> | <sub>**aUnitID**: Integer;</sub> | <sub>Integer</sub> |
