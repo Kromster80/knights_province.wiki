@@ -19,7 +19,7 @@ Version column description:
 * <a href="#CampaignMissionWon">CampaignMissionWon</a>
 * <a href="#EntityType">EntityType</a>
 * <a href="#FogRevealed">&#x274C; FogRevealed</a>
-* <a href="#GamePeaceTime">GamePeaceTime</a>
+* <a href="#GamePeacetime">GamePeacetime</a>
 * <a href="#GroupAt">GroupAt</a>
 * <a href="#GroupBannerDisplay">GroupBannerDisplay</a>
 * <a href="#GroupCanTakeOrders">GroupCanTakeOrders</a>
@@ -135,7 +135,7 @@ Version column description:
 | 8723 | <a id="CampaignMissionWon">CampaignMissionWon</a><sub><br/>See if the mission was won. Campaign-only action!</sub> | <sub>**aMission**: Integer; // _mission index to check_</sub> | <sub>Boolean</sub> |
 | 7969 | <a id="EntityType">EntityType</a><sub><br/>Get the entity type by its UID (0 - unknown or none, 1 - Unit, 2 - House, 3 - UnitGroup, 4 - Stockpile)</sub> | <sub>**aEntityID**: Integer;</sub> | <sub>Integer</sub> |
 | -8743 | <a id="FogRevealed">FogRevealed</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#PlayerFogRevealed">PlayerFogRevealed</a> instead*</sub><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
-| - | <a id="GamePeaceTime">GamePeaceTime</a><sub><br/>Get the peacetime duration (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
+| - | <a id="GamePeacetime">GamePeacetime</a><sub><br/>Get the Peacetime duration (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | <a id="GroupAt">GroupAt</a><sub><br/>Return UID of a group at requested coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
 | 14898 | <a id="GroupBannerDisplay">GroupBannerDisplay</a><sub><br/>Returns state of the groups banner display. False if the group is already dead</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
 | 15640 | <a id="GroupCanTakeOrders">GroupCanTakeOrders</a><sub><br/>See if the group can take orders (i.e. not in a fight)</sub> | <sub>**aGroupID**: Integer;</sub> | <sub>Boolean</sub> |
