@@ -18,6 +18,9 @@ Version column description:
 * <a href="#CampaignMissionCount">CampaignMissionCount</a>
 * <a href="#CampaignMissionWon">CampaignMissionWon</a>
 * <a href="#EntityType">EntityType</a>
+* <a href="#FieldAgeAt">FieldAgeAt</a>
+* <a href="#FieldAt">FieldAt</a>
+* <a href="#FieldOwnerAt">FieldOwnerAt</a>
 * <a href="#FogRevealed">&#x274C; FogRevealed</a>
 * <a href="#GamePeacetime">GamePeacetime</a>
 * <a href="#GroupAt">GroupAt</a>
@@ -60,8 +63,8 @@ Version column description:
 * <a href="#HouseWeaponsOrdered">HouseWeaponsOrdered</a>
 * <a href="#HouseWoodcutterChopOnly">&#x274C; HouseWoodcutterChopOnly</a>
 * <a href="#HouseWoodcutterMode">HouseWoodcutterMode</a>
-* <a href="#IsFieldAt">IsFieldAt</a>
-* <a href="#IsOrchardAt">IsOrchardAt</a>
+* <a href="#IsFieldAt">&#x274C; IsFieldAt</a>
+* <a href="#IsOrchardAt">&#x274C; IsOrchardAt</a>
 * <a href="#IsRoadAt">IsRoadAt</a>
 * <a href="#PlayerAIDispositionCount">PlayerAIDispositionCount</a>
 * <a href="#PlayerAIDispositionGet">PlayerAIDispositionGet</a>
@@ -134,6 +137,9 @@ Version column description:
 | 8721 | <a id="CampaignMissionCount">CampaignMissionCount</a><sub><br/>Get total number of missions in the current campaign. Campaign-only action!</sub> | <sub></sub> | <sub>Integer</sub> |
 | 8723 | <a id="CampaignMissionWon">CampaignMissionWon</a><sub><br/>See if the mission was won. Campaign-only action!</sub> | <sub>**aMission**: Integer; // _mission index to check_</sub> | <sub>Boolean</sub> |
 | 7969 | <a id="EntityType">EntityType</a><sub><br/>Get the entity type by its UID (0 - unknown or none, 1 - Unit, 2 - House, 3 - UnitGroup, 4 - Stockpile)</sub> | <sub>**aEntityID**: Integer;</sub> | <sub>Integer</sub> |
+| 17347 | <a id="FieldAgeAt">FieldAgeAt</a><sub><br/>Returns age of the field at coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>TKMFieldAge</sub> |
+| 17347 | <a id="FieldAt">FieldAt</a><sub><br/>Returns type of the field at coordinates<br/>Result can be Grain, Orchard or None</sub> | <sub>**aX, aY**: Word;</sub> | <sub>TKMFieldType</sub> |
+| 17347 | <a id="FieldOwnerAt">FieldOwnerAt</a><sub><br/>Returns owner of the field at coordinates<br/>Result will be -1 if there is no field</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
 | -8743 | <a id="FogRevealed">FogRevealed</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#PlayerFogRevealed">PlayerFogRevealed</a> instead*</sub><sub></sub> | <sub>**aPlayer**: Integer; <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="GamePeacetime">GamePeacetime</a><sub><br/>Get the Peacetime duration (in game ticks)</sub> | <sub></sub> | <sub>Cardinal</sub> |
 | - | <a id="GroupAt">GroupAt</a><sub><br/>Return UID of a group at requested coordinates</sub> | <sub>**aX, aY**: Word;</sub> | <sub>Integer</sub> |
@@ -176,8 +182,8 @@ Version column description:
 | - | <a id="HouseWeaponsOrdered">HouseWeaponsOrdered</a><sub><br/>Get the amount of weapons ordered in the house</sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Integer</sub> |
 | -15056 | <a id="HouseWoodcutterChopOnly">HouseWoodcutterChopOnly</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseWoodcutterMode">HouseWoodcutterMode</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 15057 | <a id="HouseWoodcutterMode">HouseWoodcutterMode</a><sub><br/>Modes are: -1 for error, 0 - cut and plant, 1 - chop only, 2 - plant only</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
-| - | <a id="IsFieldAt">IsFieldAt</a><sub><br/>Check if there is a field owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom field must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
-| - | <a id="IsOrchardAt">IsOrchardAt</a><sub><br/>Check if there is a orchard owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom orchard must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
+| - | <a id="IsFieldAt">IsFieldAt</a><br/>&#x274C;`Deprecated`<br/><sub>*Method could be removed in the future game versions, use <a href="#FieldAt">FieldAt</a> instead*</sub><sub><br/>Check if there is a field owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom field must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
+| - | <a id="IsOrchardAt">IsOrchardAt</a><br/>&#x274C;`Deprecated`<br/><sub>*Method could be removed in the future game versions, use <a href="#FieldAt">FieldAt</a> instead*</sub><sub><br/>Check if there is an orchard owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom orchard must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="IsRoadAt">IsRoadAt</a><sub><br/>Check if there is a road owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom road must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | 14370 | <a id="PlayerAIDispositionCount">PlayerAIDispositionCount</a><sub><br/>Return how many dispositions AI has<br/>-1 if the player does not exist or is not AI</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
 | 15082 | <a id="PlayerAIDispositionGet">PlayerAIDispositionGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer; <br/> **out aUID**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub></sub> |

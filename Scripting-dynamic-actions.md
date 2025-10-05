@@ -52,6 +52,8 @@ Version column description:
 * <a href="#CinematicViewStore">CinematicViewStore</a>
 * <a href="#FenceAdd">FenceAdd</a>
 * <a href="#FenceRemove">FenceRemove</a>
+* <a href="#FieldRemove">FieldRemove</a>
+* <a href="#FieldSet">FieldSet</a>
 * <a href="#FogCoverAll">FogCoverAll</a>
 * <a href="#FogCoverCircle">FogCoverCircle</a>
 * <a href="#FogCoverRect">FogCoverRect</a>
@@ -225,6 +227,8 @@ Version column description:
 | 8155 | <a id="CinematicViewStore">CinematicViewStore</a><sub><br/>Saves player viewport setup (position, orientation, zoom)</sub> | <sub></sub> | <sub></sub> |
 | 8461 | <a id="FenceAdd">FenceAdd</a><sub><br/>Set a fence on terrain<br/>X,Y: Tile where the fence should be set</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word; // _Side of the tile (only N, E, S and W are allowed)_ <br/> **aFenceType**: TKMFenceType; // _Type of the fence_ <br/> **aPlayer**: Integer; // _Owner of the fence_</sub> | <sub>Boolean // Success or fail</sub> |
 | 8461 | <a id="FenceRemove">FenceRemove</a><sub><br/>Remove fence from terrain<br/>X,Y: Tile from which the fence should be removed</sub> | <sub>**X, Y**: Word; <br/> **aDir**: Word; // _Side of the tile (only N, E, S and W are allowed)_</sub> | <sub></sub> |
+| 17347 | <a id="FieldRemove">FieldRemove</a><sub><br/>Try to remove grain or orchard field from terrain</sub> | <sub>**aX, aY**: Integer;</sub> | <sub>Boolean // Success or fail</sub> |
+| 17347 | <a id="FieldSet">FieldSet</a><sub><br/>Set a field on terrain</sub> | <sub>**aX, aY**: Integer; <br/> **aFieldType**: TKMFieldType; // _only grain and orchard fields are allowed_ <br/> **aFieldAge**: TKMFieldAge; // _age/maturity of the field_ <br/> **aPlayer**: Integer;</sub> | <sub>Boolean // Success or fail</sub> |
 | - | <a id="FogCoverAll">FogCoverAll</a><sub><br/>Cover whole map with fog of war for specified player</sub> | <sub>**aPlayer**: Integer;</sub> | <sub></sub> |
 | - | <a id="FogCoverCircle">FogCoverCircle</a><sub><br/>Cover circle with fog of war to fully dark<br/>Circle will have a GPU assist for 10 ticks fading out in 30 ticks after that<br/>Note that covering inside active area (e.g. town) will not work and/or flicker as the fow gets immediately re-reveled by houses/units</sub> | <sub>**aPlayer**: Integer; <br/> **X, Y**: Word; <br/> **aRadius**: Word;</sub> | <sub></sub> |
 | - | <a id="FogCoverRect">FogCoverRect</a><sub><br/>Cover rectangle with fog of war to fully dark<br/>Note that covering inside active area (e.g. town) will not work and/or flicker as the fow gets immediately re-reveled by houses/units</sub> | <sub>**aPlayer**: Integer; <br/> **X1**: Word; <br/> **Y1**: Word; <br/> **X2**: Word; <br/> **Y2**: Word;</sub> | <sub></sub> |

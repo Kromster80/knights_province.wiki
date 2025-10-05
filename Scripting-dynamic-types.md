@@ -5,6 +5,8 @@ Description of custom Knights Province types used in the scripting.
 ***
 
 * <a href="#TKMFenceType">TKMFenceType</a>
+* <a href="#TKMFieldAge">TKMFieldAge</a>
+* <a href="#TKMFieldType">TKMFieldType</a>
 * <a href="#TKMGroupType">TKMGroupType</a>
 * <a href="#TKMGroupTypeSet">TKMGroupTypeSet</a>
 * <a href="#TKMHouseFace">TKMHouseFace</a>
@@ -27,6 +29,8 @@ Description of custom Knights Province types used in the scripting.
 | Version | Type | Type name | Elements |
 | ------- | ------- | ------------------------------------ | -------------- |
 | - | <sub>enum</sub> | <a id="TKMFenceType">TKMFenceType</a><sub><br/>Player buildable fences</sub> |<sub>**fctNone**</sub><br/><sub>**fctWood**</sub><br/><sub>**fctWoodStone**</sub><br/><sub>**fctHouseArea**</sub><br/><sub>**fctHouseAreaGates**</sub><br/><sub>**fctOrchard**</sub><br/><sub>**fctGrain**</sub>
+| - | <sub>enum</sub> | <a id="TKMFieldAge">TKMFieldAge</a><sub><br/>Field age</sub> |<sub>**faNone**</sub><br/><sub>**faCut** // Grain was cut</sub><br/><sub>**faMin** // Freshly sown/picked</sub><br/><sub>**faAge1**</sub><br/><sub>**faAge2**</sub><br/><sub>**faAge3**</sub><br/><sub>**faMax** // Ready to be harvested</sub>
+| - | <sub>enum</sub> | <a id="TKMFieldType">TKMFieldType</a><sub><br/>Field types that can be placed by player with plans</sub> |<sub>**ftNone**</sub><br/><sub>**ftRoad**</sub><br/><sub>**ftGrain**</sub><br/><sub>**ftOrchard**</sub>
 | - | <sub>enum</sub> | <a id="TKMGroupType">TKMGroupType</a><sub><br/>Warrior group type</sub> |<sub>**gtNone**</sub><br/><sub>**gtMelee**</sub><br/><sub>**gtAntiHorse**</sub><br/><sub>**gtRanged**</sub><br/><sub>**gtMounted**</sub>
 | - | <sub>set</sub> | <a id="TKMGroupTypeSet">TKMGroupTypeSet</a><sub><br/>Set of group types</sub> |<sub>**set of TKMGroupType**</sub>
 | - | <sub>enum</sub> | <a id="TKMHouseFace">TKMHouseFace</a><sub><br/>Direction to which house shall face</sub> |<sub>**toSouth**</sub><br/><sub>**toWest**</sub><br/><sub>**toNorth**</sub><br/><sub>**toEast**</sub>
