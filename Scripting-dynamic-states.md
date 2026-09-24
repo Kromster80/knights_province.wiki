@@ -41,6 +41,7 @@ Version column description:
 * <a href="#HouseDestroyed">HouseDestroyed</a>
 * <a href="#HouseExists">HouseExists</a>
 * <a href="#HouseHasOccupant">&#x274C; HouseHasOccupant</a>
+* <a href="#HouseHasPasture">HouseHasPasture</a>
 * <a href="#HouseHasWorker">HouseHasWorker</a>
 * <a href="#HouseIsComplete">HouseIsComplete</a>
 * <a href="#HouseOwner">HouseOwner</a>
@@ -49,7 +50,7 @@ Version column description:
 * <a href="#HousePositionX">HousePositionX</a>
 * <a href="#HousePositionY">HousePositionY</a>
 * <a href="#HouseRepair">HouseRepair</a>
-* <a href="#HouseSheepyardHasPasture">HouseSheepyardHasPasture</a>
+* <a href="#HouseSheepyardHasPasture">&#x274C; HouseSheepyardHasPasture</a>
 * <a href="#HouseTrainQueuePeek">HouseTrainQueuePeek</a>
 * <a href="#HouseType">HouseType</a>
 * <a href="#HouseTypeName">HouseTypeName</a>
@@ -159,7 +160,8 @@ Version column description:
 | -7015 | <a id="HouseDeliveryBlocked">HouseDeliveryBlocked</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseWareBlock">HouseWareBlock</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer; <br/> **aWareType**: TKMWareType;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseDestroyed">HouseDestroyed</a><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 16670 | <a id="HouseExists">HouseExists</a><sub><br/>Checks if house exists</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
-| -6102 | <a id="HouseHasOccupant">HouseHasOccupant</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseHasWorker">HouseHasWorker</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub></sub> |
+| -6102 | <a id="HouseHasOccupant">HouseHasOccupant</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseHasWorker">HouseHasWorker</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>-</sub> |
+| 18216 | <a id="HouseHasPasture">HouseHasPasture</a><sub><br/>Check if the house (that works with a pasture) has a pasture built (fenced area by the back door)</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 6102 | <a id="HouseHasWorker">HouseHasWorker</a><sub><br/>Check if the house has a worker assigned to it</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseIsComplete">HouseIsComplete</a><sub><br/>Check if house is complete</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="HouseOwner">HouseOwner</a><sub><br/>See to which player the house belongs</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
@@ -168,7 +170,7 @@ Version column description:
 | - | <a id="HousePositionX">HousePositionX</a><sub><br/>-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="HousePositionY">HousePositionY</a><sub><br/>-1 if house does not exist</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="HouseRepair">HouseRepair</a><sub><br/>Check if house repair is enabled</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
-| 13134 | <a id="HouseSheepyardHasPasture">HouseSheepyardHasPasture</a><sub><br/>Check if the sheepyard has a pasture built (fenced area by the back door)</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
+| -18216 | <a id="HouseSheepyardHasPasture">HouseSheepyardHasPasture</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#HouseSheepyardHasPasture">HouseSheepyardHasPasture</a> instead*</sub><sub></sub> | <sub>**aHouseID**: Integer;</sub> | <sub>Boolean</sub> |
 | 4820 | <a id="HouseTrainQueuePeek">HouseTrainQueuePeek</a><sub><br/>Get the unit type in the houses training queue (School/Fort/Barracks)</sub> | <sub>**aHouseID**: Integer; <br/> **QueueIndex**: Integer;</sub> | <sub>TKMUnitType</sub> |
 | - | <a id="HouseType">HouseType</a><sub><br/>Get the house type</sub> | <sub>**aHouseID**: Integer;</sub> | <sub>TKMHouseType</sub> |
 | 15658 | <a id="HouseTypeName">HouseTypeName</a><sub><br/>Returns house type name as used in the game engine<br/>Intended to be used for debug purposes</sub> | <sub>**aHouseType**: TKMHouseType;</sub> | <sub>string</sub> |
@@ -186,9 +188,9 @@ Version column description:
 | - | <a id="IsOrchardAt">IsOrchardAt</a><br/>&#x274C;`Deprecated`<br/><sub>*Method could be removed in the future game versions, use <a href="#FieldAt">FieldAt</a> instead*</sub><sub><br/>Check if there is an orchard owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom orchard must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | - | <a id="IsRoadAt">IsRoadAt</a><sub><br/>Check if there is a road owned by player at coordinates</sub> | <sub>**aPlayer**: Integer; // _player to whom road must belong. -1 stands for any player_ <br/> **aX, aY**: Word;</sub> | <sub>Boolean</sub> |
 | 14370 | <a id="PlayerAIDispositionCount">PlayerAIDispositionCount</a><sub><br/>Return how many dispositions AI has<br/>-1 if the player does not exist or is not AI</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>Integer</sub> |
-| 15082 | <a id="PlayerAIDispositionGet">PlayerAIDispositionGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer; <br/> **out aUID**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub></sub> |
+| 15082 | <a id="PlayerAIDispositionGet">PlayerAIDispositionGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer; <br/> **out aUID**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub>-</sub> |
 | 14405 | <a id="PlayerAIDispositionGroup">PlayerAIDispositionGroup</a><sub><br/>Returns group currently assigned to the disposition<br/>Returns zero if the player does not exist or is not AI, or Index is wrong</sub> | <sub>**aPlayer**: Integer; <br/> **aIndex**: Integer;</sub> | <sub>Integer</sub> |
-| 15082 | <a id="PlayerAIDispositionUIDGet">PlayerAIDispositionUIDGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or aDispositionUID is unknown</sub> | <sub>**aPlayer**: Integer; <br/> **aDispositionUID**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub></sub> |
+| 15082 | <a id="PlayerAIDispositionUIDGet">PlayerAIDispositionUIDGet</a><sub><br/>Returns disposition details<br/>All returned values will be zero if the player does not exist or is not AI, or aDispositionUID is unknown</sub> | <sub>**aPlayer**: Integer; <br/> **aDispositionUID**: Integer; <br/> **out aX, aY**: Integer; <br/> **out aDir**: Integer; <br/> **out aGroupType**: TKMGroupType; <br/> **out aNumUnits**: Integer; <br/> **out aUnitsPerRow**: Integer; <br/> **out aGuardRadius**: Integer;</sub> | <sub>-</sub> |
 | 15082 | <a id="PlayerAIDispositionUIDGroup">PlayerAIDispositionUIDGroup</a><sub><br/>Returns group currently assigned to the disposition<br/>Returns zero if the player does not exist or is not AI, or aDispositionUID is unknown</sub> | <sub>**aPlayer**: Integer; <br/> **aDispositionUID**: Integer;</sub> | <sub>Integer</sub> |
 | - | <a id="PlayerAllianceCheck">PlayerAllianceCheck</a><sub><br/>Checking alliances with Neutral will always return True (despite some animals being agressive)</sub> | <sub>**aPlayer1**: Integer; <br/> **aPlayer2**: Integer;</sub> | <sub>Boolean</sub> |
 | - | <a id="PlayerColorText">PlayerColorText</a><sub><br/>Get the string with color code of the player (adjusted brighter for text display)</sub> | <sub>**aPlayer**: Integer;</sub> | <sub>string</sub> |

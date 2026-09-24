@@ -72,9 +72,9 @@ Version column description:
 | ------- | ------------------------------------ | -------------- | ------- |
 | 5422 | <a id="AbsI">AbsI</a><sub><br/>Returns absolute value of a given integer</sub> | <sub>**aValue**: Integer;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="AbsS">AbsS</a><sub><br/>Returns absolute value of a given single number</sub> | <sub>**aValue**: Single;</sub> | <sub>Single</sub> |
-| 15066 | <a id="ArrayAppend">ArrayAppend</a><sub><br/>Appends value to a given TKMStringArray</sub> | <sub>**var aArray**: TKMStringArray; <br/> **aValue**: string;</sub> | <sub></sub> |
-| 15066 | <a id="ArrayAppendI">ArrayAppendI</a><sub><br/>Appends value to a given TKMIntegerArray</sub> | <sub>**var aArray**: TKMIntegerArray; <br/> **aValue**: Integer;</sub> | <sub></sub> |
-| 15066 | <a id="ArrayAppendS">ArrayAppendS</a><sub><br/>Appends value to a given TKMSingleArray</sub> | <sub>**var aArray**: TKMSingleArray; <br/> **aValue**: Single;</sub> | <sub></sub> |
+| 15066 | <a id="ArrayAppend">ArrayAppend</a><sub><br/>Appends value to a given TKMStringArray</sub> | <sub>**var aArray**: TKMStringArray; <br/> **aValue**: string;</sub> | <sub>-</sub> |
+| 15066 | <a id="ArrayAppendI">ArrayAppendI</a><sub><br/>Appends value to a given TKMIntegerArray</sub> | <sub>**var aArray**: TKMIntegerArray; <br/> **aValue**: Integer;</sub> | <sub>-</sub> |
+| 15066 | <a id="ArrayAppendS">ArrayAppendS</a><sub><br/>Appends value to a given TKMSingleArray</sub> | <sub>**var aArray**: TKMSingleArray; <br/> **aValue**: Single;</sub> | <sub>-</sub> |
 | 5422 | <a id="ArrayElementCount">ArrayElementCount</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#ArrayElementCount">ArrayElementCount</a> instead*</sub><sub></sub> | <sub>**aArray**: TKMStringArray; <br/> **aElement**: string;</sub> | <sub>Integer</sub> |
 | 15136 | <a id="ArrayElementCount">ArrayElementCount</a><sub><br/>Checks how many times a given string is repeated in a requested array</sub> | <sub>**aArray**: TKMStringArray; <br/> **aElement**: string;</sub> | <sub>Integer</sub> |
 | 5422 | <a id="ArrayElementCountI">ArrayElementCountI</a><br/>&#x274C;`Removed`<br/><sub>*Method was removed, use <a href="#ArrayElementCountI">ArrayElementCountI</a> instead*</sub><sub></sub> | <sub>**aArray**: TKMIntegerArray; <br/> **aElement**: Integer;</sub> | <sub>Integer</sub> |
