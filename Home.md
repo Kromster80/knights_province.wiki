@@ -1,28 +1,29 @@
 Welcome to the Knights Province wiki!
 
+## General
 
-* [Glossary](https://github.com/Kromster80/knights_province/wiki/Glossary)<br>
-
-* [Campaigns](https://github.com/Kromster80/knights_province/wiki/Campaigns) (unfinished)<br>
-* [Dedicated Server](https://github.com/Kromster80/knights_province/wiki/DedicatedServer)<br>
-* [Localization](https://github.com/Kromster80/knights_province/wiki/Text-localizations-(libx-files))<br>
+ - [[Campaigns|Campaigns]]
+ - [[Dedicated Server|DedicatedServer]]
+ - [[Glossary|Glossary]]
+ - [[Localization (libx files)|Localizations]]
+ - [[Text style|Text-style]]
 
 ## Modding
 
+Allows to add new things in to the game.
+
  - [[General information|Modding-general]]
- - [[Reference types|Modding-reference-types]]
+ - [[Types|Modding-types]]
 
-## Dynamic scripting
+## Scripting
 
- - [[Actions|Scripting-dynamic-actions]]
- - [[[Events|Scripting-dynamic-events]]
- - [[States|Scripting-dynamic-states]]
- - [[Types|Scripting-dynamic-types]]
- - [[Utils|Scripting-dynamic-utils]]
+Allows to make unique interactive missions.
 
-
-* [Scripting Static - Commands](https://github.com/Kromster80/knights_province/wiki/Scripting-static-commands)<br>
-* [Text Style](https://github.com/Kromster80/knights_province/wiki/Text-style)<br>
+ - [[Actions|Scripting-actions]]
+ - [[Events|Scripting-events]]
+ - [[States|Scripting-states]]
+ - [[Types|Scripting-types]]
+ - [[Utils|Scripting-utils]]
 
 ## One-time upgrade instructions
 
