@@ -17,9 +17,10 @@ XML layout example:
 <?xml version="1.0" encoding="UTF-8"?>
 <Root>
   <Objects>
-    <object EngName="value" CanPlaceInMapEd="value" Placement="value" Multiple="value" GrowTarget="value" GrowTime="value" Sway="value"
-      ScaleVariation="value" Foliage="value" FoliageScale="value" AvatarSetup="value" TileBlock="value" VertBlock="value" Removable="value"
-      Selectable="value" ColorMinimap="value" AllowedHumiditySet="value" Flags="value" Anims="value" States="value">
+    <object EngName="value" CanPlaceInMapEd="value" Placement="value" Multiple="value" GrowTarget="value"
+      GrowTime="value" Sway="value" ScaleVariation="value" Foliage="value" FoliageScale="value"
+      AvatarSetup="value" TileBlock="value" VertBlock="value" Removable="value" Selectable="value"
+      ColorMinimap="value" AllowedHumiditySet="value" Flags="value" Anims="value" States="value">
     </object>
     ...
   </Objects>
@@ -57,8 +58,9 @@ XML layout example:
 <?xml version="1.0" encoding="UTF-8"?>
 <Root>
   <Decals>
-    <decal EngName="value" AllowedHumiditySet="value" IsPassable="value" IsBuildable="value" MinimapColor="value" ReplaceTile="value"
-      GoldDeposit="value" IronDeposit="value" StoneDeposit="value" Selectable="value" ModelHeight="value" AvatarSetup="value">
+    <decal EngName="value" AllowedHumiditySet="value" IsPassable="value" IsBuildable="value" MinimapColor="value"
+      ReplaceTile="value" GoldDeposit="value" IronDeposit="value" StoneDeposit="value" Selectable="value"
+      ModelHeight="value" AvatarSetup="value">
     </decal>
     ...
   </Decals>
