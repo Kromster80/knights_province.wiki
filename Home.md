@@ -5,7 +5,10 @@ Welcome to the Knights Province wiki!
 * [Campaigns](https://github.com/Kromster80/knights_province/wiki/Campaigns) (unfinished)<br>
 * [Dedicated Server](https://github.com/Kromster80/knights_province/wiki/DedicatedServer)<br>
 * [Localization](https://github.com/Kromster80/knights_province/wiki/Text-localizations-(libx-files))<br>
-* [Mods](https://github.com/Kromster80/knights_province/wiki/Mods)<br>
+
+## Modding
+  [[General information|Modding]]
+  [[Reference types|Modding-reference-types]]
 
 * Scripting Dynamic
   * [Actions](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-actions)<br>
