@@ -7,8 +7,9 @@ Welcome to the Knights Province wiki!
 * [Localization](https://github.com/Kromster80/knights_province/wiki/Text-localizations-(libx-files))<br>
 
 ## Modding
-  [[General information|Modding]]
-  [[Reference types|Modding-reference-types]]
+
+ - [[General information|Modding]]
+ - [[Reference types|Modding-reference-types]]
 
 * Scripting Dynamic
   * [Actions](https://github.com/Kromster80/knights_province/wiki/Scripting-dynamic-actions)<br>
